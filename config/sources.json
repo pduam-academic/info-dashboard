@@ -189,5 +189,49 @@
       "enabled": true,
       "url": "https://feeds.bbci.co.uk/sport/rss.xml"
     }
+  ],
+  "direct_portals": [
+    {
+      "id": "dhe_assam",
+      "label": "DHE Assam",
+      "group": "Education",
+      "url": "https://directorateofhighereducation.assam.gov.in/document-search/all"
+    },
+    {
+      "id": "assam_high_ed",
+      "label": "Assam Higher Ed.",
+      "group": "Education",
+      "url": "https://highereducation.assam.gov.in/document/notifications"
+    },
+    {
+      "id": "assam_finance",
+      "label": "Assam Finance",
+      "group": "Finance",
+      "url": "https://finance.assam.gov.in/document-search"
+    },
+    {
+      "id": "dse_madhyamik",
+      "label": "DSE Assam (Madhyamik)",
+      "group": "Education",
+      "url": "https://madhyamik.assam.gov.in/"
+    },
+    {
+      "id": "dc_goalpara",
+      "label": "DC Goalpara",
+      "group": "District",
+      "url": "https://goalpara.assam.gov.in/document/notices-and-orders"
+    },
+    {
+      "id": "dc_kokrajhar",
+      "label": "DC Kokrajhar",
+      "group": "District",
+      "url": "https://kokrajhar.assam.gov.in/document/notifications"
+    },
+    {
+      "id": "rhac_dudhnoi",
+      "label": "RHAC (Dudhnoi)",
+      "group": "Council",
+      "url": "https://rhac.assam.gov.in/"
+    }
   ]
 }
