@@ -43,6 +43,94 @@
       "enabled": true,
       "verify_ssl": true,
       "url": "https://www.ugc.gov.in/Notices"
+    },
+    {
+      "id": "assam_high_ed",
+      "name": "Assam Higher Education Dept.",
+      "short_badge": "Assam HE",
+      "category": "institutional",
+      "type": "html",
+      "mode": "generic_links",
+      "url": "https://highereducation.assam.gov.in/document/notifications",
+      "link_keywords": ["documents-detail", ".pdf", "notification", "notice", "order", "ordinance", "statute", "act", "vice-chancellor"],
+      "enabled": true
+    },
+    {
+      "id": "asseb_div1",
+      "name": "ASSEB Div-I (SEBA)",
+      "short_badge": "ASSEB-I",
+      "category": "institutional",
+      "type": "html",
+      "mode": "table",
+      "url": "https://site.sebaonline.org/notifications",
+      "link_keywords": [".pdf", "download", "hslc", "notification", "programme", "exam", "notice"],
+      "enabled": true
+    },
+    {
+      "id": "asseb_div2",
+      "name": "ASSEB Div-II (AHSEC)",
+      "short_badge": "ASSEB-II",
+      "category": "institutional",
+      "type": "html",
+      "mode": "generic_links",
+      "url": "https://asseb.ahsecexam.in/",
+      "link_keywords": [".pdf", "notification", "extension", "registration", "sujog", "form"],
+      "enabled": true
+    },
+    {
+      "id": "dc_goalpara",
+      "name": "DC Office Goalpara",
+      "short_badge": "DC Goalpara",
+      "category": "institutional",
+      "type": "html",
+      "mode": "generic_links",
+      "url": "https://goalpara.assam.gov.in/document/notices-and-orders",
+      "link_keywords": ["documents-detail", ".pdf", "notice", "notification", "order", "list", "tender"],
+      "enabled": true
+    },
+    {
+      "id": "dc_kokrajhar",
+      "name": "DC Office Kokrajhar",
+      "short_badge": "DC Kokrajhar",
+      "category": "institutional",
+      "type": "html",
+      "mode": "generic_links",
+      "url": "https://kokrajhar.assam.gov.in/document/notifications",
+      "link_keywords": ["documents-detail", ".pdf", "notice", "notification", "advertisement", "order"],
+      "enabled": true
+    },
+    {
+      "id": "goalpara_college_hs",
+      "name": "Goalpara College (Admission & HS)",
+      "short_badge": "GC HS/Adm",
+      "category": "institutional",
+      "type": "html",
+      "mode": "table",
+      "url": "https://www.goalparacollege.ac.in/admission_notice.php",
+      "link_keywords": [".pdf", "upload/notice", "notice", "hs", "asseb", "dliec", "examination", "programme", "form"],
+      "enabled": true
+    },
+    {
+      "id": "goalpara_college_gen",
+      "name": "Goalpara College (General Notices)",
+      "short_badge": "GC Gen",
+      "category": "institutional",
+      "type": "html",
+      "mode": "table",
+      "url": "https://www.goalparacollege.ac.in/notice.php",
+      "link_keywords": [".pdf", "upload/notice", "notice", "holiday", "hs", "udise", "registration"],
+      "enabled": true
+    },
+    {
+      "id": "assam_finance",
+      "name": "Assam Finance Dept.",
+      "short_badge": "Assam Fin",
+      "category": "institutional",
+      "type": "html",
+      "mode": "generic_links",
+      "url": "https://finance.assam.gov.in/",
+      "link_keywords": ["documents-detail", ".pdf", "notification", "office memorandum", "notice", "order"],
+      "enabled": false
     }
   ],
   "news": [
