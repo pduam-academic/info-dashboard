@@ -232,6 +232,114 @@ def _parse_google_sites(
     return items
 
 
+def _parse_dated_blocks(
+    soup: BeautifulSoup, source: dict[str, Any], max_items: int, tz_name: str
+) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    seen: set[tuple[str, str]] = set()
+    keywords = [k.lower() for k in source.get("link_keywords", [".pdf", "notice", "notification"])]
+    action_words = {
+        "view",
+        "view document",
+        "download",
+        "click here",
+        "visit link",
+        "pdf",
+        "open",
+        "details",
+        "read more",
+    }
+    bad_phrases = ("copyright ©", "all rights reserved", "last updated:", "powered by")
+
+    for a in soup.find_all("a", href=True):
+        href = a["href"].strip()
+        if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
+            continue
+
+        link_text = clean_text(a.get_text(" "))
+        link_lower = link_text.lower().strip(" .:|»>")
+        href_lower = href.lower()
+
+        is_action_link = link_lower in action_words
+        matches_kw = any(k in href_lower or k in link_lower for k in keywords)
+        if not (is_action_link or matches_kw):
+            continue
+
+        link = urljoin(source["url"], href)
+        if link.rstrip("/") == source["url"].rstrip("/") and not is_action_link:
+            continue
+
+        # Walk up to 4 parent levels to find the tightest container holding title + date
+        container = None
+        fallback_container = None
+        node = a.parent
+        for _ in range(4):
+            if node is None or getattr(node, "name", None) in {"body", "html", "[document]"}:
+                break
+            text = clean_text(node.get_text(" "))
+            if len(text) > 450:
+                break
+            if len(text) >= 18:
+                if fallback_container is None:
+                    fallback_container = node
+                if find_date_string(text):
+                    container = node
+                    break
+            node = node.parent
+
+        target = container or fallback_container
+        if target is None:
+            continue
+
+        block_text = clean_text(target.get_text(" "))
+        if any(bad in block_text.lower() for bad in bad_phrases):
+            continue
+
+        date_str = find_date_string(block_text)
+        pub_iso = parse_date_to_ist(date_str, tz_name) if date_str else None
+
+        # Exclude short action-link text (like "View") without harming words like "Review"
+        parts: list[str] = []
+        for s in target.find_all(string=True):
+            if s.parent and s.parent.name in {"script", "style"}:
+                continue
+            parent_a = s.find_parent("a")
+            if parent_a is not None:
+                pa_text = clean_text(parent_a.get_text(" ")).lower().strip(" .:|»>")
+                if pa_text in action_words:
+                    continue
+            parts.append(str(s))
+
+        title = clean_text(" ".join(parts))
+        if date_str:
+            title = title.replace(date_str, "", 1)
+        title = clean_text(title).strip(" -:|•»·")
+
+        if len(title) < 10:
+            continue
+        dedupe_key = (title.lower(), link.lower())
+        if dedupe_key in seen:
+            continue
+        seen.add(dedupe_key)
+
+        items.append(
+            {
+                "id": make_item_id(source["id"], link, title),
+                "source_id": source["id"],
+                "source_name": source["name"],
+                "badge": source["short_badge"],
+                "category": "institutional",
+                "title": title,
+                "url": link,
+                "summary": "",
+                "published_at": pub_iso,
+            }
+        )
+        if len(items) >= max_items:
+            break
+    return items
+
+
 def _parse_custom_selectors(
     soup: BeautifulSoup, source: dict[str, Any], max_items: int, tz_name: str
 ) -> list[dict[str, Any]]:
@@ -323,6 +431,8 @@ def fetch_html_source(
         items = _parse_table_rows(soup, source, max_items, tz_name)
     elif mode == "google_sites":
         items = _parse_google_sites(soup, source, max_items, tz_name)
+    elif mode == "dated_blocks":
+        items = _parse_dated_blocks(soup, source, max_items, tz_name)
     else:
         items = _parse_generic_links(soup, source, max_items, tz_name)
 
