@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:52:39+05:30",
+  "updated_at": "2026-12-28T02:50:58+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -24,6 +24,266 @@
   ],
   "count": 100,
   "items": [
+    {
+      "id": "a121c2e522052241",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
+      "url": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece",
+      "summary": "AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes",
+      "published_at": "2026-12-28T02:43:08+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T02:43:08+05:30"
+    },
+    {
+      "id": "a016bf404cf3d1ae",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+      "published_at": "2026-12-28T02:41:37+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T02:41:37+05:30"
+    },
+    {
+      "id": "b4e2443e07204b14",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
+      "summary": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
+      "published_at": "2026-12-28T02:39:29+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T02:39:29+05:30"
+    },
+    {
+      "id": "d107ce10deaba2ac",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+      "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
+      "published_at": "2026-12-28T02:39:17+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T02:39:17+05:30"
+    },
+    {
+      "id": "f85edab4ccc80ad8",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "published_at": "2026-12-28T02:38:48+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T02:38:48+05:30"
+    },
+    {
+      "id": "bd74f46f879be395",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Schindler hits nine-darter to progress to last 16",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Martin Schindler hit the first nine-darter at the PDC World Darts Championship for two years on his way to a thrilling win over Krzysztof Ratajski.",
+      "published_at": "2026-12-28T02:38:28+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T02:38:28+05:30"
+    },
+    {
+      "id": "e7d7fd14f8d1ba0a",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "K. Jayakumar wore many hats with elan",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
+      "summary": "Jayakumar was familiar to the people of Keralam not just as a senior bureaucrat, but also as a gifted writer, lyricist and artist and an able institution builder",
+      "published_at": "2026-12-28T02:23:26+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T02:23:26+05:30"
+    },
+    {
+      "id": "1c907644b9ab5848",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Inter weigh up Donnarumma move - Monday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-bac...",
+      "published_at": "2026-12-28T02:18:13+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T02:18:13+05:30"
+    },
+    {
+      "id": "fb1fc3496fb24e4b",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Tigers ransack Bath to storm back to top of Prem",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
+      "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+      "published_at": "2026-12-28T01:57:08+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T01:57:08+05:30"
+    },
+    {
+      "id": "e0fdc6f418841c6a",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Police, child protection unit told to step up vigil against children seeking alms in Kozhikode",
+      "url": "https://www.thehindu.com/news/national/kerala/police-child-protection-unit-told-to-step-up-vigil-against-children-seeking-alms-in-kozhikode/article71862303.ece",
+      "summary": "",
+      "published_at": "2026-12-28T01:42:31+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T01:42:31+05:30"
+    },
+    {
+      "id": "f0c082e4be133ce5",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+      "published_at": "2026-12-28T01:41:58+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T01:41:58+05:30"
+    },
+    {
+      "id": "057d5cb1c677b8a8",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Worsening traffic woes revive demand for four-lane road linking NH Bypass with Infopark",
+      "url": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
+      "summary": "RACO to organise an agitation in coordination with landowners and others to apprise the agencies concerned of the need to take the two east-west road projects forward; ₹412-cror...",
+      "published_at": "2026-12-28T01:39:43+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T01:39:43+05:30"
+    },
+    {
+      "id": "760a1d0fb7c9dcf1",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "K. Jayakumar, a devotee until the last breath and a lyricist of soul-stirring melodies",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+      "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board’s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Ker...",
+      "published_at": "2026-12-28T01:32:11+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T01:32:11+05:30"
+    },
+    {
+      "id": "57d4971d38c7357d",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+      "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+      "summary": "He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa after chairing a review meeting on the preparations for Makaravilakku",
+      "published_at": "2026-12-28T01:00:46+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T01:00:46+05:30"
+    },
+    {
+      "id": "466a0ccd4c68dc90",
+      "source_id": "bbc_business",
+      "source_name": "BBC Business",
+      "badge": "BBC Biz",
+      "category": "finance",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "published_at": "2026-12-28T00:46:26+05:30",
+      "first_seen_at": "2026-12-27T20:40:28+05:30",
+      "effective_date": "2026-12-28T00:46:26+05:30"
+    },
+    {
+      "id": "0c3b6cae356af2b8",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "published_at": "2026-12-28T00:37:14+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T00:37:14+05:30"
+    },
+    {
+      "id": "a74d198e3ba03b85",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Girl dies after falling into uncovered well in Kasaragod",
+      "url": "https://www.thehindu.com/news/national/kerala/girl-dies-after-falling-into-uncovered-well-in-kasaragod/article71861899.ece",
+      "summary": "",
+      "published_at": "2026-12-28T00:19:35+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T00:19:35+05:30"
+    },
+    {
+      "id": "83f3f5e3c5359ff5",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "T.N. govt. orders changes to Muthalvar Padaippagam after row over ‘TVK colours’",
+      "url": "https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-muthalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece",
+      "summary": "A senior GCC official says the government had made it clear that public buildings should not have colours associated with any political party; the issue was earlier raised at th...",
+      "published_at": "2026-12-28T00:05:45+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T00:05:45+05:30"
+    },
+    {
+      "id": "09e0d283faa096b3",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Congress, GFP and RGP finalise alliance for Goa polls",
+      "url": "https://www.thehindu.com/news/national/congress-gfp-and-rgp-finalise-alliance-for-goa-polls/article71862922.ece",
+      "summary": "D.K. Shivakumar says the three parties agreed to work together to form a government under the leadership of Congress",
+      "published_at": "2026-12-28T00:03:04+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T00:03:04+05:30"
+    },
+    {
+      "id": "2f6218958b258838",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+      "published_at": "2026-12-27T23:54:04+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-27T23:54:04+05:30"
+    },
     {
       "id": "39404fdeb46fadc3",
       "source_id": "bbc_world",
@@ -51,6 +311,19 @@
       "effective_date": "2026-12-27T23:37:23+05:30"
     },
     {
+      "id": "16fe0c2d82177798",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "DPRs being prepared for four elevated corridors in Chennai: Gadkari",
+      "url": "https://www.thehindu.com/news/cities/chennai/dprs-being-prepared-for-four-elevated-corridors-in-chennai-gadkari/article71862717.ece",
+      "summary": "The corridors are: Maduravoyal to Chennai Outer Ring Road (CORR) junction (8.1 km), CORR Junction to Sriperumbudur (13 km), Madhavaram Junction to Sholavaram (10.4 km), and Urap...",
+      "published_at": "2026-12-27T23:34:12+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-27T23:34:12+05:30"
+    },
+    {
       "id": "f2ef57cf3ee7513f",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
@@ -62,32 +335,6 @@
       "published_at": "2026-12-27T23:31:04+05:30",
       "first_seen_at": "2026-12-27T23:52:39+05:30",
       "effective_date": "2026-12-27T23:31:04+05:30"
-    },
-    {
-      "id": "e17336a5c2e723f0",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "T.N. govt. orders changes to Mudhalvar Padaippagam after row over ‘TVK colours’",
-      "url": "https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-mudhalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece",
-      "summary": "A senior GCC official says the government had made it clear that public buildings should not have colours associated with any political party; the issue was earlier raised at th...",
-      "published_at": "2026-12-27T23:30:58+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T23:30:58+05:30"
-    },
-    {
-      "id": "6a549b6101970388",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Exeter seal dramatic win over Saracens in Prem",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
-      "published_at": "2026-12-27T23:28:20+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T23:28:20+05:30"
     },
     {
       "id": "c907e47f57f20ad7",
@@ -114,19 +361,6 @@
       "published_at": "2026-12-27T23:21:10+05:30",
       "first_seen_at": "2026-12-27T23:52:39+05:30",
       "effective_date": "2026-12-27T23:21:10+05:30"
-    },
-    {
-      "id": "f9f67139caf2c148",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "South Africa apology after Markram's bat hits fan",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-      "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-      "published_at": "2026-12-27T23:20:43+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T23:20:43+05:30"
     },
     {
       "id": "7d0058ea1a7ce6b0",
@@ -194,71 +428,6 @@
       "effective_date": "2026-12-27T23:03:34+05:30"
     },
     {
-      "id": "9fd4831339d8c70b",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Control room set up to receive complaints on drinking water shortage in Villupuram",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/control-room-set-up-to-receive-complaints-on-drinking-water-shortage-in-villupuram/article71861339.ece",
-      "summary": "The departments concerned will take appropriate action on the complaints received",
-      "published_at": "2026-12-27T23:01:06+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T23:01:06+05:30"
-    },
-    {
-      "id": "6ee541bf9fcc4a73",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Calcutta HC rules out second autopsy of truck driver killed in Bengal police encounter",
-      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-rules-out-second-autopsy-of-truck-driver-killed-in-bengal-police-encounter/article71862669.ece",
-      "summary": "Rubel Sheikh’s brother moved court demanding an impartial probe by a Special Investigation Team into allegations that the deceased was tortured in custody before being killed in...",
-      "published_at": "2026-12-27T22:58:38+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:58:38+05:30"
-    },
-    {
-      "id": "5a8b570fcec26afd",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Tiger, elephant found dead in Nilgiris due to natural causes",
-      "url": "https://www.thehindu.com/news/cities/Coimbatore/tiger-elephant-found-dead-in-nilgiris-due-to-natural-causes/article71861868.ece",
-      "summary": "",
-      "published_at": "2026-12-27T22:58:26+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:58:26+05:30"
-    },
-    {
-      "id": "1cede3e5c915ac83",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "RTI activist shot dead in broad daylight in Delhi’s Dwarka",
-      "url": "https://www.thehindu.com/news/cities/Delhi/rti-activist-shot-dead-by-three-motorcycle-borne-men-in-delhis-dwarka/article71861789.ece",
-      "summary": "Three motorcycle-borne assailants opened fire on 48-year-old Shambhu Jha as he returned from a gym in Bharat Vihar; police are investigating whether his campaign against unautho...",
-      "published_at": "2026-12-27T22:56:05+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:56:05+05:30"
-    },
-    {
-      "id": "c078743a88ccc7fc",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Record snowfall hits Kashmir’s power supply, roads",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece",
-      "summary": "One dead, five ‘untraced’ in avalanche; tourists hole up in Sonamarg hotels; air traffic grounded for third consecutive day; CM appeals against ‘unnecessary travel’, says focus...",
-      "published_at": "2026-12-27T22:51:03+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:51:03+05:30"
-    },
-    {
       "id": "006b6246181f4f6d",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -272,19 +441,6 @@
       "effective_date": "2026-12-27T22:46:53+05:30"
     },
     {
-      "id": "2085e1a07137c931",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Congress seeks withdrawal of L-G nominated members for Ladakh hill councils",
-      "url": "https://www.thehindu.com/news/national/ladakh/congress-seeks-withdrawal-of-l-g-nominated-members-for-ladakh-hill-councils/article71862681.ece",
-      "summary": "The party accuses Ladakh Lieutenant Governor V.K Saxena of “calculated assault on democratic mandate”",
-      "published_at": "2026-12-27T22:46:52+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:46:52+05:30"
-    },
-    {
       "id": "3e0d5d4050fbcffc",
       "source_id": "northeast_now",
       "source_name": "Northeast Now",
@@ -296,71 +452,6 @@
       "published_at": "2026-12-27T22:45:58+05:30",
       "first_seen_at": "2026-12-27T23:52:39+05:30",
       "effective_date": "2026-12-27T22:45:58+05:30"
-    },
-    {
-      "id": "ece544c33ff245ea",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Identify those responsible for coal mine blast: Meghalaya CM",
-      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-cm-directs-officials-to-identify-those-behind-coal-mine-blast-police-form-sit/article71861527.ece",
-      "summary": "The authorities are yet to ascertain how many people were working in the mine before a blast claimed at least 12 lives; panel constituted by the High Court of Meghalaya to inves...",
-      "published_at": "2026-12-27T22:42:04+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:42:04+05:30"
-    },
-    {
-      "id": "e0375c6b925a5663",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-government-to-provide-security-to-sheikh-hasina-till-border-says-cm-adhikari/article71861582.ece",
-      "summary": "Security tightened on both sides; responsibility of the State Government ‘to provide full security and respect’ to Ms. Hasina, says West Bengal CM Suvendu Adhikari",
-      "published_at": "2026-12-27T22:30:53+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:30:53+05:30"
-    },
-    {
-      "id": "c5e02f1a7f739c33",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "TDB president K. Jayakumar hospitalised after collapsing while walking down the Sabarimala hills",
-      "url": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-hospitalised-after-collapsing-while-walking-down-the-sabarimala-hills/article71862695.ece",
-      "summary": "He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa after chairing a review meeting on the preparations for Makaravilakku",
-      "published_at": "2026-12-27T22:30:44+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:30:44+05:30"
-    },
-    {
-      "id": "e88034ed6d49b0d5",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Congress says govt forcing tribals to give up rights in Nicobar and Chhattisgarh",
-      "url": "https://www.thehindu.com/news/national/congress-says-govt-forcing-tribals-to-give-up-rights-in-nicobar-and-chhattisgarh/article71862495.ece",
-      "summary": "Party MP Jairam Ramesh accuses the government of “bulldozing” the Nicobar project and seeks the high powered committee report be made public",
-      "published_at": "2026-12-27T22:26:45+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:26:45+05:30"
-    },
-    {
-      "id": "1594756aca6192ac",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Dekker stuns Doets to set up potential Littler tie",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.",
-      "published_at": "2026-12-27T22:18:58+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T22:18:58+05:30"
     },
     {
       "id": "8437484055e3208b",
@@ -480,19 +571,6 @@
       "effective_date": "2026-12-27T19:59:17+05:30"
     },
     {
-      "id": "466a0ccd4c68dc90",
-      "source_id": "bbc_business",
-      "source_name": "BBC Business",
-      "badge": "BBC Biz",
-      "category": "finance",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "published_at": "2026-12-27T19:30:47+05:30",
-      "first_seen_at": "2026-12-27T20:40:28+05:30",
-      "effective_date": "2026-12-27T19:30:47+05:30"
-    },
-    {
       "id": "ab91b95646328560",
       "source_id": "northeast_now",
       "source_name": "Northeast Now",
@@ -584,19 +662,6 @@
       "effective_date": "2026-12-27T17:16:23+05:30"
     },
     {
-      "id": "d169a4eb2eac7729",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
-      "published_at": "2026-12-27T16:52:46+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T16:52:46+05:30"
-    },
-    {
       "id": "a5a3d70d74c8a0c2",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -634,19 +699,6 @@
       "published_at": "2026-12-27T16:18:46+05:30",
       "first_seen_at": "2026-12-27T18:56:34+05:30",
       "effective_date": "2026-12-27T16:18:46+05:30"
-    },
-    {
-      "id": "07a1ca771b555bd9",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
-      "summary": "From World Cups and Lions tours in Australia, to huge Six Nations games at the Aviva Stadium, there is plenty to look forward to in 2027 for Irish Rugby.",
-      "published_at": "2026-12-27T16:12:51+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T16:12:51+05:30"
     },
     {
       "id": "2bcdb3798d5c0c7e",
@@ -831,19 +883,6 @@
       "effective_date": "2026-12-27T12:06:15+05:30"
     },
     {
-      "id": "0e1f0a2118c1a99a",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "'She's world class' - Greaves' stock continues to rise",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-      "published_at": "2026-12-27T11:53:46+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T11:53:46+05:30"
-    },
-    {
       "id": "ab7e442090e48999",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -855,19 +894,6 @@
       "published_at": "2026-12-27T11:50:35+05:30",
       "first_seen_at": "2026-12-27T18:56:34+05:30",
       "effective_date": "2026-12-27T11:50:35+05:30"
-    },
-    {
-      "id": "5e0ecdf0f9ce013d",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "The basketball player who has a whole tribe watching him",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-      "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-      "published_at": "2026-12-27T11:46:51+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T11:46:51+05:30"
     },
     {
       "id": "031f322d91c94d7c",
@@ -946,19 +972,6 @@
       "published_at": "2026-12-27T10:04:49+05:30",
       "first_seen_at": "2026-12-27T18:56:34+05:30",
       "effective_date": "2026-12-27T10:04:49+05:30"
-    },
-    {
-      "id": "6721ee5cf43e05dd",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
-      "published_at": "2026-12-27T04:36:43+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T04:36:43+05:30"
     },
     {
       "id": "909c8ab730afc92c",
@@ -1128,19 +1141,6 @@
       "published_at": "2026-12-26T20:49:58+05:30",
       "first_seen_at": "2026-12-27T18:56:34+05:30",
       "effective_date": "2026-12-26T20:49:58+05:30"
-    },
-    {
-      "id": "ad4c9b500bc3851d",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "published_at": "2026-12-26T18:35:14+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-26T18:35:14+05:30"
     },
     {
       "id": "5e450e3999bc663e",
