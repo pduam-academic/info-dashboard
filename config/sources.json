@@ -53,7 +53,7 @@
       "mode": "generic_links",
       "url": "https://highereducation.assam.gov.in/document/notifications",
       "link_keywords": ["documents-detail", ".pdf", "notification", "notice", "order", "ordinance", "statute", "act", "vice-chancellor"],
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "asseb_div1",
@@ -63,6 +63,7 @@
       "type": "html",
       "mode": "table",
       "url": "https://site.sebaonline.org/notifications",
+      "verify_ssl": false,
       "link_keywords": [".pdf", "download", "hslc", "notification", "programme", "exam", "notice"],
       "enabled": true
     },
@@ -86,7 +87,7 @@
       "mode": "generic_links",
       "url": "https://goalpara.assam.gov.in/document/notices-and-orders",
       "link_keywords": ["documents-detail", ".pdf", "notice", "notification", "order", "list", "tender"],
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "dc_kokrajhar",
@@ -97,7 +98,7 @@
       "mode": "generic_links",
       "url": "https://kokrajhar.assam.gov.in/document/notifications",
       "link_keywords": ["documents-detail", ".pdf", "notice", "notification", "advertisement", "order"],
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "goalpara_college_hs",
@@ -105,7 +106,7 @@
       "short_badge": "GC HS/Adm",
       "category": "institutional",
       "type": "html",
-      "mode": "table",
+      "mode": "dated_blocks",
       "url": "https://www.goalparacollege.ac.in/admission_notice.php",
       "link_keywords": [".pdf", "upload/notice", "notice", "hs", "asseb", "dliec", "examination", "programme", "form"],
       "enabled": true
@@ -116,7 +117,7 @@
       "short_badge": "GC Gen",
       "category": "institutional",
       "type": "html",
-      "mode": "table",
+      "mode": "dated_blocks",
       "url": "https://www.goalparacollege.ac.in/notice.php",
       "link_keywords": [".pdf", "upload/notice", "notice", "holiday", "hs", "udise", "registration"],
       "enabled": true
