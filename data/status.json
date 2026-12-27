@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T20:40:28+05:30",
+  "updated_at": "2026-12-27T20:49:36+05:30",
   "timezone": "Asia/Kolkata",
-  "degraded_count": 4,
+  "degraded_count": 0,
   "sources": {
     "gu_general": {
       "id": "gu_general",
@@ -11,7 +11,7 @@
       "url": "https://sites.google.com/a/gauhati.ac.in/notifications/notifications/general",
       "status": "ok",
       "item_count": 15,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "gu_exam": {
@@ -22,7 +22,7 @@
       "url": "https://sites.google.com/a/gauhati.ac.in/notifications/college/examination",
       "status": "ok",
       "item_count": 15,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "ugc_notices": {
@@ -33,7 +33,7 @@
       "url": "https://www.ugc.gov.in/Notices",
       "status": "ok",
       "item_count": 4,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "assam_high_ed": {
@@ -42,10 +42,10 @@
       "badge": "Assam HE",
       "group": "institutional",
       "url": "https://highereducation.assam.gov.in/document/notifications",
-      "status": "degraded",
+      "status": "paused",
       "item_count": 0,
       "last_success_at": null,
-      "error": "HTTPSConnectionPool(host='highereducation.assam.gov.in', port=443): Max retries exceeded with url: /document/notifications (Caused by ConnectTimeoutError(<HTTPSConnection(host='hig"
+      "error": null
     },
     "asseb_div1": {
       "id": "asseb_div1",
@@ -53,10 +53,10 @@
       "badge": "ASSEB-I",
       "group": "institutional",
       "url": "https://site.sebaonline.org/notifications",
-      "status": "degraded",
-      "item_count": 0,
-      "last_success_at": null,
-      "error": "HTTPSConnectionPool(host='site.sebaonline.org', port=443): Max retries exceeded with url: /notifications (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_F"
+      "status": "ok",
+      "item_count": 15,
+      "last_success_at": "2026-12-27T20:49:36+05:30",
+      "error": null
     },
     "asseb_div2": {
       "id": "asseb_div2",
@@ -66,7 +66,7 @@
       "url": "https://asseb.ahsecexam.in/",
       "status": "ok",
       "item_count": 12,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "dc_goalpara": {
@@ -75,10 +75,10 @@
       "badge": "DC Goalpara",
       "group": "institutional",
       "url": "https://goalpara.assam.gov.in/document/notices-and-orders",
-      "status": "degraded",
+      "status": "paused",
       "item_count": 0,
       "last_success_at": null,
-      "error": "HTTPSConnectionPool(host='goalpara.assam.gov.in', port=443): Max retries exceeded with url: /document/notices-and-orders (Caused by ConnectTimeoutError(<HTTPSConnection(host='goalp"
+      "error": null
     },
     "dc_kokrajhar": {
       "id": "dc_kokrajhar",
@@ -86,10 +86,10 @@
       "badge": "DC Kokrajhar",
       "group": "institutional",
       "url": "https://kokrajhar.assam.gov.in/document/notifications",
-      "status": "degraded",
+      "status": "paused",
       "item_count": 0,
       "last_success_at": null,
-      "error": "HTTPSConnectionPool(host='kokrajhar.assam.gov.in', port=443): Max retries exceeded with url: /document/notifications (Caused by ConnectTimeoutError(<HTTPSConnection(host='kokrajhar"
+      "error": null
     },
     "goalpara_college_hs": {
       "id": "goalpara_college_hs",
@@ -97,9 +97,9 @@
       "badge": "GC HS/Adm",
       "group": "institutional",
       "url": "https://www.goalparacollege.ac.in/admission_notice.php",
-      "status": "empty",
-      "item_count": 0,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "status": "ok",
+      "item_count": 15,
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "goalpara_college_gen": {
@@ -108,9 +108,9 @@
       "badge": "GC Gen",
       "group": "institutional",
       "url": "https://www.goalparacollege.ac.in/notice.php",
-      "status": "empty",
-      "item_count": 0,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "status": "ok",
+      "item_count": 15,
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "assam_finance": {
@@ -132,7 +132,7 @@
       "url": "https://assamtribune.com/feed",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "northeast_now": {
@@ -143,7 +143,7 @@
       "url": "https://nenow.in/feed",
       "status": "ok",
       "item_count": 10,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "the_hindu_national": {
@@ -154,7 +154,7 @@
       "url": "https://www.thehindu.com/news/national/feeder/default.rss",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "bbc_world": {
@@ -165,7 +165,7 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "bbc_business": {
@@ -176,7 +176,7 @@
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     },
     "bbc_sport": {
@@ -187,7 +187,7 @@
       "url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-27T20:40:28+05:30",
+      "last_success_at": "2026-12-27T20:49:36+05:30",
       "error": null
     }
   }
