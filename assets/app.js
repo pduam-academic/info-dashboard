@@ -7,6 +7,7 @@
     notices: [],
     news: [],
     categories: [],
+    directPortals: [],
     status: null,
     search: "",
     source: "all",
@@ -21,6 +22,8 @@
     healthPanel: document.getElementById("health-panel"),
     healthClose: document.getElementById("health-close"),
     healthGrid: document.getElementById("health-grid"),
+    portalsBar: document.getElementById("portals-bar"),
+    portalLinks: document.getElementById("portal-links"),
     searchInput: document.getElementById("search-input"),
     sourceFilter: document.getElementById("source-filter"),
     dateButtons: document.querySelectorAll(".date-btn"),
@@ -219,6 +222,37 @@
       .join("");
   }
 
+  /* ---------- Rendering: Direct Portals Strip ---------- */
+
+  function renderDirectPortals() {
+    if (!els.portalsBar || !els.portalLinks) return;
+    const portals = state.directPortals.filter(
+      (p) => p && typeof p.url === "string" && /^https?:\/\//i.test(p.url.trim())
+    );
+    if (!portals.length) {
+      els.portalsBar.hidden = true;
+      return;
+    }
+
+    els.portalLinks.innerHTML = portals
+      .map((p) => {
+        const label = escapeHtml(p.label || p.id || "Portal");
+        const group = p.group ? `${escapeHtml(p.group)} · ` : "";
+        return `
+          <a
+            class="portal-pill"
+            href="${safeUrl(p.url)}"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="${group}Open official portal in new tab"
+          >${label}<span class="portal-arrow" aria-hidden="true">↗</span></a>
+        `;
+      })
+      .join("");
+
+    els.portalsBar.hidden = false;
+  }
+
   /* ---------- Rendering: Source Dropdown ---------- */
 
   function populateSourceFilter() {
@@ -318,7 +352,6 @@
   function renderNews() {
     const query = state.search.trim().toLowerCase();
 
-    // Base filtered news (before category tab split) so tab counts stay accurate
     const baseNews = state.news.filter((item) => {
       if (state.source !== "all" && item.source_id !== state.source) return false;
       if (!matchesDateRange(item, state.dateRange)) return false;
@@ -407,7 +440,6 @@
       } else {
         const srcMeta = getSourcesMap()[state.source];
         if (srcMeta && srcMeta.group !== "institutional") {
-          // Ensure the selected news source is visible immediately
           state.newsTab = "all";
         }
       }
@@ -465,18 +497,24 @@
   async function init() {
     bindEvents();
     try {
-      const [noticesData, newsData, statusData] = await Promise.all([
+      const [noticesData, newsData, statusData, configData] = await Promise.all([
         fetchJson("data/notices.json"),
         fetchJson("data/news.json"),
         fetchJson("data/status.json"),
+        fetchJson("config/sources.json").catch(() => ({})),
       ]);
 
       state.notices = Array.isArray(noticesData.items) ? noticesData.items : [];
       state.news = Array.isArray(newsData.items) ? newsData.items : [];
       state.categories = Array.isArray(newsData.categories) ? newsData.categories : [];
       state.status = statusData || {};
+      state.directPortals =
+        configData && Array.isArray(configData.direct_portals)
+          ? configData.direct_portals
+          : [];
 
       renderHeaderAndHealth();
+      renderDirectPortals();
       populateSourceFilter();
       renderAll();
     } catch (err) {
