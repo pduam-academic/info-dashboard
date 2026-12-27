@@ -515,6 +515,29 @@ m4.metric(
     delta_color="inverse" if degraded_count else "normal",
 )
 
+# -------------------- Direct Assam Portals --------------------
+direct_portals = [
+    p
+    for p in cfg.get("direct_portals", [])
+    if isinstance(p, dict)
+    and re.match(r"^https?://", str(p.get("url") or "").strip(), re.IGNORECASE)
+]
+if direct_portals:
+    with st.expander(f"Assam Portals — Direct Links ({len(direct_portals)})", expanded=False):
+        with st.container(horizontal=True):
+            for portal in direct_portals:
+                label = str(portal.get("label") or portal.get("id") or "Portal").strip()
+                group = str(portal.get("group") or "").strip()
+                st.link_button(
+                    f"{label} ↗",
+                    str(portal["url"]).strip(),
+                    help=(
+                        f"{group} · Opens official portal in a new tab"
+                        if group
+                        else "Opens official portal in a new tab"
+                    ),
+                )
+
 # -------------------- Main Tabs --------------------
 tab_scan, tab_notices, tab_news, tab_analytics, tab_health = st.tabs(
     ["Daily Scan", "Notices Table", "News Table", "Analytics", "Health & Tester"]
