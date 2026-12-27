@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Info &amp; Notice Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231e3a5f'/%3E%3Cpath d='M8 10h16M8 16h12M8 22h8' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="brand">
+        <h1>Info &amp; Notice Dashboard</h1>
+        <p class="subtitle">Official circulars &amp; multi-domain news updates</p>
+      </div>
+      <div class="meta-bar">
+        <span id="last-updated" class="updated-pill">Loading updates…</span>
+        <button id="health-toggle" class="health-pill" type="button" aria-expanded="false" aria-controls="health-panel">
+          Checking sources…
+        </button>
+      </div>
+    </header>
+
+    <!-- Collapsible Source Health Panel -->
+    <section id="health-panel" class="health-panel" hidden>
+      <div class="health-panel-head">
+        <h2>Source Status</h2>
+        <button id="health-close" class="text-btn" type="button">Close</button>
+      </div>
+      <div id="health-grid" class="health-grid"></div>
+    </section>
+
+    <!-- Global Search & Filters -->
+    <section class="toolbar" aria-label="Search and filters">
+      <div class="search-wrap">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search notices, exams, headlines…"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="filter-group">
+        <select id="source-filter" aria-label="Filter by source">
+          <option value="all">All sources</option>
+        </select>
+
+        <div class="date-segmented" role="group" aria-label="Filter by date">
+          <button type="button" class="date-btn" data-range="today">Today</button>
+          <button type="button" class="date-btn" data-range="7d">7 Days</button>
+          <button type="button" class="date-btn active" data-range="all">All</button>
+        </div>
+
+        <button id="reset-filters" class="text-btn reset-btn" type="button" hidden>
+          Reset
+        </button>
+      </div>
+    </section>
+
+    <!-- Split Layout: Pinned Notices (Left) + Tabbed News (Right) -->
+    <main class="dashboard-grid">
+      <section class="panel notices-panel" aria-labelledby="notices-heading">
+        <div class="panel-head">
+          <div class="panel-title-wrap">
+            <h2 id="notices-heading">Official Notices</h2>
+            <span id="notices-count" class="count-badge">0</span>
+          </div>
+          <span class="panel-note">Pinned</span>
+        </div>
+        <div id="notices-chips" class="chip-row" aria-label="Quick institution filter"></div>
+        <div id="notices-list" class="item-list">
+          <p class="empty-state">Loading notices…</p>
+        </div>
+      </section>
+
+      <section class="panel news-panel" aria-labelledby="news-heading">
+        <div class="panel-head">
+          <div class="panel-title-wrap">
+            <h2 id="news-heading">News Updates</h2>
+            <span id="news-count" class="count-badge">0</span>
+          </div>
+        </div>
+        <div id="news-tabs" class="tab-bar" role="tablist" aria-label="News categories"></div>
+        <div id="news-list" class="item-list">
+          <p class="empty-state">Loading news…</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p id="footer-info">External public updates only · Refreshed automatically every 3 hours via GitHub Actions.</p>
+    </footer>
+  </div>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
