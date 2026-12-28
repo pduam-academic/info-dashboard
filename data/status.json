@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:50:39+05:30",
+  "updated_at": "2026-12-28T08:26:19+05:30",
   "timezone": "Asia/Kolkata",
   "degraded_count": 0,
   "sources": {
@@ -11,7 +11,7 @@
       "url": "https://assamtribune.com/feed",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-28T07:50:39+05:30",
+      "last_success_at": "2026-12-28T08:26:19+05:30",
       "error": null
     },
     "northeast_now": {
@@ -22,7 +22,7 @@
       "url": "https://nenow.in/feed",
       "status": "ok",
       "item_count": 10,
-      "last_success_at": "2026-12-28T07:50:39+05:30",
+      "last_success_at": "2026-12-28T08:26:19+05:30",
       "error": null
     },
     "the_hindu_national": {
@@ -33,7 +33,7 @@
       "url": "https://www.thehindu.com/news/national/feeder/default.rss",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-28T07:50:39+05:30",
+      "last_success_at": "2026-12-28T08:26:19+05:30",
       "error": null
     },
     "bbc_world": {
@@ -44,7 +44,73 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-28T07:50:39+05:30",
+      "last_success_at": "2026-12-28T08:26:19+05:30",
+      "error": null
+    },
+    "techcrunch_ai": {
+      "id": "techcrunch_ai",
+      "name": "TechCrunch AI",
+      "badge": "TC AI",
+      "group": "ai",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "status": "ok",
+      "item_count": 18,
+      "last_success_at": "2026-12-28T08:26:19+05:30",
+      "error": null
+    },
+    "mit_tech_ai": {
+      "id": "mit_tech_ai",
+      "name": "MIT Tech Review AI",
+      "badge": "MIT AI",
+      "group": "ai",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "status": "ok",
+      "item_count": 10,
+      "last_success_at": "2026-12-28T08:26:19+05:30",
+      "error": null
+    },
+    "the_verge_ai": {
+      "id": "the_verge_ai",
+      "name": "The Verge AI",
+      "badge": "Verge AI",
+      "group": "ai",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "status": "ok",
+      "item_count": 10,
+      "last_success_at": "2026-12-28T08:26:19+05:30",
+      "error": null
+    },
+    "phys_org_physics": {
+      "id": "phys_org_physics",
+      "name": "Phys.org Physics",
+      "badge": "Phys.org",
+      "group": "science",
+      "url": "https://phys.org/rss-feed/breaking/physics-news/",
+      "status": "ok",
+      "item_count": 18,
+      "last_success_at": "2026-12-28T08:26:19+05:30",
+      "error": null
+    },
+    "bbc_science": {
+      "id": "bbc_science",
+      "name": "BBC Science",
+      "badge": "BBC Sci",
+      "group": "science",
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "status": "ok",
+      "item_count": 18,
+      "last_success_at": "2026-12-28T08:26:19+05:30",
+      "error": null
+    },
+    "the_hindu_science": {
+      "id": "the_hindu_science",
+      "name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "group": "science",
+      "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+      "status": "ok",
+      "item_count": 18,
+      "last_success_at": "2026-12-28T08:26:19+05:30",
       "error": null
     },
     "bbc_business": {
@@ -55,7 +121,29 @@
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-28T07:50:39+05:30",
+      "last_success_at": "2026-12-28T08:26:19+05:30",
+      "error": null
+    },
+    "the_hindu_business": {
+      "id": "the_hindu_business",
+      "name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "group": "finance",
+      "url": "https://www.thehindu.com/business/feeder/default.rss",
+      "status": "ok",
+      "item_count": 18,
+      "last_success_at": "2026-12-28T08:26:19+05:30",
+      "error": null
+    },
+    "the_hindu_education": {
+      "id": "the_hindu_education",
+      "name": "The Hindu Education",
+      "badge": "Hindu Edu",
+      "group": "education",
+      "url": "https://www.thehindu.com/education/feeder/default.rss",
+      "status": "ok",
+      "item_count": 18,
+      "last_success_at": "2026-12-28T08:26:19+05:30",
       "error": null
     },
     "bbc_sport": {
@@ -66,7 +154,7 @@
       "url": "https://feeds.bbci.co.uk/sport/rss.xml",
       "status": "ok",
       "item_count": 18,
-      "last_success_at": "2026-12-28T07:50:39+05:30",
+      "last_success_at": "2026-12-28T08:26:19+05:30",
       "error": null
     }
   }
