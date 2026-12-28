@@ -10,7 +10,10 @@
     { "id": "assam_ne", "label": "Assam & NE" },
     { "id": "national", "label": "National" },
     { "id": "world", "label": "World" },
+    { "id": "ai", "label": "AI" },
+    { "id": "science", "label": "Science & Physics" },
     { "id": "finance", "label": "Finance & Economy" },
+    { "id": "education", "label": "Education" },
     { "id": "sports", "label": "Sports" }
   ],
   "institutions": [],
@@ -52,6 +55,60 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
+      "id": "techcrunch_ai",
+      "name": "TechCrunch AI",
+      "short_badge": "TC AI",
+      "category": "ai",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "id": "mit_tech_ai",
+      "name": "MIT Tech Review AI",
+      "short_badge": "MIT AI",
+      "category": "ai",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+    },
+    {
+      "id": "the_verge_ai",
+      "name": "The Verge AI",
+      "short_badge": "Verge AI",
+      "category": "ai",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    },
+    {
+      "id": "phys_org_physics",
+      "name": "Phys.org Physics",
+      "short_badge": "Phys.org",
+      "category": "science",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://phys.org/rss-feed/breaking/physics-news/"
+    },
+    {
+      "id": "bbc_science",
+      "name": "BBC Science",
+      "short_badge": "BBC Sci",
+      "category": "science",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+    },
+    {
+      "id": "the_hindu_science",
+      "name": "The Hindu Science",
+      "short_badge": "Hindu Sci",
+      "category": "science",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss"
+    },
+    {
       "id": "bbc_business",
       "name": "BBC Business",
       "short_badge": "BBC Biz",
@@ -59,6 +116,24 @@
       "type": "rss",
       "enabled": true,
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
+      "id": "the_hindu_business",
+      "name": "The Hindu Business",
+      "short_badge": "Hindu Biz",
+      "category": "finance",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.thehindu.com/business/feeder/default.rss"
+    },
+    {
+      "id": "the_hindu_education",
+      "name": "The Hindu Education",
+      "short_badge": "Hindu Edu",
+      "category": "education",
+      "type": "rss",
+      "enabled": true,
+      "url": "https://www.thehindu.com/education/feeder/default.rss"
     },
     {
       "id": "bbc_sport",
