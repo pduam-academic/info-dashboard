@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Info &amp; Notice Dashboard</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231e3a5f'/%3E%3Cpath d='M8 10h16M8 16h12M8 22h8' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="assets/style.css?v=2" />
+  <link rel="stylesheet" href="assets/style.css?v=3" />
 </head>
 <body>
   <div class="page-shell">
@@ -13,7 +13,7 @@
     <header class="top-bar">
       <div class="brand">
         <h1>Info &amp; Notice Dashboard</h1>
-        <p class="subtitle">Direct notice portals &amp; live news updates</p>
+        <p class="subtitle">Direct notice portals &amp; live multi-domain news</p>
       </div>
       <div class="meta-bar">
         <span id="last-updated" class="updated-pill">Loading updates…</span>
@@ -30,6 +30,20 @@
         <button id="health-close" class="text-btn" type="button">Close</button>
       </div>
       <div id="health-grid" class="health-grid"></div>
+    </section>
+
+    <!-- Direct Notice Portals (3D Boxes Row Above News) -->
+    <section id="portals-section" class="portals-section" aria-labelledby="portals-heading">
+      <div class="portals-head">
+        <div class="panel-title-wrap">
+          <h2 id="portals-heading">Notice Portals</h2>
+          <span id="portals-count" class="count-badge">0</span>
+        </div>
+        <div id="portals-chips" class="chip-row" aria-label="Filter portal group"></div>
+      </div>
+      <div id="portals-list" class="portals-3d-row">
+        <p class="empty-state">Loading portals…</p>
+      </div>
     </section>
 
     <!-- Global Search & Filters -->
@@ -60,22 +74,8 @@
       </div>
     </section>
 
-    <!-- Split Layout: Grouped Direct Portals (Left) + Tabbed News (Right) -->
-    <main class="dashboard-grid">
-      <section class="panel notices-panel" aria-labelledby="notices-heading">
-        <div class="panel-head">
-          <div class="panel-title-wrap">
-            <h2 id="notices-heading">Notice Portals</h2>
-            <span id="notices-count" class="count-badge">0</span>
-          </div>
-          <span class="panel-note">Direct links</span>
-        </div>
-        <div id="notices-chips" class="chip-row" aria-label="Filter portal group"></div>
-        <div id="notices-list" class="item-list">
-          <p class="empty-state">Loading portals…</p>
-        </div>
-      </section>
-
+    <!-- Full-Window News Panel -->
+    <main class="news-main">
       <section class="panel news-panel" aria-labelledby="news-heading">
         <div class="panel-head">
           <div class="panel-title-wrap">
@@ -84,7 +84,7 @@
           </div>
         </div>
         <div id="news-tabs" class="tab-bar" role="tablist" aria-label="News categories"></div>
-        <div id="news-list" class="item-list">
+        <div id="news-list" class="news-grid">
           <p class="empty-state">Loading news…</p>
         </div>
       </section>
@@ -92,7 +92,7 @@
 
     <!-- Footer -->
     <footer class="footer">
-      <p id="footer-info">Notice buttons open official sites directly · News feeds refresh automatically every 3 hours via GitHub Actions.</p>
+      <p id="footer-info">Notice boxes open official portals directly · News feeds refresh automatically every 3 hours via GitHub Actions.</p>
     </footer>
   </div>
 
