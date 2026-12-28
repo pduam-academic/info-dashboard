@@ -229,6 +229,24 @@
       "label": "RHAC (Dudhnoi)",
       "group": "District & Council",
       "url": "https://rhac.assam.gov.in/"
+    },
+    {
+      "id": "welfare_bodoland",
+      "label": "Welfare of Bodoland",
+      "group": "District & Council",
+      "url": "https://welfareofbodoland.assam.gov.in/document/notifications"
+    },
+    {
+      "id": "btc_education",
+      "label": "BTC Education",
+      "group": "District & Council",
+      "url": "https://education.bodoland.gov.in/notices"
+    },
+    {
+      "id": "csb_btc",
+      "label": "CSB BTC",
+      "group": "District & Council",
+      "url": "https://www.centralselectionboard.com/"
     }
   ]
 }
