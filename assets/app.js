@@ -4,14 +4,13 @@
   const TZ = "Asia/Kolkata";
 
   const state = {
-    notices: [],
     news: [],
     categories: [],
     directPortals: [],
     status: null,
     search: "",
     source: "all",
-    noticeChip: "all",
+    portalGroup: "all",
     newsTab: "all",
     dateRange: "all",
   };
@@ -22,8 +21,6 @@
     healthPanel: document.getElementById("health-panel"),
     healthClose: document.getElementById("health-close"),
     healthGrid: document.getElementById("health-grid"),
-    portalsBar: document.getElementById("portals-bar"),
-    portalLinks: document.getElementById("portal-links"),
     searchInput: document.getElementById("search-input"),
     sourceFilter: document.getElementById("source-filter"),
     dateButtons: document.querySelectorAll(".date-btn"),
@@ -35,8 +32,6 @@
     newsTabs: document.getElementById("news-tabs"),
     newsList: document.getElementById("news-list"),
   };
-
-  /* ---------- Utilities ---------- */
 
   function escapeHtml(str) {
     return String(str ?? "")
@@ -105,7 +100,6 @@
       hour12: true,
     }).format(d);
 
-    // Date-only scrapes default to midnight (12:00 am); hide dummy midnight times
     const isMidnight = /^12:00\s*am$/i.test(istTimeParts.trim());
 
     if (itemKey === todayKey) {
@@ -161,26 +155,21 @@
     return (state.status && state.status.sources) || {};
   }
 
-  function getSourceList(groupType) {
-    const sources = Object.values(getSourcesMap());
-    if (groupType === "institutional") {
-      return sources.filter((s) => s.group === "institutional" && s.status !== "paused");
-    }
-    return sources.filter((s) => s.group !== "institutional" && s.status !== "paused");
+  function getActiveNewsSources() {
+    return Object.values(getSourcesMap()).filter(
+      (s) => s.group !== "institutional" && s.status !== "paused"
+    );
   }
-
-  /* ---------- Rendering: Header & Source Health ---------- */
 
   function renderHeaderAndHealth() {
     const updatedAt =
       (state.status && state.status.updated_at) ||
-      (state.notices[0] && state.notices[0].first_seen_at) ||
+      (state.news[0] && state.news[0].first_seen_at) ||
       null;
     els.lastUpdated.textContent = formatUpdatedTime(updatedAt);
 
-    const sources = Object.values(getSourcesMap());
-    const activeSources = sources.filter((s) => s.status !== "paused");
-    const degraded = activeSources.filter((s) => s.status === "degraded");
+    const sources = getActiveNewsSources();
+    const degraded = sources.filter((s) => s.status === "degraded");
 
     els.healthToggle.classList.remove("all-ok", "has-warning");
     if (degraded.length > 0) {
@@ -188,21 +177,18 @@
       els.healthToggle.textContent = `${degraded.length} source${degraded.length > 1 ? "s" : ""} degraded`;
     } else {
       els.healthToggle.classList.add("all-ok");
-      els.healthToggle.textContent = `All ${activeSources.length} sources live`;
+      els.healthToggle.textContent = `All ${sources.length} sources live`;
     }
 
     if (!sources.length) {
-      els.healthGrid.innerHTML = `<p class="empty-state">No source status data found.</p>`;
+      els.healthGrid.innerHTML = `<p class="empty-state">No feed status data found.</p>`;
       return;
     }
 
     els.healthGrid.innerHTML = sources
       .map((s) => {
         const dotClass = escapeHtml(s.status || "empty");
-        const countText =
-          s.status === "paused"
-            ? "Paused"
-            : `${s.item_count ?? 0} item${s.item_count === 1 ? "" : "s"} · ${s.status}`;
+        const countText = `${s.item_count ?? 0} item${s.item_count === 1 ? "" : "s"} · ${s.status}`;
         const errHtml = s.error
           ? `<div class="health-error">${escapeHtml(s.error)}</div>`
           : "";
@@ -222,76 +208,119 @@
       .join("");
   }
 
-  /* ---------- Rendering: Direct Portals Strip ---------- */
+  function populateSourceFilter() {
+    const newsSources = getActiveNewsSources();
+    let html = `<option value="all">All news sources</option>`;
+    html += newsSources
+      .map((s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)}</option>`)
+      .join("");
 
-  function renderDirectPortals() {
-    if (!els.portalsBar || !els.portalLinks) return;
-    const portals = state.directPortals.filter(
+    els.sourceFilter.innerHTML = html;
+    els.sourceFilter.value = newsSources.some((s) => s.id === state.source) ? state.source : "all";
+  }
+
+  function getValidPortals() {
+    return state.directPortals.filter(
       (p) => p && typeof p.url === "string" && /^https?:\/\//i.test(p.url.trim())
     );
-    if (!portals.length) {
-      els.portalsBar.hidden = true;
+  }
+
+  function renderPortalChips(allPortals) {
+    const groups = [];
+    allPortals.forEach((p) => {
+      const g = p.group || "Other";
+      if (!groups.includes(g)) groups.push(g);
+    });
+
+    if (state.portalGroup !== "all" && !groups.includes(state.portalGroup)) {
+      state.portalGroup = "all";
+    }
+
+    const chips = [
+      `<button type="button" class="chip ${state.portalGroup === "all" ? "active" : ""}" data-group="all">All</button>`,
+      ...groups.map(
+        (g) => `
+          <button type="button" class="chip ${state.portalGroup === g ? "active" : ""}" data-group="${escapeHtml(g)}">
+            ${escapeHtml(g)}
+          </button>
+        `
+      ),
+    ];
+
+    els.noticesChips.innerHTML = chips.join("");
+  }
+
+  function renderPortals() {
+    const allPortals = getValidPortals();
+    renderPortalChips(allPortals);
+
+    const query = state.search.trim().toLowerCase();
+    const filtered = allPortals.filter((p) => {
+      const groupName = p.group || "Other";
+      if (state.portalGroup !== "all" && groupName !== state.portalGroup) return false;
+      if (query) {
+        const hay = `${p.label || ""} ${groupName} ${p.id || ""}`.toLowerCase();
+        if (!hay.includes(query)) return false;
+      }
+      return true;
+    });
+
+    els.noticesCount.textContent = String(filtered.length);
+
+    if (!filtered.length) {
+      els.noticesList.innerHTML = `<p class="empty-state">No notice portals match your search.</p>`;
       return;
     }
 
-    els.portalLinks.innerHTML = portals
-      .map((p) => {
-        const label = escapeHtml(p.label || p.id || "Portal");
-        const group = p.group ? `${escapeHtml(p.group)} · ` : "";
-        return `
-          <a
-            class="portal-pill"
-            href="${safeUrl(p.url)}"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="${group}Open official portal in new tab"
-          >${label}<span class="portal-arrow" aria-hidden="true">↗</span></a>
-        `;
-      })
-      .join("");
+    const grouped = new Map();
+    filtered.forEach((p) => {
+      const g = p.group || "Other";
+      if (!grouped.has(g)) grouped.set(g, []);
+      grouped.get(g).push(p);
+    });
 
-    els.portalsBar.hidden = false;
+    const html = [];
+    grouped.forEach((items, groupName) => {
+      const cards = items
+        .map((p) => {
+          const label = escapeHtml(p.label || p.id || "Portal");
+          return `
+            <a
+              class="portal-card"
+              href="${safeUrl(p.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Open ${label} in a new tab"
+            >
+              <span class="portal-card-label">${label}</span>
+              <span class="portal-card-arrow" aria-hidden="true">↗</span>
+            </a>
+          `;
+        })
+        .join("");
+
+      html.push(`
+        <div class="portal-group">
+          <div class="portal-group-title">${escapeHtml(groupName)}</div>
+          <div class="portal-card-grid">${cards}</div>
+        </div>
+      `);
+    });
+
+    els.noticesList.innerHTML = html.join("");
   }
 
-  /* ---------- Rendering: Source Dropdown ---------- */
-
-  function populateSourceFilter() {
-    const instSources = getSourceList("institutional");
-    const newsSources = getSourceList("news");
-
-    let html = `<option value="all">All sources</option>`;
-    if (instSources.length) {
-      html += `<optgroup label="Official Institutions">`;
-      html += instSources
-        .map((s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)}</option>`)
-        .join("");
-      html += `</optgroup>`;
-    }
-    if (newsSources.length) {
-      html += `<optgroup label="News Outlets">`;
-      html += newsSources
-        .map((s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)}</option>`)
-        .join("");
-      html += `</optgroup>`;
-    }
-
-    els.sourceFilter.innerHTML = html;
-    els.sourceFilter.value = state.source;
-  }
-
-  /* ---------- Rendering: Feed Cards ---------- */
-
-  function renderItemCard(item, isNotice) {
+  function renderItemCard(item) {
     const badge = escapeHtml(item.badge || item.source_name || "");
     const freshness = getFreshnessBadge(item);
     const dateLabel = formatItemDate(item);
     const title = escapeHtml(item.title || "Untitled");
-    const summary = !isNotice && item.summary ? `<p class="item-summary">${escapeHtml(item.summary)}</p>` : "";
+    const summary = item.summary ? `<p class="item-summary">${escapeHtml(item.summary)}</p>` : "";
 
     return `
       <a class="feed-item" href="${safeUrl(item.url)}" target="_blank" rel="noopener noreferrer">
         <div class="feed-item-top">
-          <span class="source-badge ${isNotice ? "is-notice" : ""}">${badge}</span>
+          <span class="source-badge">${badge}</span>
           ${freshness ? `<span class="new-badge">${freshness}</span>` : ""}
           ${dateLabel ? `<span class="item-date">${escapeHtml(dateLabel)}</span>` : ""}
         </div>
@@ -300,54 +329,6 @@
       </a>
     `;
   }
-
-  /* ---------- Rendering: Notices Panel ---------- */
-
-  function renderNoticeChips() {
-    const instSources = getSourceList("institutional");
-    const activeKey = state.source !== "all" ? state.source : state.noticeChip;
-
-    const chips = [
-      `<button type="button" class="chip ${activeKey === "all" ? "active" : ""}" data-inst="all">All</button>`,
-      ...instSources.map((s) => {
-        const isActive = activeKey === s.id;
-        const warnDot = s.status === "degraded" ? `<span class="chip-dot" title="Temporarily degraded"></span>` : "";
-        return `
-          <button type="button" class="chip ${isActive ? "active" : ""}" data-inst="${escapeHtml(s.id)}">
-            ${escapeHtml(s.badge || s.name)}${warnDot}
-          </button>
-        `;
-      }),
-    ];
-
-    els.noticesChips.innerHTML = chips.join("");
-  }
-
-  function renderNotices() {
-    renderNoticeChips();
-
-    const query = state.search.trim().toLowerCase();
-    const filtered = state.notices.filter((item) => {
-      if (state.source !== "all" && item.source_id !== state.source) return false;
-      if (state.source === "all" && state.noticeChip !== "all" && item.source_id !== state.noticeChip) {
-        return false;
-      }
-      if (!matchesDateRange(item, state.dateRange)) return false;
-      if (!matchesSearch(item, query)) return false;
-      return true;
-    });
-
-    els.noticesCount.textContent = String(filtered.length);
-
-    if (!filtered.length) {
-      els.noticesList.innerHTML = `<p class="empty-state">No official notices match your current filters.</p>`;
-      return;
-    }
-
-    els.noticesList.innerHTML = filtered.map((item) => renderItemCard(item, true)).join("");
-  }
-
-  /* ---------- Rendering: News Panel ---------- */
 
   function renderNews() {
     const query = state.search.trim().toLowerCase();
@@ -393,28 +374,24 @@
       return;
     }
 
-    els.newsList.innerHTML = visibleNews.map((item) => renderItemCard(item, false)).join("");
+    els.newsList.innerHTML = visibleNews.map((item) => renderItemCard(item)).join("");
   }
-
-  /* ---------- Sync Controls & Re-render ---------- */
 
   function updateResetButton() {
     const isFiltered =
       state.search.trim() !== "" ||
       state.source !== "all" ||
-      state.noticeChip !== "all" ||
+      state.portalGroup !== "all" ||
       state.newsTab !== "all" ||
       state.dateRange !== "all";
     els.resetBtn.hidden = !isFiltered;
   }
 
   function renderAll() {
-    renderNotices();
+    renderPortals();
     renderNews();
     updateResetButton();
   }
-
-  /* ---------- Event Listeners ---------- */
 
   function bindEvents() {
     els.healthToggle.addEventListener("click", () => {
@@ -435,47 +412,42 @@
 
     els.sourceFilter.addEventListener("change", (e) => {
       state.source = e.target.value;
-      if (state.source === "all") {
-        state.noticeChip = "all";
-      } else {
-        const srcMeta = getSourcesMap()[state.source];
-        if (srcMeta && srcMeta.group !== "institutional") {
-          state.newsTab = "all";
-        }
+      if (state.source !== "all") {
+        state.newsTab = "all";
       }
-      renderAll();
+      renderNews();
+      updateResetButton();
     });
 
     els.dateButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
         state.dateRange = btn.dataset.range || "all";
         els.dateButtons.forEach((b) => b.classList.toggle("active", b === btn));
-        renderAll();
+        renderNews();
+        updateResetButton();
       });
     });
 
     els.noticesChips.addEventListener("click", (e) => {
       const btn = e.target.closest(".chip");
       if (!btn) return;
-      state.noticeChip = btn.dataset.inst || "all";
-      if (state.source !== "all") {
-        state.source = "all";
-        els.sourceFilter.value = "all";
-      }
-      renderAll();
+      state.portalGroup = btn.dataset.group || "all";
+      renderPortals();
+      updateResetButton();
     });
 
     els.newsTabs.addEventListener("click", (e) => {
       const btn = e.target.closest(".tab-btn");
       if (!btn) return;
       state.newsTab = btn.dataset.cat || "all";
-      renderAll();
+      renderNews();
+      updateResetButton();
     });
 
     els.resetBtn.addEventListener("click", () => {
       state.search = "";
       state.source = "all";
-      state.noticeChip = "all";
+      state.portalGroup = "all";
       state.newsTab = "all";
       state.dateRange = "all";
 
@@ -486,8 +458,6 @@
     });
   }
 
-  /* ---------- Load Data & Boot ---------- */
-
   async function fetchJson(path) {
     const res = await fetch(path, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status} loading ${path}`);
@@ -497,14 +467,15 @@
   async function init() {
     bindEvents();
     try {
-      const [noticesData, newsData, statusData, configData] = await Promise.all([
-        fetchJson("data/notices.json"),
+      const [newsData, statusData, configData] = await Promise.all([
         fetchJson("data/news.json"),
         fetchJson("data/status.json"),
-        fetchJson("config/sources.json").catch(() => ({})),
+        fetchJson("config/sources.json").catch((err) => {
+          console.error("Failed to load config/sources.json:", err);
+          return {};
+        }),
       ]);
 
-      state.notices = Array.isArray(noticesData.items) ? noticesData.items : [];
       state.news = Array.isArray(newsData.items) ? newsData.items : [];
       state.categories = Array.isArray(newsData.categories) ? newsData.categories : [];
       state.status = statusData || {};
@@ -514,7 +485,6 @@
           : [];
 
       renderHeaderAndHealth();
-      renderDirectPortals();
       populateSourceFilter();
       renderAll();
     } catch (err) {
@@ -522,7 +492,7 @@
       els.lastUpdated.textContent = "Unable to load data";
       els.healthToggle.textContent = "Load error";
       els.healthToggle.classList.add("has-warning");
-      const msg = `<p class="empty-state">Could not load feed data. Open this dashboard via Cloudflare Pages (or a local web server).</p>`;
+      const msg = `<p class="empty-state">Could not load dashboard data. Open this page via Cloudflare Pages (or a local web server).</p>`;
       els.noticesList.innerHTML = msg;
       els.newsList.innerHTML = msg;
     }
