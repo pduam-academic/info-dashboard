@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:58:57+05:30",
+  "updated_at": "2026-12-28T07:50:39+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -24,6 +24,84 @@
   ],
   "count": 100,
   "items": [
+    {
+      "id": "ee72933ce8381206",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Horoscope today, December 28, 2026: Check your astrological predictions here",
+      "url": "https://nenow.in/lifestyle/horoscope-today-december-28-2026-check-your-astrological-predictions-here.html",
+      "summary": "Horoscope Today | December 28, 2026: If you are interested in astrology, let us take you through what your day could look like. Here is the horoscope for December 28, 2026. Read...",
+      "published_at": "2026-12-28T06:30:00+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T06:30:00+05:30"
+    },
+    {
+      "id": "e2227f2efc91127b",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Tipra Motha dissolved all committees in a sudden move",
+      "url": "https://www.thehindu.com/news/national/tripura/tipra-motha-dissolved-all-committees-in-a-sudden-move/article71863782.ece",
+      "summary": "Though the party said the decision was part of an internal reshuffle matter, sources said the party felt to include leaders who are exclusively loyal to Pradyot Kishore Debbarman",
+      "published_at": "2026-12-28T06:24:44+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T06:24:44+05:30"
+    },
+    {
+      "id": "d3c27ff00a976b63",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
+      "url": "https://www.thehindu.com/news/national/maharashtra/manoj-jarange-ends-hunger-strike-on-ninth-day-after-government-assurances-warns-of-mumbai-agitation/article71862911.ece",
+      "summary": "Government agrees to begin making 58 lakh Kunbi records publicly available from December 28; Jarange gives government three months to fulfil its promises",
+      "published_at": "2026-12-28T06:17:11+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T06:17:11+05:30"
+    },
+    {
+      "id": "ab3e4cdca3acdc16",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
+      "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
+      "summary": "Mr. Amritpal, the chief of Waris Punjab De, has been held in Assam's Dibrugarh jail since his arrest in April 2023 following the February 2023 attack on the Ajnala police statio...",
+      "published_at": "2026-12-28T06:05:42+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T06:05:42+05:30"
+    },
+    {
+      "id": "4faac9229b9b9ecb",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Nature enthusiasts explore biodiversity at Narsingi",
+      "url": "https://www.thehindu.com/news/national/telangana/nature-enthusiasts-explore-biodiversity-at-narsingi/article71862046.ece",
+      "summary": "",
+      "published_at": "2026-12-28T05:57:50+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T05:57:50+05:30"
+    },
+    {
+      "id": "941eb693770eb2b4",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
+      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+      "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board’s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Ker...",
+      "published_at": "2026-12-28T05:44:48+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T05:44:48+05:30"
+    },
     {
       "id": "49775d6fe234641a",
       "source_id": "bbc_sport",
@@ -389,30 +467,17 @@
       "effective_date": "2026-12-28T01:39:43+05:30"
     },
     {
-      "id": "760a1d0fb7c9dcf1",
+      "id": "b8a30759fa47b952",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
       "badge": "Hindu",
       "category": "national",
-      "title": "K. Jayakumar, a devotee until the last breath and a lyricist of soul-stirring melodies",
-      "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
-      "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board’s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Ker...",
-      "published_at": "2026-12-28T01:32:11+05:30",
-      "first_seen_at": "2026-12-28T02:50:58+05:30",
-      "effective_date": "2026-12-28T01:32:11+05:30"
-    },
-    {
-      "id": "891e80a70a9b6945",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Punjab and Haryana HC sets aside Amritsar court order allowing Amritpal to attend Winter Session of Parliament",
-      "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
-      "summary": "Mr. Amritpal, the chief of Waris Punjab De, has been held in Assam's Dibrugarh jail since his arrest in April 2023 following the February 2023 attack on the Ajnala police statio...",
-      "published_at": "2026-12-28T01:15:09+05:30",
-      "first_seen_at": "2026-12-28T05:58:57+05:30",
-      "effective_date": "2026-12-28T01:15:09+05:30"
+      "title": "Fresh dog attacks spur local bodies in Ernakulam to step up population control efforts",
+      "url": "https://www.thehindu.com/news/national/kerala/local-bodies-in-ernakulam-step-up-efforts-to-curb-street-dog-population-amid-fresh-attacks/article71861552.ece",
+      "summary": "Kochi Corporation plans to extend anti-rabies vaccination to eastern parts of the city in January; Ernakulam district panchayat finalising plans to microchip street dogs",
+      "published_at": "2026-12-28T01:15:47+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T01:15:47+05:30"
     },
     {
       "id": "57d4971d38c7357d",
@@ -454,6 +519,19 @@
       "effective_date": "2026-12-28T00:37:14+05:30"
     },
     {
+      "id": "d95e569a57a54df6",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Poonoor river in Kozhikode set for new lease of life",
+      "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
+      "summary": "A total of 5,479 volunteers clear around 24,000 kg of waste from the river as part of a district-wide conservation initiative launched under the slogan ‘Let the Poonoor river sm...",
+      "published_at": "2026-12-28T00:21:55+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T00:21:55+05:30"
+    },
+    {
       "id": "a74d198e3ba03b85",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
@@ -467,6 +545,19 @@
       "effective_date": "2026-12-28T00:19:35+05:30"
     },
     {
+      "id": "c588d91cbedfba65",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Wisdom Islamic Organisation accuses Satheesan of taking soft stand on communalism",
+      "url": "https://www.thehindu.com/news/national/kerala/wisdom-islamic-organisation-accuses-satheesan-of-taking-soft-stand-on-communalism/article71861982.ece",
+      "summary": "Opposition to communalism and fascism must be reflected in actions and not remain confined to speeches and political campaigns, says the organisation",
+      "published_at": "2026-12-28T00:18:48+05:30",
+      "first_seen_at": "2026-12-28T07:50:39+05:30",
+      "effective_date": "2026-12-28T00:18:48+05:30"
+    },
+    {
       "id": "0a96f84aef200e6c",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
@@ -478,84 +569,6 @@
       "published_at": "2026-12-28T00:17:54+05:30",
       "first_seen_at": "2026-12-28T05:58:57+05:30",
       "effective_date": "2026-12-28T00:17:54+05:30"
-    },
-    {
-      "id": "83f3f5e3c5359ff5",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "T.N. govt. orders changes to Muthalvar Padaippagam after row over ‘TVK colours’",
-      "url": "https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-muthalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece",
-      "summary": "A senior GCC official says the government had made it clear that public buildings should not have colours associated with any political party; the issue was earlier raised at th...",
-      "published_at": "2026-12-28T00:05:45+05:30",
-      "first_seen_at": "2026-12-28T02:50:58+05:30",
-      "effective_date": "2026-12-28T00:05:45+05:30"
-    },
-    {
-      "id": "09e0d283faa096b3",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Congress, GFP and RGP finalise alliance for Goa polls",
-      "url": "https://www.thehindu.com/news/national/congress-gfp-and-rgp-finalise-alliance-for-goa-polls/article71862922.ece",
-      "summary": "D.K. Shivakumar says the three parties agreed to work together to form a government under the leadership of Congress",
-      "published_at": "2026-12-28T00:03:04+05:30",
-      "first_seen_at": "2026-12-28T02:50:58+05:30",
-      "effective_date": "2026-12-28T00:03:04+05:30"
-    },
-    {
-      "id": "a033ea27c6c1368d",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Pothole death: Collective seeks to draw public attention to persistent seepage, road safety issues",
-      "url": "https://www.thehindu.com/news/cities/chennai/pothole-death-collective-seeks-to-draw-public-attention-to-persistent-seepage-road-safety-issues/article71862151.ece",
-      "summary": "The collective sought the name of the contractor responsible for the work, details of whether the contract covered road laying, maintenance or patchwork, and the guarantee and w...",
-      "published_at": "2026-12-27T23:35:43+05:30",
-      "first_seen_at": "2026-12-28T05:58:57+05:30",
-      "effective_date": "2026-12-27T23:35:43+05:30"
-    },
-    {
-      "id": "16fe0c2d82177798",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "DPRs being prepared for four elevated corridors in Chennai: Gadkari",
-      "url": "https://www.thehindu.com/news/cities/chennai/dprs-being-prepared-for-four-elevated-corridors-in-chennai-gadkari/article71862717.ece",
-      "summary": "The corridors are: Maduravoyal to Chennai Outer Ring Road (CORR) junction (8.1 km), CORR Junction to Sriperumbudur (13 km), Madhavaram Junction to Sholavaram (10.4 km), and Urap...",
-      "published_at": "2026-12-27T23:34:12+05:30",
-      "first_seen_at": "2026-12-28T02:50:58+05:30",
-      "effective_date": "2026-12-27T23:34:12+05:30"
-    },
-    {
-      "id": "f2ef57cf3ee7513f",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/science-unites-a-divided-world-says-padma-shri-awardee-thalappil-pradeep/article71862598.ece",
-      "summary": "",
-      "published_at": "2026-12-27T23:31:04+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T23:31:04+05:30"
-    },
-    {
-      "id": "c907e47f57f20ad7",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Only two stanzas of Vande Mataram should be sung at official functions: Shivraj Tangadagi",
-      "url": "https://www.thehindu.com/news/national/karnataka/only-two-stanzas-of-vande-mataram-to-be-sung-at-official-functions-shivraj-tangadagi/article71861666.ece",
-      "summary": "‘We need not learn patriotism from BJP’; Minister warns of action against officials violating government order",
-      "published_at": "2026-12-27T23:22:10+05:30",
-      "first_seen_at": "2026-12-27T23:52:39+05:30",
-      "effective_date": "2026-12-27T23:22:10+05:30"
     },
     {
       "id": "b04ac4bae5d58bbe",
@@ -842,19 +855,6 @@
       "published_at": "2026-12-27T15:41:34+05:30",
       "first_seen_at": "2026-12-27T18:56:34+05:30",
       "effective_date": "2026-12-27T15:41:34+05:30"
-    },
-    {
-      "id": "c1576bca79d164cb",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Manipur faces 110–140 MW peak power deficit as hydro generation drops",
-      "url": "https://nenow.in/north-east-news/manipur/manipur-faces-110-140-mw-peak-power-deficit-as-hydro-generation-drops.html",
-      "summary": "Imphal: Manipur is grappling with an acute power deficit of 110 MW to 140 MW during peak hours as hydroelectric generation across the Northeast drops sharply due to receding wat...",
-      "published_at": "2026-12-27T15:32:46+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T15:32:46+05:30"
     },
     {
       "id": "6f465fdaf319c596",
