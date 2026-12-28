@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Info &amp; Notice Dashboard</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231e3a5f'/%3E%3Cpath d='M8 10h16M8 16h12M8 22h8' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="stylesheet" href="assets/style.css?v=2" />
 </head>
 <body>
   <div class="page-shell">
@@ -13,7 +13,7 @@
     <header class="top-bar">
       <div class="brand">
         <h1>Info &amp; Notice Dashboard</h1>
-        <p class="subtitle">Official circulars &amp; multi-domain news updates</p>
+        <p class="subtitle">Direct notice portals &amp; live news updates</p>
       </div>
       <div class="meta-bar">
         <span id="last-updated" class="updated-pill">Loading updates…</span>
@@ -26,16 +26,10 @@
     <!-- Collapsible Source Health Panel -->
     <section id="health-panel" class="health-panel" hidden>
       <div class="health-panel-head">
-        <h2>Source Status</h2>
+        <h2>News Feed Status</h2>
         <button id="health-close" class="text-btn" type="button">Close</button>
       </div>
       <div id="health-grid" class="health-grid"></div>
-    </section>
-
-    <!-- Direct Assam Govt. Portals Strip -->
-    <section id="portals-bar" class="portals-bar" aria-label="Direct Assam government portals" hidden>
-      <span class="portals-label">Assam Portals</span>
-      <div id="portal-links" class="portal-links"></div>
     </section>
 
     <!-- Global Search & Filters -->
@@ -44,17 +38,17 @@
         <input
           id="search-input"
           type="search"
-          placeholder="Search notices, exams, headlines…"
+          placeholder="Search portals or news headlines…"
           autocomplete="off"
         />
       </div>
 
       <div class="filter-group">
-        <select id="source-filter" aria-label="Filter by source">
-          <option value="all">All sources</option>
+        <select id="source-filter" aria-label="Filter news by source">
+          <option value="all">All news sources</option>
         </select>
 
-        <div class="date-segmented" role="group" aria-label="Filter by date">
+        <div class="date-segmented" role="group" aria-label="Filter news by date">
           <button type="button" class="date-btn" data-range="today">Today</button>
           <button type="button" class="date-btn" data-range="7d">7 Days</button>
           <button type="button" class="date-btn active" data-range="all">All</button>
@@ -66,19 +60,19 @@
       </div>
     </section>
 
-    <!-- Split Layout: Pinned Notices (Left) + Tabbed News (Right) -->
+    <!-- Split Layout: Grouped Direct Portals (Left) + Tabbed News (Right) -->
     <main class="dashboard-grid">
       <section class="panel notices-panel" aria-labelledby="notices-heading">
         <div class="panel-head">
           <div class="panel-title-wrap">
-            <h2 id="notices-heading">Official Notices</h2>
+            <h2 id="notices-heading">Notice Portals</h2>
             <span id="notices-count" class="count-badge">0</span>
           </div>
-          <span class="panel-note">Pinned</span>
+          <span class="panel-note">Direct links</span>
         </div>
-        <div id="notices-chips" class="chip-row" aria-label="Quick institution filter"></div>
+        <div id="notices-chips" class="chip-row" aria-label="Filter portal group"></div>
         <div id="notices-list" class="item-list">
-          <p class="empty-state">Loading notices…</p>
+          <p class="empty-state">Loading portals…</p>
         </div>
       </section>
 
@@ -98,10 +92,10 @@
 
     <!-- Footer -->
     <footer class="footer">
-      <p id="footer-info">External public updates only · Refreshed automatically every 3 hours via GitHub Actions.</p>
+      <p id="footer-info">Notice buttons open official sites directly · News feeds refresh automatically every 3 hours via GitHub Actions.</p>
     </footer>
   </div>
 
-  <script src="assets/app.js" defer></script>
+  <script src="assets/app.js?v=2" defer></script>
 </body>
 </html>
