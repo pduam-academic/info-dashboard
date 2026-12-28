@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:26:19+05:30",
+  "updated_at": "2026-12-28T09:14:20+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -37,17 +37,17 @@
   "count": 228,
   "items": [
     {
-      "id": "88e12472ecf43f90",
+      "id": "0b99c72acbbbba1b",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
       "badge": "Hindu",
       "category": "national",
-      "title": "Six young cricketers killed in a road accident in Kurnool district",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece",
-      "summary": "The Toofan Multi-Utility Vehicle (MUV) carrying the 16 youngsters rammed into a lorry parked on the roadside near Nalakadoddi Cross in Aspari mandal on the Kurnool-Bellary highway",
-      "published_at": "2026-12-28T08:20:27+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-28T08:20:27+05:30"
+      "title": "Winter Session of Parliament Day 5 LIVE: Lok Sabha expected to discuss on tribal developments",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+      "summary": "The government agreed to the discussion last week after Opposition members repeatedly disrupted proceedings",
+      "published_at": "2026-12-28T09:11:13+05:30",
+      "first_seen_at": "2026-12-28T09:14:20+05:30",
+      "effective_date": "2026-12-28T09:11:13+05:30"
     },
     {
       "id": "f5df53057f3725d3",
@@ -58,9 +58,9 @@
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "published_at": "2026-12-28T08:17:31+05:30",
+      "published_at": "2026-12-28T09:07:58+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-28T08:17:31+05:30"
+      "effective_date": "2026-12-28T09:07:58+05:30"
     },
     {
       "id": "9a904bc77d5870e8",
@@ -71,9 +71,74 @@
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "published_at": "2026-12-28T08:17:31+05:30",
+      "published_at": "2026-12-28T09:07:58+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-28T08:17:31+05:30"
+      "effective_date": "2026-12-28T09:07:58+05:30"
+    },
+    {
+      "id": "88e12472ecf43f90",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Six young cricketers killed in a road accident in Kurnool district",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece",
+      "summary": "The Toofan Multi-Utility Vehicle (MUV) carrying the 16 youngsters rammed into a lorry parked on the roadside near Nalakadoddi Cross in Aspari mandal on the Kurnool-Bellary highway",
+      "published_at": "2026-12-28T08:56:05+05:30",
+      "first_seen_at": "2026-12-28T08:26:19+05:30",
+      "effective_date": "2026-12-28T08:56:05+05:30"
+    },
+    {
+      "id": "0a96f84aef200e6c",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Hockey’s home turf in Haryana turns into a drug battleground",
+      "url": "https://www.thehindu.com/news/national/haryana/hockeys-home-turf-in-haryana-turns-into-a-drug-battleground/article71861891.ece",
+      "summary": "Sant Nagar, a Haryana village celebrated for producing international hockey players, is grappling with a deepening drug crisis that is devastating families, particularly those f...",
+      "published_at": "2026-12-28T08:55:29+05:30",
+      "first_seen_at": "2026-12-28T09:14:20+05:30",
+      "effective_date": "2026-12-28T08:55:29+05:30"
+    },
+    {
+      "id": "f85edab4ccc80ad8",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "published_at": "2026-12-28T08:40:33+05:30",
+      "first_seen_at": "2026-12-28T02:50:58+05:30",
+      "effective_date": "2026-12-28T08:40:33+05:30"
+    },
+    {
+      "id": "93d973c761a4a02c",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Two dead, seven injured as fire engulfs Delhi guest house; nine rescued",
+      "url": "https://www.thehindu.com/news/cities/Delhi/fire-in-oyo-guest-house-in-kabir-nagar-delhi/article71863862.ece",
+      "summary": "Woman among victims; basement blaze spreads through five-storey Muskan Guest House in northeast Delhi’s Kabir Nagar, with 10 fire service vehicles deployed",
+      "published_at": "2026-12-28T08:39:31+05:30",
+      "first_seen_at": "2026-12-28T09:14:20+05:30",
+      "effective_date": "2026-12-28T08:39:31+05:30"
+    },
+    {
+      "id": "f48d6b2e39aeb8c4",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+      "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece",
+      "summary": "Teams from ECL, Coal India, the Army and the NDRF were also working to install a third pump to boost dewatering capacity and speed up the process",
+      "published_at": "2026-12-28T08:34:39+05:30",
+      "first_seen_at": "2026-12-28T09:14:20+05:30",
+      "effective_date": "2026-12-28T08:34:39+05:30"
     },
     {
       "id": "ab3e4cdca3acdc16",
@@ -531,19 +596,6 @@
       "effective_date": "2026-12-28T02:39:17+05:30"
     },
     {
-      "id": "f85edab4ccc80ad8",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "published_at": "2026-12-28T02:38:48+05:30",
-      "first_seen_at": "2026-12-28T02:50:58+05:30",
-      "effective_date": "2026-12-28T02:38:48+05:30"
-    },
-    {
       "id": "e7d7fd14f8d1ba0a",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
@@ -609,19 +661,6 @@
       "effective_date": "2026-12-28T01:39:43+05:30"
     },
     {
-      "id": "b8a30759fa47b952",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Fresh dog attacks spur local bodies in Ernakulam to step up population control efforts",
-      "url": "https://www.thehindu.com/news/national/kerala/local-bodies-in-ernakulam-step-up-efforts-to-curb-street-dog-population-amid-fresh-attacks/article71861552.ece",
-      "summary": "Kochi Corporation plans to extend anti-rabies vaccination to eastern parts of the city in January; Ernakulam district panchayat finalising plans to microchip street dogs",
-      "published_at": "2026-12-28T01:15:47+05:30",
-      "first_seen_at": "2026-12-28T07:50:39+05:30",
-      "effective_date": "2026-12-28T01:15:47+05:30"
-    },
-    {
       "id": "4828d3556f43b7bf",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -672,45 +711,6 @@
       "published_at": "2026-12-28T00:37:14+05:30",
       "first_seen_at": "2026-12-28T02:50:58+05:30",
       "effective_date": "2026-12-28T00:37:14+05:30"
-    },
-    {
-      "id": "d95e569a57a54df6",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Poonoor river in Kozhikode set for new lease of life",
-      "url": "https://www.thehindu.com/news/national/kerala/poonoor-river-in-kozhikode-set-for-new-lease-of-life/article71861822.ece",
-      "summary": "A total of 5,479 volunteers clear around 24,000 kg of waste from the river as part of a district-wide conservation initiative launched under the slogan ‘Let the Poonoor river sm...",
-      "published_at": "2026-12-28T00:21:55+05:30",
-      "first_seen_at": "2026-12-28T07:50:39+05:30",
-      "effective_date": "2026-12-28T00:21:55+05:30"
-    },
-    {
-      "id": "a74d198e3ba03b85",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Girl dies after falling into uncovered well in Kasaragod",
-      "url": "https://www.thehindu.com/news/national/kerala/girl-dies-after-falling-into-uncovered-well-in-kasaragod/article71861899.ece",
-      "summary": "",
-      "published_at": "2026-12-28T00:19:35+05:30",
-      "first_seen_at": "2026-12-28T02:50:58+05:30",
-      "effective_date": "2026-12-28T00:19:35+05:30"
-    },
-    {
-      "id": "c588d91cbedfba65",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Wisdom Islamic Organisation accuses Satheesan of taking soft stand on communalism",
-      "url": "https://www.thehindu.com/news/national/kerala/wisdom-islamic-organisation-accuses-satheesan-of-taking-soft-stand-on-communalism/article71861982.ece",
-      "summary": "Opposition to communalism and fascism must be reflected in actions and not remain confined to speeches and political campaigns, says the organisation",
-      "published_at": "2026-12-28T00:18:48+05:30",
-      "first_seen_at": "2026-12-28T07:50:39+05:30",
-      "effective_date": "2026-12-28T00:18:48+05:30"
     },
     {
       "id": "b04ac4bae5d58bbe",
@@ -802,6 +802,19 @@
       "published_at": "2026-12-27T22:30:00+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-27T22:30:00+05:30"
+    },
+    {
+      "id": "35d8348673237da7",
+      "source_id": "the_hindu_education",
+      "source_name": "The Hindu Education",
+      "badge": "Hindu Edu",
+      "category": "education",
+      "title": "What does ‘banner year’ mean?",
+      "url": "https://www.thehindu.com/education/what-does-banner-year-mean/article71862810.ece",
+      "summary": "",
+      "published_at": "2026-12-27T22:28:27+05:30",
+      "first_seen_at": "2026-12-28T09:14:20+05:30",
+      "effective_date": "2026-12-27T22:28:27+05:30"
     },
     {
       "id": "8437484055e3208b",
@@ -1816,19 +1829,6 @@
       "published_at": "2026-12-26T11:22:38+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-26T11:22:38+05:30"
-    },
-    {
-      "id": "7314cb3bf6572680",
-      "source_id": "the_hindu_education",
-      "source_name": "The Hindu Education",
-      "badge": "Hindu Edu",
-      "category": "education",
-      "title": "Why students don’t need to say ‘yes’ to every opportunity",
-      "url": "https://www.thehindu.com/education/why-students-dont-need-to-say-yes-to-every-opportunity/article71847996.ece",
-      "summary": "Why meaningful experiences matter more than a résumé packed with multiple activities",
-      "published_at": "2026-12-26T11:22:04+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-26T11:22:04+05:30"
     },
     {
       "id": "a8724846828b1b86",
