@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:24:52+05:30",
+  "updated_at": "2026-12-29T10:23:48+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -37,6 +37,318 @@
   "count": 228,
   "items": [
     {
+      "id": "b32b82b82ca8f036",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Northeast monsoon deficit: Tamil Nadu govt. declares entire State drought-affected",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
+      "summary": "CM Vijay orders ₹3,000 crore relief; another ₹3,000 crore allocated for rural employment generation under VB-G RAM G",
+      "published_at": "2026-12-29T10:12:17+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T10:12:17+05:30"
+    },
+    {
+      "id": "450364c035347276",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+      "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
+      "published_at": "2026-12-29T09:52:01+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:52:01+05:30"
+    },
+    {
+      "id": "820fa6c08d899fd4",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Bengal mine blast: Rescue operation enters 16th day, 20 still feared trapped",
+      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/article71867406.ece",
+      "summary": "According to the latest Eastern Coalfields Limited (ECL) bulletin, nearly 300 mine rescue team deployments have been undertaken since the December 13 explosion",
+      "published_at": "2026-12-29T09:51:02+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:51:02+05:30"
+    },
+    {
+      "id": "ce55d62b6071c697",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "ABSU seeks urgent education reforms, faster implementation of Bodo Peace Accord",
+      "url": "https://assamtribune.com/assam/absu-seeks-urgent-education-reforms-faster-implementation-of-bodo-peace-accord-1624444",
+      "summary": "The organisation has called for action on multiple fronts, including the proposed 125th Constitutional Amendment and territorial expansion of the Bodoland Territorial Region.",
+      "published_at": "2026-12-29T09:50:50+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:50:50+05:30"
+    },
+    {
+      "id": "ea2315fbd7604927",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+      "url": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece",
+      "summary": "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
+      "published_at": "2026-12-29T09:49:28+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:49:28+05:30"
+    },
+    {
+      "id": "951ddcecad04ca2f",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
+      "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
+      "summary": "The office of the Charity Commissioner, Maharashtra (CCM), will be \"constrained\" to take legal action as permissible under the law if there is no resolution",
+      "published_at": "2026-12-29T09:45:55+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:45:55+05:30"
+    },
+    {
+      "id": "dcf543f2586a1e0c",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Hospital declares newborn dead, tries to sell baby in Telangana’s Medak",
+      "url": "https://www.thehindu.com/news/national/telangana/hospital-declares-newborn-dead-tries-to-sell-baby-in-medak/article71865679.ece",
+      "summary": "Four arrested, including nursing home managing director and his brother, while doctor named in the case remains absconding",
+      "published_at": "2026-12-29T09:40:43+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:40:43+05:30"
+    },
+    {
+      "id": "6814d32b5429afa5",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+      "url": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece",
+      "summary": "The share of those not wearing helmets continue to account for more than half the deaths even as fatalities of two-wheeler users in road accidents go up",
+      "published_at": "2026-12-29T09:38:35+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:38:35+05:30"
+    },
+    {
+      "id": "e4c3fefc291a3f7e",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "TB wards to be set up in five government hospitals in Tamil Nadu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
+      "summary": "The wards will be set up at government medical college hospitals at Erode, Kanniyakumari, Tiruvarur, Dharmapuri, and Government Hospital, Capper Hill at Cuddalore, at a cost of...",
+      "published_at": "2026-12-29T09:37:01+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:37:01+05:30"
+    },
+    {
+      "id": "dc72d8d06253849b",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Health and education as job creators",
+      "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
+      "summary": "The two sectors work on both the supply and the demand sides of the labour market; while the supply-side effects of creating a steady pool of healthy and educated/skilled worker...",
+      "published_at": "2026-12-29T09:36:46+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:36:46+05:30"
+    },
+    {
+      "id": "7fad79e18863eda4",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
+      "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+      "summary": "Data compiled by Keralam Health authorities indicate there have been 45 deaths at Sabarimala in 2025-2026 season, of which 44 were due to cardiac events, in addition to cardiac-...",
+      "published_at": "2026-12-29T09:36:34+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:36:34+05:30"
+    },
+    {
+      "id": "f7f127a8cc104f4c",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "Akhil Gogoi makes ‘last appeal’ to Assam CM for flood compensation to 74,978 families",
+      "url": "https://assamtribune.com/assam/akhil-gogoi-makes-last-appeal-to-assam-cm-for-flood-compensation-to-74978-families-1624443",
+      "summary": "Gogoi has called for a second list of beneficiaries, alleging irregularities in the survey process and exclusion of thousands of eligible households.",
+      "published_at": "2026-12-29T09:36:21+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:36:21+05:30"
+    },
+    {
+      "id": "9cbc4b4e02f8109a",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "From euphoria to rout: Gold and silver suffer a spectacular reversal in 2026",
+      "url": "https://www.thehindu.com/business/from-euphoria-to-rout-gold-and-silver-suffer-a-spectacular-reversal-in-2026/article71859314.ece",
+      "summary": "The WGC’s outlook for 2027 suggests that gold’s performance will largely depend on the global macroeconomic environment.",
+      "published_at": "2026-12-29T09:36:04+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:36:04+05:30"
+    },
+    {
+      "id": "39fac1ca72f260a0",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Telangana SIR: Speaking orders not handed, deleted voters deprived of their right to appeal",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-speaking-orders-not-handed-deleted-voters-deprived-of-their-right-to-appeal/article71865910.ece",
+      "summary": "As many as 74,49,957 voters have been removed from the electoral rolls in Telangana as part of the SIR, but none of those removed have been served copies of the speaking orders...",
+      "published_at": "2026-12-29T09:33:28+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:33:28+05:30"
+    },
+    {
+      "id": "7b864a5fc0180f2d",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Human-animal conflict: ₹8-crore project to radio-collar elephants in Kodagu and Hassan",
+      "url": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-8-crore-project-to-radio-collar-elephants-in-kodagu-and-hassan/article71865707.ece",
+      "summary": "Principal Chief Conservator of Forests (Wildlife), Karnataka, Kumar Pushkar, says this is the biggest such project to be undertaken in India.",
+      "published_at": "2026-12-29T09:27:53+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:27:53+05:30"
+    },
+    {
+      "id": "e6ee756a7a61e4ba",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
+      "summary": "Karnataka has scrapped 17,932 vehicles since 2023-24, including 13,111 private and 4,821 government vehicles. However, the State has only three operational Registered Vehicle Sc...",
+      "published_at": "2026-12-29T09:25:04+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:25:04+05:30"
+    },
+    {
+      "id": "fbe0906402268fe4",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "Beyond tea garden wages, Dirai women explore livelihood through mushroom cultivation",
+      "url": "https://assamtribune.com/assam/beyond-tea-garden-wages-dirai-women-explore-livelihood-through-mushroom-cultivation-1624442",
+      "summary": "With technical training and institutional support, women from four tea estates are gaining skills in mushroom production, packaging and marketing.",
+      "published_at": "2026-12-29T09:19:10+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:19:10+05:30"
+    },
+    {
+      "id": "5ae5901fe1ba2e49",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Daily Quiz: On founding day of Indian National Congress",
+      "url": "https://www.thehindu.com/news/national/daily-quiz-on-founding-day-of-indian-national-congress/article71863622.ece",
+      "summary": "A quiz on the 141st founding day of the Indian National Congress (INC)",
+      "published_at": "2026-12-29T09:18:37+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:18:37+05:30"
+    },
+    {
+      "id": "06656ba1669c9708",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Karnataka Chief Minister rules out release of water for irrigation",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
+      "summary": "He said the government was also concerned about conserving groundwater and would not permit the drilling of new borewells except for drinking water purposes",
+      "published_at": "2026-12-29T09:16:56+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:16:56+05:30"
+    },
+    {
+      "id": "df6996a93c38f8a7",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Assam: Rural healthcare and infrastructure gaps exposed by two deaths in Tinsukia",
+      "url": "https://nenow.in/north-east-news/assam/assam-rural-healthcare-and-infrastructure-gaps-exposed-by-two-deaths-in-tinsukia.html",
+      "summary": "Doomdooma: What does democracy mean to people living in villages where access to a doctor remains difficult, higher education requires travelling several kilometres and even ret...",
+      "published_at": "2026-12-29T09:16:32+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T09:16:32+05:30"
+    },
+    {
+      "id": "d0727a95682167dc",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "In 2026, India’s space economy fell out of step with the space programme",
+      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+      "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that eve...",
+      "published_at": "2026-12-29T08:44:49+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T08:44:49+05:30"
+    },
+    {
+      "id": "05d44e36cedf4a0b",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Proposed Rupai-Pasighat railway corridor raises concerns over ecological impact",
+      "url": "https://nenow.in/north-east-news/assam/proposed-rupai-pasighat-railway-corridor-raises-concerns-over-ecological-impact.html",
+      "summary": "Doomdooma: A proposed railway corridor linking Rupai in Assam’s Tinsukia district with Parshuram Kund and Pasighat in Arunachal Pradesh has renewed hopes of improved regional co...",
+      "published_at": "2026-12-29T08:41:22+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T08:41:22+05:30"
+    },
+    {
+      "id": "f8e4b64d7ad4f80a",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation",
+      "url": "https://www.thehindu.com/news/cities/Madurai/cpim-accuses-centre-state-of-holding-back-funds-for-madurai-corporation/article71866126.ece",
+      "summary": "The Corporation’s annual revenue was around ₹946 crore against an expenditure of nearly ₹1,020 crore",
+      "published_at": "2026-12-29T08:24:26+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T08:24:26+05:30"
+    },
+    {
+      "id": "b638b17116ee0714",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Manipur: IDPs demand rehabilitation roadmap as Meitei Society condemns Lucky Bhau Jadhav’s remarks",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-idps-demand-rehabilitation-roadmap-as-meitei-society-condemns-lucky-bhau-jadhavs-remarks.html",
+      "summary": "Guwahati: Internally displaced persons (IDPs) living in relief camps across Manipur have urged the state government to formulate a clear roadmap for their rehabilitation and fac...",
+      "published_at": "2026-12-29T08:02:13+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T08:02:13+05:30"
+    },
+    {
       "id": "75282b774c99451c",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
@@ -45,9 +357,87 @@
       "title": "Year of layoffs, stagnant pay for Keralam’s salaried class",
       "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
       "summary": "Retaining job was the biggest challenge in the IT sector; 2027 is unlikely to be any different, say techies",
-      "published_at": "2026-12-29T06:00:53+05:30",
+      "published_at": "2026-12-29T07:46:24+05:30",
       "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T06:00:53+05:30"
+      "effective_date": "2026-12-29T07:46:24+05:30"
+    },
+    {
+      "id": "d705afe220cd5e38",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Sheikh Hasina cleared Indian immigration on her own passport",
+      "url": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece",
+      "summary": "Senior official says she was allowed to clear Indian immigration at Petrapole as Indian authorities did not get any written notice of Dhaka’s decisions to revoke her diplomatic...",
+      "published_at": "2026-12-29T07:34:52+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T07:34:52+05:30"
+    },
+    {
+      "id": "4bb85be1248e0d1d",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
+      "url": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
+      "summary": "The culprit was found to be a bacterium in the cotton bollworms’ gut that, instead of being damaged by the insecticide, used it as a nutrition source",
+      "published_at": "2026-12-29T07:17:34+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T07:17:34+05:30"
+    },
+    {
+      "id": "a08b7358102f4a2d",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Manipur: CISF seizes 538 grams of suspected heroin from two passengers at Imphal airport",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-cisf-seizes-538-grams-of-suspected-heroin-from-two-passengers-at-imphal-airport.html",
+      "summary": "Imphal: Central Industrial Security Force (CISF) personnel seized around 538 grams of suspected heroin from two passengers bound for Guwahati at Imphal International Airport on...",
+      "published_at": "2026-12-29T07:15:41+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T07:15:41+05:30"
+    },
+    {
+      "id": "d108354c44e28db3",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Horoscope today, December 29, 2026: Check your astrological predictions here",
+      "url": "https://nenow.in/top-news/horoscope-today-december-29-2026-check-your-astrological-predictions-here.html",
+      "summary": "Horoscope Today | December 29, 2026: If you are interested in astrology, let us take you through what your day could look like. Here is the horoscope for December 29, 2026. Read...",
+      "published_at": "2026-12-29T06:30:00+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T06:30:00+05:30"
+    },
+    {
+      "id": "b457d2c703813fca",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "SpiceJet will not shut down: CMD Ajay Singh",
+      "url": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
+      "summary": "He said the airline had received just ₹150 crore of ₹1,500 crore in announced government support, and urged employees to press for the balance",
+      "published_at": "2026-12-29T06:29:30+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T06:29:30+05:30"
+    },
+    {
+      "id": "5afbc9a0aed41bd6",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+      "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+      "summary": "Banks were also asked to implement guidelines issued through various advisories of the government and the Reserve Bank of India (RBI) to safeguard banking services from cyber at...",
+      "published_at": "2026-12-29T06:11:04+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-29T06:11:04+05:30"
     },
     {
       "id": "6a9404a533b815e0",
@@ -89,19 +479,6 @@
       "effective_date": "2026-12-29T04:40:35+05:30"
     },
     {
-      "id": "741b05d29e425700",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
-      "summary": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a p...",
-      "published_at": "2026-12-29T04:29:00+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T04:29:00+05:30"
-    },
-    {
       "id": "d1979b00681a8faa",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -113,58 +490,6 @@
       "published_at": "2026-12-29T04:00:28+05:30",
       "first_seen_at": "2026-12-29T06:24:52+05:30",
       "effective_date": "2026-12-29T04:00:28+05:30"
-    },
-    {
-      "id": "657fef0783367b4e",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
-      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
-      "summary": "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the...",
-      "published_at": "2026-12-29T03:32:55+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T03:32:55+05:30"
-    },
-    {
-      "id": "6af179cea10b316e",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
-      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "summary": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such a...",
-      "published_at": "2026-12-29T03:16:39+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-29T03:16:39+05:30"
-    },
-    {
-      "id": "fe2f7d1491d50c9c",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Four soldiers feared dead in Kashmir avalanches",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
-      "summary": "Lieutenant Governor reviews situation and orders all possible assistance in Kupwara",
-      "published_at": "2026-12-29T03:13:15+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T03:13:15+05:30"
-    },
-    {
-      "id": "68dcf78be72989ae",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
-      "url": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece",
-      "summary": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, i...",
-      "published_at": "2026-12-29T03:05:20+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T03:05:20+05:30"
     },
     {
       "id": "dde8ad59260a0452",
@@ -180,32 +505,6 @@
       "effective_date": "2026-12-29T02:57:00+05:30"
     },
     {
-      "id": "3858fe9f35615fc5",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Calcutta High Court directs DIG CID to probe into Rubel Sheikh’s encounter",
-      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece",
-      "summary": "The court has highlighted that there is no document on record to substantiate the allegations over the manner of Rubel’s arrest and then being killed in a police firing. In such...",
-      "published_at": "2026-12-29T02:48:22+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T02:48:22+05:30"
-    },
-    {
-      "id": "b51c82b1e1597c57",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "SpiceJet CMD rules out shutdown",
-      "url": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
-      "summary": "He said the airline had received just ₹150 crore of ₹1,500 crore in announced government support, and urged employees to press for the balance",
-      "published_at": "2026-12-29T02:34:39+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T02:34:39+05:30"
-    },
-    {
       "id": "221b82ee50bebe56",
       "source_id": "phys_org_physics",
       "source_name": "Phys.org Physics",
@@ -217,19 +516,6 @@
       "published_at": "2026-12-29T02:30:01+05:30",
       "first_seen_at": "2026-12-29T02:58:05+05:30",
       "effective_date": "2026-12-29T02:30:01+05:30"
-    },
-    {
-      "id": "ecc13c39aa624e48",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
-      "url": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
-      "summary": "The Justice B.P. Katakey Commission rejects the State government’s claim that such activities have stopped",
-      "published_at": "2026-12-29T02:08:09+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T02:08:09+05:30"
     },
     {
       "id": "d73c311b08a8c7af",
@@ -245,45 +531,6 @@
       "effective_date": "2026-12-29T02:03:01+05:30"
     },
     {
-      "id": "2fbb8246c586f58a",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Forest dept. steps up vigil after leopard sighting report at Panunda in Kannur",
-      "url": "https://www.thehindu.com/news/national/kerala/forest-dept-steps-up-vigil-after-leopard-sighting-report-at-panunda-in-kannur/article71865920.ece",
-      "summary": "The first report came from Panunda, where a resident claimed to have seen a leopard near his house around midnight on Sunday",
-      "published_at": "2026-12-29T01:46:24+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T01:46:24+05:30"
-    },
-    {
-      "id": "1384e5fdbfbff134",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Bar hotels in Kochi asked to arrange drivers to prevent drunk driving during New Year celebrations",
-      "url": "https://www.thehindu.com/news/national/kerala/bar-hotels-in-kochi-asked-to-arrange-drivers-to-prevent-drunk-driving-during-new-year-celebrations/article71866403.ece",
-      "summary": "The circular, addressed to bar hotel managers, directs them to arrange professional drivers or tie up with designated driver services to assist customers who are found to be int...",
-      "published_at": "2026-12-29T01:43:37+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T01:43:37+05:30"
-    },
-    {
-      "id": "c7a912d78ed7cc14",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Bihar CM Samrat Choudhary to hold his first ever ‘Cabinet meeting’ out of Patna on December 30, 2026",
-      "url": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
-      "summary": "Mr. Choudhary will chair the meeting at the ‘Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex’ in Vaishali at 12:30 pm, a Cabinet Secretariat Department’s notification said.",
-      "published_at": "2026-12-29T01:41:07+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T01:41:07+05:30"
-    },
-    {
       "id": "1493f3159bca6403",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -295,58 +542,6 @@
       "published_at": "2026-12-29T01:38:37+05:30",
       "first_seen_at": "2026-12-29T02:58:05+05:30",
       "effective_date": "2026-12-29T01:38:37+05:30"
-    },
-    {
-      "id": "568477e56847f323",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Side-wheel scooters to give persons with disabilities greater mobility",
-      "url": "https://www.thehindu.com/news/national/kerala/side-wheel-scooters-to-give-persons-with-disabilities-greater-mobility/article71864788.ece",
-      "summary": "",
-      "published_at": "2026-12-29T01:37:56+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T01:37:56+05:30"
-    },
-    {
-      "id": "77043efe866f1c96",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Political blame game erupts over ‘fatal duress’ faced by K. Jayakumar",
-      "url": "https://www.thehindu.com/news/national/kerala/political-blame-game-erupts-over-fatal-duress-faced-by-k-jayakumar/article71865698.ece",
-      "summary": "CPI(M) blames Congress MLA for starting a character assassination campaign against Jayakumar following the recent crisis at Sabarimala; former CM Antony says the veteran bureauc...",
-      "published_at": "2026-12-29T01:35:20+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T01:35:20+05:30"
-    },
-    {
-      "id": "87a91a55cfcb64ae",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Demand to ease traffic congestion, augment ferry services to West Kochi amid festive rush",
-      "url": "https://www.thehindu.com/news/national/kerala/demand-to-clear-road-bottlenecks-deploy-more-ferries-to-west-kochi-amid-festive-rush/article71864970.ece",
-      "summary": "An estimated 15 lakh people expected to converge on Fort Kochi for New Year’s Eve celebrations; construction of 19 new ferries for the SWTD has been held up indefinitely due to...",
-      "published_at": "2026-12-29T01:33:17+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T01:33:17+05:30"
-    },
-    {
-      "id": "d978f7f0bd981a0a",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Karnataka CM seeks appointment with PM Modi for all-party delegation on drought",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
-      "summary": "D.K. Shivakumar also invites Leader of the Opposition in the Legislative Assembly R. Ashok to join the delegation in the interest of the State",
-      "published_at": "2026-12-29T01:30:14+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T01:30:14+05:30"
     },
     {
       "id": "c4336a17e2d391ec",
@@ -375,19 +570,6 @@
       "effective_date": "2026-12-29T01:17:10+05:30"
     },
     {
-      "id": "5a1ff593834e15c0",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Winter Session of Parliament Day 5 updates: Not ashamed to be called 'vanvasi', says Minister Oram; Rahul Gandhi accuses Modi government of attacking Adivasi rights",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "summary": "Speaking during the Lok Sabha discussion on tribal rights, Rahul Gandhi said the term 'Adivasi' recognised them as the original inhabitants of the country, while the use of 'Van...",
-      "published_at": "2026-12-29T01:07:36+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T01:07:36+05:30"
-    },
-    {
       "id": "b420d230089239fb",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -399,19 +581,6 @@
       "published_at": "2026-12-29T00:55:37+05:30",
       "first_seen_at": "2026-12-29T02:58:05+05:30",
       "effective_date": "2026-12-29T00:55:37+05:30"
-    },
-    {
-      "id": "375bfb58dc1deda4",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Telangana CM Revanth Reddy assures journalists on house sites, Press Club land lease",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-revanth-reddy-assures-journalists-on-house-sites-press-club-land-lease/article71866304.ece",
-      "summary": "",
-      "published_at": "2026-12-29T00:55:03+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T00:55:03+05:30"
     },
     {
       "id": "104561ca234b118f",
@@ -518,6 +687,19 @@
       "effective_date": "2026-12-28T22:55:57+05:30"
     },
     {
+      "id": "2824351b8750568d",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "A rooftop sunbath opens a window into the secret life of light",
+      "url": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
+      "summary": "The nature of light was one of the biggest puzzles of physics as scientists went back and forth between the wave and particle pictures before ending up with the wave-particle du...",
+      "published_at": "2026-12-28T22:54:50+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-28T22:54:50+05:30"
+    },
+    {
       "id": "23c9eb23da1ad24b",
       "source_id": "northeast_now",
       "source_name": "Northeast Now",
@@ -609,19 +791,6 @@
       "effective_date": "2026-12-28T21:51:26+05:30"
     },
     {
-      "id": "7b69ee4e48ce7245",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Rahul Gandhi warns tribal unrest is ‘just the beginning’, challenges BJP-RSS’s ‘Vanvasi’ narrative",
-      "url": "https://nenow.in/national/rahul-gandhi-warns-tribal-unrest-is-just-the-beginning-challenges-bjp-rsss-vanvasi-narrative.html",
-      "summary": "Guwahati: Leader of Opposition in the Lok Sabha Rahul Gandhi on Monday accused the BJP-led government of undermining the rights of Adivasis over their land, forests and water, w...",
-      "published_at": "2026-12-28T21:51:00+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T21:51:00+05:30"
-    },
-    {
       "id": "0e26a729e4dd544c",
       "source_id": "the_hindu_business",
       "source_name": "The Hindu Business",
@@ -659,32 +828,6 @@
       "published_at": "2026-12-28T21:35:27+05:30",
       "first_seen_at": "2026-12-29T00:01:22+05:30",
       "effective_date": "2026-12-28T21:35:27+05:30"
-    },
-    {
-      "id": "d14eff62b0e5e66b",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Manipur: At least seven Naga civilians killed, two injured in Kamjong ambush",
-      "url": "https://nenow.in/north-east-news/manipur/manipur-at-least-seven-naga-civilians-killed-two-injured-in-kamjong-ambush.html",
-      "summary": "Imphal: At least seven Naga civilians were killed and two others injured in an ambush by suspected Kuki militants along the Kamjong–Chatric road in Manipur’s Kamjong district on...",
-      "published_at": "2026-12-28T21:32:47+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T21:32:47+05:30"
-    },
-    {
-      "id": "1ae9090cc3cf2f44",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Tripura govt signs MoUs with IIT Madras, Google to bridge rural-urban learning gap",
-      "url": "https://nenow.in/north-east-news/tripura/tripura-govt-signs-mous-with-iit-madras-google-to-bridge-rural-urban-learning-gap.html",
-      "summary": "Agartala: Tripura Chief Minister Manik Saha on Monday said the state government has taken steps to leverage technology and artificial intelligence to improve the quality of scho...",
-      "published_at": "2026-12-28T21:18:25+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T21:18:25+05:30"
     },
     {
       "id": "64843f4207b3dfec",
@@ -752,19 +895,6 @@
       "effective_date": "2026-12-28T21:00:19+05:30"
     },
     {
-      "id": "d00a4fba7bb7ac36",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Assam Congress renews push for Accord safeguards, demands formal NRC recognition",
-      "url": "https://nenow.in/north-east-news/assam/assam-congress-renews-push-for-accord-safeguards-demands-formal-nrc-recognition.html",
-      "summary": "Guwahati: The Assam Pradesh Congress Committee (APCC) has adopted a resolution demanding full implementation of the Assam Accord, including Clause 6, and formal recognition of t...",
-      "published_at": "2026-12-28T21:00:00+05:30",
-      "first_seen_at": "2026-12-28T21:06:43+05:30",
-      "effective_date": "2026-12-28T21:00:00+05:30"
-    },
-    {
       "id": "e3ccbc710db6dc26",
       "source_id": "the_verge_ai",
       "source_name": "The Verge AI",
@@ -778,17 +908,69 @@
       "effective_date": "2026-12-28T20:43:10+05:30"
     },
     {
-      "id": "aff6b2b624ed6b98",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Arunachal: Dong Valley to host second Sunrise Festival from December 30",
-      "url": "https://nenow.in/north-east-news/arunachal-pradesh/arunachal-dong-valley-to-host-second-sunrise-festival-from-december-30.html",
-      "summary": "Guwahati: Dong Valley in Arunachal Pradesh’s Anjaw district will host the second Sunrise Festival from December 30 to January 1, offering visitors an opportunity to experience t...",
-      "published_at": "2026-12-28T20:32:18+05:30",
-      "first_seen_at": "2026-12-28T21:06:43+05:30",
-      "effective_date": "2026-12-28T20:32:18+05:30"
+      "id": "e796d29385c3ca4f",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "The sign language, heard at last in India",
+      "url": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
+      "summary": "Although the third edition of the ISL Dictionary has 10,000 words, including many medical and technical terms, there remain many words for which there are no definitive signs",
+      "published_at": "2026-12-28T20:36:26+05:30",
+      "first_seen_at": "2026-12-28T08:26:19+05:30",
+      "effective_date": "2026-12-28T20:36:26+05:30"
+    },
+    {
+      "id": "1e48aeab1ff31530",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "Listen to music and read books to improve mental health",
+      "url": "https://www.thehindu.com/sci-tech/science/listen-to-music-and-read-books-to-improve-mental-health/article71791129.ece",
+      "summary": "The Swiss psychologist Jean Piaget has shown that when young children play with friends and sing rhymes together, they learn languages better",
+      "published_at": "2026-12-28T20:36:01+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-28T20:36:01+05:30"
+    },
+    {
+      "id": "fa5e9f4be067e9a9",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "The new math behind RBI panel’s 2029 post-quantum deadline",
+      "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece",
+      "summary": "An RBI report has called on banks to adopt post-quantum cryptography by 2029 to guard against the threat posed by quantum computers; the Controller of Certifying Authorities has...",
+      "published_at": "2026-12-28T20:33:12+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-28T20:33:12+05:30"
+    },
+    {
+      "id": "d2a1003bc9116fc0",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+      "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+      "summary": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific atta...",
+      "published_at": "2026-12-28T20:32:03+05:30",
+      "first_seen_at": "2026-12-28T08:26:19+05:30",
+      "effective_date": "2026-12-28T20:32:03+05:30"
+    },
+    {
+      "id": "273b732c33a173a9",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "SpaceX’s Starmind exposes hidden costs of renting orbital resilience",
+      "url": "https://www.thehindu.com/sci-tech/science/news-analysis-spacexs-starmind-exposes-hidden-costs-of-renting-orbital-resilience/article71831600.ece",
+      "summary": "Proliferation of commercial satellite networks offers greater resilience against physical attacks but creates new vulnerabilities through dependence on privately controlled infr...",
+      "published_at": "2026-12-28T20:30:16+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-28T20:30:16+05:30"
     },
     {
       "id": "80250d6282f7be50",
@@ -802,6 +984,19 @@
       "published_at": "2026-12-28T20:30:01+05:30",
       "first_seen_at": "2026-12-28T21:06:43+05:30",
       "effective_date": "2026-12-28T20:30:01+05:30"
+    },
+    {
+      "id": "318dd9bfa58a5001",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "Like balloons underwater, yeast cells take longer to grow in stiffer gels",
+      "url": "https://www.thehindu.com/sci-tech/science/like-balloons-underwater-yeast-cells-take-longer-to-grow-in-stiffer-gels/article71783280.ece",
+      "summary": "The tightly regulated process through which cells grow and divide in the body is called the cell cycle. Much of our understanding of it comes from studies on yeast — the single-...",
+      "published_at": "2026-12-28T20:26:56+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-28T20:26:56+05:30"
     },
     {
       "id": "cae83ad3d04a3367",
@@ -856,6 +1051,19 @@
       "effective_date": "2026-12-28T19:46:14+05:30"
     },
     {
+      "id": "315979460dac1503",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "Coal mine blasts | DVI, the forensic protocol that helps identify bodies",
+      "url": "https://www.thehindu.com/sci-tech/science/coal-mine-blasts-disaster-victim-identification-forensic-protocol-identify-bodies/article71865635.ece",
+      "summary": "Even when detached body parts are found, the disaster victim identification protocol set up by Interpol can accurately distinguish between individuals",
+      "published_at": "2026-12-28T19:45:11+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-28T19:45:11+05:30"
+    },
+    {
       "id": "b13306a7248b963c",
       "source_id": "the_hindu_business",
       "source_name": "The Hindu Business",
@@ -867,6 +1075,19 @@
       "published_at": "2026-12-28T19:38:25+05:30",
       "first_seen_at": "2026-12-28T21:06:43+05:30",
       "effective_date": "2026-12-28T19:38:25+05:30"
+    },
+    {
+      "id": "5fd41a4b015e17fd",
+      "source_id": "the_hindu_education",
+      "source_name": "The Hindu Education",
+      "badge": "Hindu Edu",
+      "category": "education",
+      "title": "Behind Olympiad success are passionate, dedicated team leaders championing students",
+      "url": "https://www.thehindu.com/education/behind-olympiad-success-are-passionate-dedicated-team-leaders-championing-students/article71864406.ece",
+      "summary": "In most cases, leaders say, they are successful in obtaining the marks they fight for on behalf of the students, improving their chances of winning the coveted gold medal.",
+      "published_at": "2026-12-28T19:28:50+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-28T19:28:50+05:30"
     },
     {
       "id": "7d1196e33d15e3eb",
@@ -1311,32 +1532,6 @@
       "effective_date": "2026-12-28T11:26:25+05:30"
     },
     {
-      "id": "79008b39ffb814f2",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Axis Bank detects cybersecurity incident, shares slip 1%",
-      "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
-      "summary": "Saraswat Co-operative Bank also reports cyberattack, suspends digital operations",
-      "published_at": "2026-12-28T11:14:57+05:30",
-      "first_seen_at": "2026-12-28T15:16:14+05:30",
-      "effective_date": "2026-12-28T11:14:57+05:30"
-    },
-    {
-      "id": "963d37be5215c86a",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Rupee falls 9 paise to 93.10 against U.S. dollar in early trade",
-      "url": "https://www.thehindu.com/business/Industry/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71864022.ece",
-      "summary": "In the interbank foreign exchange market, the rupee opened at 92.89, then lost ground to 93.10 against the U.S. dollar, a loss of 9 paise from the previous close",
-      "published_at": "2026-12-28T10:47:30+05:30",
-      "first_seen_at": "2026-12-28T12:22:14+05:30",
-      "effective_date": "2026-12-28T10:47:30+05:30"
-    },
-    {
       "id": "45e490bc70f157dc",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -1361,19 +1556,6 @@
       "published_at": "2026-12-28T10:22:10+05:30",
       "first_seen_at": "2026-12-28T12:22:14+05:30",
       "effective_date": "2026-12-28T10:22:10+05:30"
-    },
-    {
-      "id": "3792127e50628148",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Stock markets down in early trade, dragged by banks, foreign fund outflows",
-      "url": "https://www.thehindu.com/business/Industry/stock-markets-down-in-early-trade-dragged-by-banks-foreign-fund-outflows/article71863952.ece",
-      "summary": "The 30-share BSE Sensex declined 194.69 points to 81,984.51 in early trade. The 50-share NSE Nifty was down 73.45 points to 25,206.95",
-      "published_at": "2026-12-28T10:21:19+05:30",
-      "first_seen_at": "2026-12-28T12:22:14+05:30",
-      "effective_date": "2026-12-28T10:21:19+05:30"
     },
     {
       "id": "5ef029980474a387",
@@ -1558,19 +1740,6 @@
       "effective_date": "2026-12-27T23:21:10+05:30"
     },
     {
-      "id": "a9f84cd28eb0ebec",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
-      "url": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
-      "summary": "At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse",
-      "published_at": "2026-12-27T23:12:17+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-27T23:12:17+05:30"
-    },
-    {
       "id": "174a767db879d197",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -1623,6 +1792,19 @@
       "effective_date": "2026-12-27T21:39:39+05:30"
     },
     {
+      "id": "4df37752933e730c",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "In 2026, India’s space economy fell out of step with the space programme",
+      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
+      "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that eve...",
+      "published_at": "2026-12-27T20:10:52+05:30",
+      "first_seen_at": "2026-12-29T10:23:48+05:30",
+      "effective_date": "2026-12-27T20:10:52+05:30"
+    },
+    {
       "id": "42aeff6644d2f160",
       "source_id": "bbc_world",
       "source_name": "BBC World",
@@ -1660,45 +1842,6 @@
       "published_at": "2026-12-27T17:31:12+05:30",
       "first_seen_at": "2026-12-27T18:56:34+05:30",
       "effective_date": "2026-12-27T17:31:12+05:30"
-    },
-    {
-      "id": "664bc714a0bf166b",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "Education, vocational training key to Sonowal Kachari community's progress: CM Sarma",
-      "url": "https://assamtribune.com/assam/education-vocational-training-key-to-sonowal-kachari-communitys-progress-cm-sarma-1624424",
-      "summary": "From competitive exam coaching to vocational training, the council has been implementing several initiatives to expand educational and career opportunities for young people.",
-      "published_at": "2026-12-27T17:16:23+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T17:16:23+05:30"
-    },
-    {
-      "id": "a5a3d70d74c8a0c2",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "‘Crosses a line’, Virat Kohli hits out at fans for mobbing car with children inside",
-      "url": "https://assamtribune.com/video/crosses-a-line-virat-kohli-hits-out-at-fans-for-mobbing-car-with-children-inside-1624423",
-      "summary": "",
-      "published_at": "2026-12-27T16:31:42+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T16:31:42+05:30"
-    },
-    {
-      "id": "46c09a758fb4c458",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "Assam builds beyond Guwahati: Flyovers, hospitals & new projects mark 2026",
-      "url": "https://assamtribune.com/assam/assam-builds-beyond-guwahati-flyovers-hospitals-new-projects-mark-2026-1624422",
-      "summary": "Guwahati's flyovers were only part of the story, with major investments reaching Silchar, Jorhat, Diphu and Bongaigaon",
-      "published_at": "2026-12-27T16:31:18+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T16:31:18+05:30"
     },
     {
       "id": "ddb82e774475ca82",
@@ -2063,19 +2206,6 @@
       "published_at": "2026-12-26T13:15:28+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-26T13:15:28+05:30"
-    },
-    {
-      "id": "749315fd69f19969",
-      "source_id": "the_hindu_education",
-      "source_name": "The Hindu Education",
-      "badge": "Hindu Edu",
-      "category": "education",
-      "title": "What we know so far about the IIT-Accenture campus recruitment row",
-      "url": "https://www.thehindu.com/education/what-we-know-so-far-about-the-iit-accenture-campus-recruitment-row/article71821260.ece",
-      "summary": "Accenture has denied offers to several candidates across many IITs that it had shortlisted, citing malpractice during its campus recruitment process; IITs have written to Accent...",
-      "published_at": "2026-12-26T13:14:37+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-26T13:14:37+05:30"
     },
     {
       "id": "f64c514247738b54",
@@ -2455,19 +2585,6 @@
       "effective_date": "2026-12-24T16:20:37+05:30"
     },
     {
-      "id": "e796d29385c3ca4f",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "The sign language, heard at last in India",
-      "url": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
-      "summary": "Although the third edition of the ISL Dictionary has 10,000 words, including many medical and technical terms, there remain many words for which there are no definitive signs",
-      "published_at": "2026-12-24T15:36:08+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-24T15:36:08+05:30"
-    },
-    {
       "id": "a5d6e6e45fe30442",
       "source_id": "mit_tech_ai",
       "source_name": "MIT Tech Review AI",
@@ -2518,19 +2635,6 @@
       "published_at": "2026-12-24T08:50:17+05:30",
       "first_seen_at": "2026-12-27T18:56:34+05:30",
       "effective_date": "2026-12-24T08:50:17+05:30"
-    },
-    {
-      "id": "d2a1003bc9116fc0",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
-      "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-      "summary": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific atta...",
-      "published_at": "2026-12-24T06:48:42+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-24T06:48:42+05:30"
     },
     {
       "id": "2402cb4ad7c6fbf9",
@@ -2793,45 +2897,6 @@
       "effective_date": "2026-12-23T02:13:51+05:30"
     },
     {
-      "id": "dc4caaeae6410928",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "Science Snapshots: December 27, 2026",
-      "url": "https://www.thehindu.com/sci-tech/science/science-snapshots-december-27-2026/article71846325.ece",
-      "summary": "Three recent important research developments, all readable in one minute",
-      "published_at": "2026-12-22T21:40:12+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T21:40:12+05:30"
-    },
-    {
-      "id": "5f2a3f32f01d9dba",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "Do women feel colder than others in air-conditioned offices?",
-      "url": "https://www.thehindu.com/sci-tech/science/do-women-feel-colder-in-air-conditioned-offices-than-others/article71843856.ece",
-      "summary": "",
-      "published_at": "2026-12-22T21:28:37+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T21:28:37+05:30"
-    },
-    {
-      "id": "8749f06b7bac9880",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "Divers from Kutch to Andamans join survey of corals during El Niño",
-      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/divers-from-kutch-to-andamans-join-survey-of-corals-during-el-nino/article71846240.ece",
-      "summary": "Climate change is forecast to drive a fifth global mass coral bleaching event between December 2026 and May 2027; while several regions worldwide are already grappling with the...",
-      "published_at": "2026-12-22T21:27:23+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T21:27:23+05:30"
-    },
-    {
       "id": "9f6803fe1e3075b3",
       "source_id": "bbc_business",
       "source_name": "BBC Business",
@@ -2845,19 +2910,6 @@
       "effective_date": "2026-12-22T20:32:11+05:30"
     },
     {
-      "id": "25cd84a869551fec",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "CCMB unlocks African catfish’s survival secrets",
-      "url": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece",
-      "summary": "This fish can gulp air when oxygen levels drop, burrow into mud when ponds begin to dry up and even move over land to survive adverse conditions",
-      "published_at": "2026-12-22T19:54:09+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T19:54:09+05:30"
-    },
-    {
       "id": "8c4ac4f86dae6537",
       "source_id": "mit_tech_ai",
       "source_name": "MIT Tech Review AI",
@@ -2869,58 +2921,6 @@
       "published_at": "2026-12-22T15:30:00+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-22T15:30:00+05:30"
-    },
-    {
-      "id": "a746d9dcafd82715",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "Sniffing ozone, sensing guncotton, the Schonbein way",
-      "url": "https://www.thehindu.com/sci-tech/science/sniffing-ozone-sensing-guncotton-the-schonbein-way/article71746372.ece",
-      "summary": "On December 5, 1846, German-Swiss chemist Christian Freidrich Schonbein received a patent titled “Improvement in preparation of cotton-wool and other substances as substitutes f...",
-      "published_at": "2026-12-22T14:57:08+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T14:57:08+05:30"
-    },
-    {
-      "id": "b3e1187c69b89f17",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "AI spots flaws peer-reviewers miss, yet only humans can size up studies",
-      "url": "https://www.thehindu.com/sci-tech/science/ai-spots-flaws-peer-reviewers-miss-yet-only-humans-can-size-up-studies/article71834992.ece",
-      "summary": "Scientists generally review papers alongside their own research and other professional duties, and usually without pay. Reviewing even minor shortcomings can consume much of tha...",
-      "published_at": "2026-12-22T10:44:28+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T10:44:28+05:30"
-    },
-    {
-      "id": "881a951bf265877c",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "Why does being in nature feel so good?",
-      "url": "https://www.thehindu.com/children/why-does-being-in-nature-feel-so-good/article71794873.ece",
-      "summary": "You’ve spent three hours staring at a glowing screen, toggling between tabs and deadlines. Then you step outside. A breeze hits your face, leaves rustle overhead, and the knot i...",
-      "published_at": "2026-12-22T10:20:50+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T10:20:50+05:30"
-    },
-    {
-      "id": "57c26f972f5aafad",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "‘We have forgotten about the humanities part of math’ | Akshay Venkatesh’s full interview",
-      "url": "https://www.thehindu.com/sci-tech/science/mathematics-humanities-artificial-intelligence-akshay-venkatesh-full-interview/article71841260.ece",
-      "summary": "In a wide-ranging interview, the Fields Medallist spoke about the nature and purpose of mathematical research, how mathematicians’ understanding of their discipline has changed...",
-      "published_at": "2026-12-22T09:28:17+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T09:28:17+05:30"
     },
     {
       "id": "e3946e23501c883d",
