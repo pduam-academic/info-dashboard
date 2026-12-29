@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:58:05+05:30",
+  "updated_at": "2026-12-29T06:24:52+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -36,6 +36,149 @@
   ],
   "count": 228,
   "items": [
+    {
+      "id": "75282b774c99451c",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Year of layoffs, stagnant pay for Keralam’s salaried class",
+      "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
+      "summary": "Retaining job was the biggest challenge in the IT sector; 2027 is unlikely to be any different, say techies",
+      "published_at": "2026-12-29T06:00:53+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T06:00:53+05:30"
+    },
+    {
+      "id": "6a9404a533b815e0",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "published_at": "2026-12-29T05:32:30+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T05:32:30+05:30"
+    },
+    {
+      "id": "b3422c12b349a4c1",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
+      "summary": "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals",
+      "published_at": "2026-12-29T04:47:11+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T04:47:11+05:30"
+    },
+    {
+      "id": "c84dc9ff228bfa2e",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Second seed Van Veen out after superb Gurney comeback",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+      "published_at": "2026-12-29T04:40:35+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T04:40:35+05:30"
+    },
+    {
+      "id": "741b05d29e425700",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
+      "summary": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a p...",
+      "published_at": "2026-12-29T04:29:00+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T04:29:00+05:30"
+    },
+    {
+      "id": "d1979b00681a8faa",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "badge": "TC AI",
+      "category": "ai",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber t...",
+      "published_at": "2026-12-29T04:00:28+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T04:00:28+05:30"
+    },
+    {
+      "id": "657fef0783367b4e",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
+      "summary": "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the...",
+      "published_at": "2026-12-29T03:32:55+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T03:32:55+05:30"
+    },
+    {
+      "id": "6af179cea10b316e",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
+      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
+      "summary": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such a...",
+      "published_at": "2026-12-29T03:16:39+05:30",
+      "first_seen_at": "2026-12-29T00:01:22+05:30",
+      "effective_date": "2026-12-29T03:16:39+05:30"
+    },
+    {
+      "id": "fe2f7d1491d50c9c",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Four soldiers feared dead in Kashmir avalanches",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
+      "summary": "Lieutenant Governor reviews situation and orders all possible assistance in Kupwara",
+      "published_at": "2026-12-29T03:13:15+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T03:13:15+05:30"
+    },
+    {
+      "id": "68dcf78be72989ae",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
+      "url": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece",
+      "summary": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, i...",
+      "published_at": "2026-12-29T03:05:20+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T03:05:20+05:30"
+    },
+    {
+      "id": "dde8ad59260a0452",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "badge": "TC AI",
+      "category": "ai",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "published_at": "2026-12-29T02:57:00+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T02:57:00+05:30"
+    },
     {
       "id": "3858fe9f35615fc5",
       "source_id": "the_hindu_national",
@@ -76,17 +219,17 @@
       "effective_date": "2026-12-29T02:30:01+05:30"
     },
     {
-      "id": "9bed5dad1deadf9f",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Anderson through but Self's dream run ends",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
-      "published_at": "2026-12-29T02:13:26+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-29T02:13:26+05:30"
+      "id": "ecc13c39aa624e48",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
+      "url": "https://www.thehindu.com/news/national/meghalaya/illegal-coal-mining-in-meghalaya-will-continue-unless-accountability-fixed-high-court-panel/article71865850.ece",
+      "summary": "The Justice B.P. Katakey Commission rejects the State government’s claim that such activities have stopped",
+      "published_at": "2026-12-29T02:08:09+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T02:08:09+05:30"
     },
     {
       "id": "d73c311b08a8c7af",
@@ -126,6 +269,19 @@
       "published_at": "2026-12-29T01:43:37+05:30",
       "first_seen_at": "2026-12-29T02:58:05+05:30",
       "effective_date": "2026-12-29T01:43:37+05:30"
+    },
+    {
+      "id": "c7a912d78ed7cc14",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Bihar CM Samrat Choudhary to hold his first ever ‘Cabinet meeting’ out of Patna on December 30, 2026",
+      "url": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
+      "summary": "Mr. Choudhary will chair the meeting at the ‘Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex’ in Vaishali at 12:30 pm, a Cabinet Secretariat Department’s notification said.",
+      "published_at": "2026-12-29T01:41:07+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T01:41:07+05:30"
     },
     {
       "id": "1493f3159bca6403",
@@ -206,19 +362,6 @@
       "effective_date": "2026-12-29T01:30:01+05:30"
     },
     {
-      "id": "6af179cea10b316e",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
-      "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "summary": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such a...",
-      "published_at": "2026-12-29T01:17:50+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-29T01:17:50+05:30"
-    },
-    {
       "id": "0a1aa4cc32040adf",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -271,84 +414,6 @@
       "effective_date": "2026-12-29T00:55:03+05:30"
     },
     {
-      "id": "7fad79e18863eda4",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
-      "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
-      "summary": "Data compiled by Keralam Health authorities indicate there have been 45 deaths at Sabarimala in 2025-2026 season, of which 44 were due to cardiac events, in addition to cardiac-...",
-      "published_at": "2026-12-29T00:53:36+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T00:53:36+05:30"
-    },
-    {
-      "id": "d6044c7520bc1373",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Dedicated land acquisition unit sanctioned for Vizhinjam port",
-      "url": "https://www.thehindu.com/news/national/kerala/dedicated-land-acquisition-unit-sanctioned-for-vizhinjam-port/article71865159.ece",
-      "summary": "The dedicated arrangement is expected to accelerate the land acquisition process, which was previously handled by an office entrusted with several other projects",
-      "published_at": "2026-12-29T00:52:21+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T00:52:21+05:30"
-    },
-    {
-      "id": "46a9e97b48c03351",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Food safety inspections during New Year celebrations",
-      "url": "https://www.thehindu.com/news/national/karnataka/food-safety-inspections-during-new-year-celebrations/article71866036.ece",
-      "summary": "",
-      "published_at": "2026-12-29T00:48:22+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T00:48:22+05:30"
-    },
-    {
-      "id": "6e8ba4f9aa9ae015",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Dengue cases remain high in Ernakulam beyond peak season as weather patterns shift",
-      "url": "https://www.thehindu.com/news/national/kerala/ernakulam-continues-to-grapple-with-high-number-of-dengue-cases/article71864966.ece",
-      "summary": "The district reported 1,079 dengue cases up to December 26, including 267 confirmed and 812 suspected cases.",
-      "published_at": "2026-12-29T00:47:36+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T00:47:36+05:30"
-    },
-    {
-      "id": "d49d54bbf4061f89",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Lokayukta Trap: Govindarajanagar police inspector caught accepting ₹20,000 bribe",
-      "url": "https://www.thehindu.com/news/national/karnataka/lokayukta-trap-govindarajanagar-police-inspector-caught-accepting-20000-bribe/article71866275.ece",
-      "summary": "",
-      "published_at": "2026-12-29T00:47:14+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T00:47:14+05:30"
-    },
-    {
-      "id": "d75971c9aa782afd",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Eight Anganwadi students hospitalised after ‘consuming milk’ in Guntur district",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
-      "summary": "",
-      "published_at": "2026-12-29T00:46:42+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-29T00:46:42+05:30"
-    },
-    {
       "id": "104561ca234b118f",
       "source_id": "phys_org_physics",
       "source_name": "Phys.org Physics",
@@ -360,19 +425,6 @@
       "published_at": "2026-12-29T00:40:01+05:30",
       "first_seen_at": "2026-12-29T02:58:05+05:30",
       "effective_date": "2026-12-29T00:40:01+05:30"
-    },
-    {
-      "id": "ad52734140c31a03",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "TVK MLAs submit petition to Speaker against Udhayanidhi Stalin",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
-      "summary": "The petition alleges breach of privilege by Udhayanidhi Stalin over his remarks against Tharahai Cuthbert",
-      "published_at": "2026-12-29T00:39:55+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T00:39:55+05:30"
     },
     {
       "id": "253e2ed1717707f6",
@@ -388,17 +440,17 @@
       "effective_date": "2026-12-29T00:36:37+05:30"
     },
     {
-      "id": "26ad4db82e47f08a",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Corbett gypsy operators refuse rides for Uttarakhand Governor’s visit, cite pending dues from past VIP visits",
-      "url": "https://www.thehindu.com/news/national/uttarakhand/corbett-gypsy-operators-refuse-rides-for-uttarakhand-governors-visit-cite-pending-dues-from-past-vip-visits/article71865199.ece",
-      "summary": "The Governor visited Corbett Tiger Reserve on December 27 and stayed at the Dhikala forest rest house with his family. He was scheduled to undertake a safari on December 28",
-      "published_at": "2026-12-29T00:32:34+05:30",
-      "first_seen_at": "2026-12-29T02:58:05+05:30",
-      "effective_date": "2026-12-29T00:32:34+05:30"
+      "id": "0ad6fd6c56a2e95c",
+      "source_id": "the_hindu_education",
+      "source_name": "The Hindu Education",
+      "badge": "Hindu Edu",
+      "category": "education",
+      "title": "In a Himachal village, Prashant Bhushan’s school trains activists, while a neighbour dispels fear of Math",
+      "url": "https://www.thehindu.com/education/in-a-himachal-village-prashant-bhushans-school-trains-activists-another-targets-fear-of-math/article71865313.ece",
+      "summary": "In this quaint village, two institutions — Sambhaavnaa and Aavishkaar — are challenging a system built on rote learning and passivity, training the next generation of activists...",
+      "published_at": "2026-12-29T00:27:45+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T00:27:45+05:30"
     },
     {
       "id": "e696039d5273de26",
@@ -986,19 +1038,6 @@
       "effective_date": "2026-12-28T16:35:54+05:30"
     },
     {
-      "id": "b7b35f7e709c6ea5",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "published_at": "2026-12-28T16:28:53+05:30",
-      "first_seen_at": "2026-12-28T18:08:05+05:30",
-      "effective_date": "2026-12-28T16:28:53+05:30"
-    },
-    {
       "id": "ff0ec58983cc9716",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -1194,16 +1233,16 @@
       "effective_date": "2026-12-28T12:48:44+05:30"
     },
     {
-      "id": "7fdc2c8ead8d3598",
+      "id": "51d0b032119bfa90",
       "source_id": "bbc_world",
       "source_name": "BBC World",
       "badge": "BBC",
       "category": "world",
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
       "published_at": "2026-12-28T12:45:27+05:30",
-      "first_seen_at": "2026-12-28T15:16:14+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
       "effective_date": "2026-12-28T12:45:27+05:30"
     },
     {
@@ -2039,19 +2078,6 @@
       "effective_date": "2026-12-26T13:14:37+05:30"
     },
     {
-      "id": "e112d381b04683cc",
-      "source_id": "the_hindu_education",
-      "source_name": "The Hindu Education",
-      "badge": "Hindu Edu",
-      "category": "education",
-      "title": "Selected, later suspected",
-      "url": "https://www.thehindu.com/newsletter/thedge/selected-later-suspected/article71821300.ece",
-      "summary": "",
-      "published_at": "2026-12-26T13:14:14+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-26T13:14:14+05:30"
-    },
-    {
       "id": "f64c514247738b54",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -2767,19 +2793,6 @@
       "effective_date": "2026-12-23T02:13:51+05:30"
     },
     {
-      "id": "5fa39b39b8afd702",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "badge": "TC AI",
-      "category": "ai",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "published_at": "2026-12-22T22:11:50+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T22:11:50+05:30"
-    },
-    {
       "id": "dc4caaeae6410928",
       "source_id": "the_hindu_science",
       "source_name": "The Hindu Science",
@@ -2817,19 +2830,6 @@
       "published_at": "2026-12-22T21:27:23+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-22T21:27:23+05:30"
-    },
-    {
-      "id": "b9551a500124d4d9",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "badge": "TC AI",
-      "category": "ai",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "published_at": "2026-12-22T21:15:15+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-22T21:15:15+05:30"
     },
     {
       "id": "9f6803fe1e3075b3",
