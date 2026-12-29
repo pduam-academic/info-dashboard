@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:23:48+05:30",
+  "updated_at": "2026-12-29T12:29:17+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -34,46 +34,436 @@
       "label": "Sports"
     }
   ],
-  "count": 228,
+  "count": 227,
   "items": [
     {
-      "id": "b32b82b82ca8f036",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Northeast monsoon deficit: Tamil Nadu govt. declares entire State drought-affected",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
-      "summary": "CM Vijay orders ₹3,000 crore relief; another ₹3,000 crore allocated for rural employment generation under VB-G RAM G",
-      "published_at": "2026-12-29T10:12:17+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T10:12:17+05:30"
+      "id": "23eb31455bfa45e0",
+      "source_id": "bbc_science",
+      "source_name": "BBC Science",
+      "badge": "BBC Sci",
+      "category": "science",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "published_at": "2026-12-29T12:28:34+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:28:34+05:30"
     },
     {
-      "id": "450364c035347276",
+      "id": "20bfdcc1aec876da",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Zubeen Garg’s Bengali songs reveal distinctive vocal pattern, study finds",
+      "url": "https://nenow.in/north-east-news/assam/zubeen-gargs-bengali-songs-reveal-distinctive-vocal-pattern-study-finds.html",
+      "summary": "Guwahati: Zubeen Garg‘s Bengali singing had a distinct acoustic character, marked by higher pitch, wider vocal intensity variations and greater fluctuations in voice quality, a...",
+      "published_at": "2026-12-29T12:19:33+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:19:33+05:30"
+    },
+    {
+      "id": "c389cafd2fb8a06e",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
       "badge": "Hindu",
       "category": "national",
-      "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
+      "title": "Over 2,648 kg of plastic waste collected from Sabarimala trekking routes this pilgrimage season",
+      "url": "https://www.thehindu.com/news/national/kerala/over-2648-kg-of-plastic-waste-collected-from-sabarimala-trekking-routes-this-pilgrimage-season/article71867744.ece",
+      "summary": "With Mandala puja season over on December 27, Pathanamthitta district administration has launched second edition of its ‘Nirmalam Sabarimala’ mega cleaning drive to clear waste...",
+      "published_at": "2026-12-29T12:16:42+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:16:42+05:30"
+    },
+    {
+      "id": "c32f994837829f67",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
+      "url": "https://www.thehindu.com/news/national/chhattisgarh/an-assembly-siege-what-triggered-the-protest-by-tribal-groups-in-chhattisgarh-explained/article71856334.ece",
+      "summary": "Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—hav...",
+      "published_at": "2026-12-29T12:16:26+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:16:26+05:30"
+    },
+    {
+      "id": "2d69b51be9df9b90",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "‘Chakka jam’ over encounter death: Transport services in Bengal normal, barring few confrontations",
+      "url": "https://www.thehindu.com/news/national/west-bengal/transport-services-begin-going-back-to-normal-in-west-bengal/article71867743.ece",
+      "summary": "Police personnel were present on the roads to prevent any untoward incident, an official said",
+      "published_at": "2026-12-29T12:16:11+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:16:11+05:30"
+    },
+    {
+      "id": "eb64593036b9050f",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Winter Session of Parliament Day 6 LIVE updates: Disaster preparedness measures led to sharp decline in deaths, says Nityanand Rai",
       "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
       "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
-      "published_at": "2026-12-29T09:52:01+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:52:01+05:30"
+      "published_at": "2026-12-29T12:14:05+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:14:05+05:30"
     },
     {
-      "id": "820fa6c08d899fd4",
+      "id": "2e21f3c5cd43d6be",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "BTC bypolls: Kajalgaon records 76.77% turnout, highest among three constituencies",
+      "url": "https://assamtribune.com/assam/btc-bypolls-kajalgaon-records-7677-turnout-highest-among-three-constituencies-1624447",
+      "summary": "The three constituencies witness varying levels of voter participation as polling ends in the BTC bypolls.",
+      "published_at": "2026-12-29T12:13:25+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:13:25+05:30"
+    },
+    {
+      "id": "51ecd707eceb0fc7",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
       "badge": "Hindu",
       "category": "national",
-      "title": "Bengal mine blast: Rescue operation enters 16th day, 20 still feared trapped",
-      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/article71867406.ece",
-      "summary": "According to the latest Eastern Coalfields Limited (ECL) bulletin, nearly 300 mine rescue team deployments have been undertaken since the December 13 explosion",
-      "published_at": "2026-12-29T09:51:02+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:51:02+05:30"
+      "title": "Telangana RTC announces 7,308 special buses for Sankranti 2027 rush from January 8-14, 17-18",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-rtc-announces-7308-special-buses-in-view-of-sankranti-rush/article71865981.ece",
+      "summary": "People can reserve seats through www.tgsrtcbus.in. For information on the special buses, one can dial the RTC’s call centre numbers 040-69440000 or 040-23450033",
+      "published_at": "2026-12-29T12:12:10+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:12:10+05:30"
+    },
+    {
+      "id": "7db1f855592efa39",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Granite block kills three workers on night shift at quarry in Andhra Pradesh",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/granite-block-kills-three-workers-on-night-shift-at-quarry-in-andhra-pradesh/article71867358.ece",
+      "summary": "Three others are seriously injured in the accident during the night shift at a quarry in Chimakurthy",
+      "published_at": "2026-12-29T12:08:01+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:08:01+05:30"
+    },
+    {
+      "id": "67c619a1fc987bf1",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Om Birla urges MPs to avoid allegations, counter-allegations during Question Hour",
+      "url": "https://www.thehindu.com/news/national/om-birla-urges-mps-to-avoid-allegations-counter-allegations-during-question-hour/article71867722.ece",
+      "summary": "His remarks came as Agriculture Minister Shivraj Singh Chouhan was responding to supplementary questions on Geographical Indication (GI) tags for agricultural produce",
+      "published_at": "2026-12-29T12:06:00+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:06:00+05:30"
+    },
+    {
+      "id": "4d201f6d364ca1ba",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "published_at": "2026-12-29T12:05:48+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:05:48+05:30"
+    },
+    {
+      "id": "fa58ee1b1567f528",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Kerala HC leads judicial campaign for accountability in public life, public safety",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-leads-judicial-campaign-for-accountability-in-public-life-public-safety/article71865520.ece",
+      "summary": "Court cleared backlogged cases at a higher rate through the Auto Cause List System and the Alternative Dispute Resolution campaigns in 2026",
+      "published_at": "2026-12-29T12:05:44+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:05:44+05:30"
+    },
+    {
+      "id": "dc2dbbb37fe297ae",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Bangladesh summons Indian envoy over Hasina's unsuccessful attempt to return home",
+      "url": "https://www.thehindu.com/news/national/bangladesh-summons-indian-envoy-over-hasinas-unsuccessful-attempt-to-return-home/article71867721.ece",
+      "summary": "The Ministry of Foreign Affairs summoned Dinesh Trivedi over the situation arising from Hasina's attempt to return to Bangladesh, the Prothom Alo newspaper reported",
+      "published_at": "2026-12-29T12:05:37+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:05:37+05:30"
+    },
+    {
+      "id": "1103447f1c6c771a",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Assam: Tezpur University teachers’ body demands release of Visitor’s Enquiry Report, flags administrative uncertainty",
+      "url": "https://nenow.in/north-east-news/assam/assam-tezpur-university-teachers-body-demands-release-of-visitors-enquiry-report-flags-administrative-uncertainty.html",
+      "summary": "Guwahati: Tezpur University Teachers’ Association (TUTA) has expressed concern over the prolonged delay in making the Visitor’s Enquiry Report public and taking action on its fi...",
+      "published_at": "2026-12-29T12:02:42+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T12:02:42+05:30"
+    },
+    {
+      "id": "9e7d5d216200b111",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Weathering the 2026 storm: Gold and silver’s contrasting journey",
+      "url": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html",
+      "summary": "Gold's early-year rally gave way to a steep pullback. Silver suffered an even bigger reversal.",
+      "published_at": "2026-12-29T11:58:58+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:58:58+05:30"
+    },
+    {
+      "id": "63cbeaa2b788e67a",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Weathering the 2026 storm: Gold and silver’s contrasting journey",
+      "url": "https://www.thehindu.com/infographics/2026-12-29/gold-silver-prices-2026-volatile-market-record-highs-steep-lows/index.html",
+      "summary": "Gold's early-year rally gave way to a steep pullback. Silver suffered an even bigger reversal.",
+      "published_at": "2026-12-29T11:58:58+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:58:58+05:30"
+    },
+    {
+      "id": "be2f3784c1a746e6",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "The many worlds of Chimbudeven: On ‘Navoria’ and reviving forgotten genres",
+      "url": "https://www.thehindu.com/entertainment/movies/chimbudeven-interview-navoria-vemal-clint-eastwood-irumbukkottai-murattu-singam-imsai-arasan-24am-pulikesi/article71866312.ece",
+      "summary": "The director also speaks about his fascination with comic-book-inspired storytelling, Clint Eastwood’s influence on him, and his plans to adapt literary classics such as ‘Kadal...",
+      "published_at": "2026-12-29T11:55:15+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:55:15+05:30"
+    },
+    {
+      "id": "cfd03bff8ce3a283",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Assam Jobs 2026 : Teaching Assocs. vacancy in Gauhati University",
+      "url": "https://nenow.in/assam-career/assam-jobs-2026-teaching-assocs-vacancy-in-gauhati-university.html",
+      "summary": "Applications are invited for recruitment of various teaching positions or jobs in Gauhati University Assam in 2026. Gauhati University Assam is inviting applications from eligib...",
+      "published_at": "2026-12-29T11:52:51+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:52:51+05:30"
+    },
+    {
+      "id": "3fa323838de1d488",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Telangana oocyte case | KTR challenges CM Revanth to lie detector test",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-oocyte-case-ktr-challenges-cm-revanth-to-lie-detector-test/article71867613.ece",
+      "summary": "",
+      "published_at": "2026-12-29T11:43:16+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:43:16+05:30"
+    },
+    {
+      "id": "cdb06517df27a10e",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "What is the points-based system for road violations proposed by Nitin Gadkari? | Explained",
+      "url": "https://www.thehindu.com/news/national/what-is-the-points-based-system-for-road-violations-proposed-by-nitin-gadkari-explained/article71867670.ece",
+      "summary": "Why the point based system and graded penalties? What are the fines proposed? What are some of the other key proposals of the Bill?",
+      "published_at": "2026-12-29T11:43:07+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:43:07+05:30"
+    },
+    {
+      "id": "d533917979664469",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Top 10 Tamil films of 2026: ’Dorothy, ‘Baththa’, ‘Irandu Vaanam’ and more",
+      "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+      "summary": "Picking ten films after that golden run from Tamil cinema isn’t easy, but we are putting our bets on these ten films to be the finest Tamil films of 2026",
+      "published_at": "2026-12-29T11:40:51+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:40:51+05:30"
+    },
+    {
+      "id": "b95df79ebf370797",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Forces bent on fomenting discord continue to wreak havoc in Manipur: Biren condemned killing of Seven Nagas",
+      "url": "https://www.thehindu.com/news/national/manipur/forces-bent-on-fomenting-discord-continue-to-wreak-havoc-in-manipur-biren-condemned-killing-of-seven-nagas/article71867561.ece",
+      "summary": "Former Chief Minister N. Biren Singh and NPF MLA Ram Muivah condemned the attack on two vehicles in Kamjong district, in which seven Naga people were killed and one was injured",
+      "published_at": "2026-12-29T11:40:38+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:40:38+05:30"
+    },
+    {
+      "id": "4093395a2cea90a3",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "J&K: 500 stranded people rescued from snow-hit Sonamarg; 300 more to be evacuated",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-500-stranded-people-rescued-from-snow-hit-sonamarg-300-more-to-be-evacuated/article71867655.ece",
+      "summary": "Hundreds of people, including several tourists, were stuck in Sonamarg, which has been buried under mounds of snow in one of the heaviest snowfalls in recent years",
+      "published_at": "2026-12-29T11:36:53+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:36:53+05:30"
+    },
+    {
+      "id": "16d6b516d931902f",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "Seven killed in ambush in Manipur’s Kamjong, fresh violence deals blow to peace efforts",
+      "url": "https://assamtribune.com/north-east/seven-killed-in-ambush-in-manipurs-kamjong-fresh-violence-deals-blow-to-peace-efforts-1624446",
+      "summary": "Peace efforts in Manipur face renewed uncertainty as the latest bloodshed threatens to deepen mistrust between communities.",
+      "published_at": "2026-12-29T11:34:02+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:34:02+05:30"
+    },
+    {
+      "id": "2dcc6309c176ffe1",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Nagaland records 15,219 pig deaths from African Swine Fever in 2025-26",
+      "url": "https://nenow.in/north-east-news/nagaland/nagaland-records-15219-pig-deaths-from-african-swine-fever-in-2025-26.html",
+      "summary": "Guwahati: African Swine Fever (ASF) has caused extensive losses to Nagaland’s piggery sector, claiming 15,219 pigs across 13 districts during 2025–26 and affecting at least 4,73...",
+      "published_at": "2026-12-29T11:29:34+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:29:34+05:30"
+    },
+    {
+      "id": "7aed9013b2643719",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Tamil Nadu govt. declares entire State drought-affected",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/northeast-monsoon-deficit-tamil-nadu-govt-declares-entire-state-drought-affected/article71867440.ece",
+      "summary": "CM Vijay orders ₹3,000 crore relief; another ₹3,000 crore allocated for rural employment generation under VB-G RAM G",
+      "published_at": "2026-12-29T11:21:59+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:21:59+05:30"
+    },
+    {
+      "id": "63cd82032668cef4",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "U.P. Police bust inter-State illegal sand mining network near Bihar border, seize 22 trucks",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-police-bust-inter-state-illegal-sand-mining-network-near-bihar-border-seize-22-trucks/article71864121.ece",
+      "summary": "A case has been registered against 52 people, including the driver of a mining department official and the drivers of the 22 trucks, besides some unidentified people, in connect...",
+      "published_at": "2026-12-29T11:21:06+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:21:06+05:30"
+    },
+    {
+      "id": "923d176ac1854806",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Manipur: Tangkhul Naga leaders demand independent probe into Kamjong ambush that killed seven",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-tangkhul-naga-leaders-demand-independent-probe-into-kamjong-ambush-that-killed-seven.html",
+      "summary": "Imphal: Tangkhul Naga organisations and a legislator have demanded an independent investigation and accountability following an ambush in Manipur’s Kamjong district that left se...",
+      "published_at": "2026-12-29T11:01:04+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T11:01:04+05:30"
+    },
+    {
+      "id": "0a4fb700e18945e5",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "How Coffee Loyalty Apps Turn Your Daily Caffeine Habit Into Free Cups",
+      "url": "https://nenow.in/article/how-coffee-loyalty-apps-turn-your-daily-caffeine-habit-into-free-cups.html",
+      "summary": "A cappuccino on the way to work, an iced latte after lunch or a quick espresso before an evening class. Individually, these purchases may seem insignificant. Add them up at the...",
+      "published_at": "2026-12-29T10:50:28+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T10:50:28+05:30"
+    },
+    {
+      "id": "0bbdef19e6f111c4",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "Chhaygaon locals oppose cement unit, question MoU with land protection committee",
+      "url": "https://assamtribune.com/guwahati/chhaygaon-locals-oppose-cement-unit-question-mou-with-land-protection-committee-1624445",
+      "summary": "Hundreds of protesters in Chhaygaon blocked NH-17 and submitted fresh memorandums opposing the proposed UltraTech Cement packaging unit at Gobardhan.",
+      "published_at": "2026-12-29T10:49:48+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T10:49:48+05:30"
+    },
+    {
+      "id": "dd11d82b3a8223db",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Stock markets rebound after falling in early trade",
+      "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+      "summary": "The Sensex and the Nifty recovered on fresh foreign fund inflows, buying in bank stocks and a positive trend in Asian equities",
+      "published_at": "2026-12-29T10:47:51+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T10:47:51+05:30"
+    },
+    {
+      "id": "40b1e56412bb3b47",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Rupee falls 5 paise to 93.63 against U.S. dollar in early trade",
+      "url": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-9363-against-us-dollar-in-early-trade/article71867511.ece",
+      "summary": "A weak opening at the domestic equity markets put further pressure on the local unit, forex traders said",
+      "published_at": "2026-12-29T10:46:49+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T10:46:49+05:30"
+    },
+    {
+      "id": "4c2bac1be26542d3",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "published_at": "2026-12-29T10:41:42+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T10:41:42+05:30"
     },
     {
       "id": "ce55d62b6071c697",
@@ -89,19 +479,6 @@
       "effective_date": "2026-12-29T09:50:50+05:30"
     },
     {
-      "id": "ea2315fbd7604927",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
-      "url": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece",
-      "summary": "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
-      "published_at": "2026-12-29T09:49:28+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:49:28+05:30"
-    },
-    {
       "id": "951ddcecad04ca2f",
       "source_id": "the_hindu_business",
       "source_name": "The Hindu Business",
@@ -115,45 +492,6 @@
       "effective_date": "2026-12-29T09:45:55+05:30"
     },
     {
-      "id": "dcf543f2586a1e0c",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Hospital declares newborn dead, tries to sell baby in Telangana’s Medak",
-      "url": "https://www.thehindu.com/news/national/telangana/hospital-declares-newborn-dead-tries-to-sell-baby-in-medak/article71865679.ece",
-      "summary": "Four arrested, including nursing home managing director and his brother, while doctor named in the case remains absconding",
-      "published_at": "2026-12-29T09:40:43+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:40:43+05:30"
-    },
-    {
-      "id": "6814d32b5429afa5",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
-      "url": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece",
-      "summary": "The share of those not wearing helmets continue to account for more than half the deaths even as fatalities of two-wheeler users in road accidents go up",
-      "published_at": "2026-12-29T09:38:35+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:38:35+05:30"
-    },
-    {
-      "id": "e4c3fefc291a3f7e",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "TB wards to be set up in five government hospitals in Tamil Nadu",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
-      "summary": "The wards will be set up at government medical college hospitals at Erode, Kanniyakumari, Tiruvarur, Dharmapuri, and Government Hospital, Capper Hill at Cuddalore, at a cost of...",
-      "published_at": "2026-12-29T09:37:01+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:37:01+05:30"
-    },
-    {
       "id": "dc72d8d06253849b",
       "source_id": "the_hindu_business",
       "source_name": "The Hindu Business",
@@ -165,19 +503,6 @@
       "published_at": "2026-12-29T09:36:46+05:30",
       "first_seen_at": "2026-12-29T10:23:48+05:30",
       "effective_date": "2026-12-29T09:36:46+05:30"
-    },
-    {
-      "id": "7fad79e18863eda4",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
-      "url": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
-      "summary": "Data compiled by Keralam Health authorities indicate there have been 45 deaths at Sabarimala in 2025-2026 season, of which 44 were due to cardiac events, in addition to cardiac-...",
-      "published_at": "2026-12-29T09:36:34+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:36:34+05:30"
     },
     {
       "id": "f7f127a8cc104f4c",
@@ -206,45 +531,6 @@
       "effective_date": "2026-12-29T09:36:04+05:30"
     },
     {
-      "id": "39fac1ca72f260a0",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Telangana SIR: Speaking orders not handed, deleted voters deprived of their right to appeal",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-sir-speaking-orders-not-handed-deleted-voters-deprived-of-their-right-to-appeal/article71865910.ece",
-      "summary": "As many as 74,49,957 voters have been removed from the electoral rolls in Telangana as part of the SIR, but none of those removed have been served copies of the speaking orders...",
-      "published_at": "2026-12-29T09:33:28+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:33:28+05:30"
-    },
-    {
-      "id": "7b864a5fc0180f2d",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Human-animal conflict: ₹8-crore project to radio-collar elephants in Kodagu and Hassan",
-      "url": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-8-crore-project-to-radio-collar-elephants-in-kodagu-and-hassan/article71865707.ece",
-      "summary": "Principal Chief Conservator of Forests (Wildlife), Karnataka, Kumar Pushkar, says this is the biggest such project to be undertaken in India.",
-      "published_at": "2026-12-29T09:27:53+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:27:53+05:30"
-    },
-    {
-      "id": "e6ee756a7a61e4ba",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
-      "summary": "Karnataka has scrapped 17,932 vehicles since 2023-24, including 13,111 private and 4,821 government vehicles. However, the State has only three operational Registered Vehicle Sc...",
-      "published_at": "2026-12-29T09:25:04+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:25:04+05:30"
-    },
-    {
       "id": "fbe0906402268fe4",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -256,32 +542,6 @@
       "published_at": "2026-12-29T09:19:10+05:30",
       "first_seen_at": "2026-12-29T10:23:48+05:30",
       "effective_date": "2026-12-29T09:19:10+05:30"
-    },
-    {
-      "id": "5ae5901fe1ba2e49",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Daily Quiz: On founding day of Indian National Congress",
-      "url": "https://www.thehindu.com/news/national/daily-quiz-on-founding-day-of-indian-national-congress/article71863622.ece",
-      "summary": "A quiz on the 141st founding day of the Indian National Congress (INC)",
-      "published_at": "2026-12-29T09:18:37+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:18:37+05:30"
-    },
-    {
-      "id": "06656ba1669c9708",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Karnataka Chief Minister rules out release of water for irrigation",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
-      "summary": "He said the government was also concerned about conserving groundwater and would not permit the drilling of new borewells except for drinking water purposes",
-      "published_at": "2026-12-29T09:16:56+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:16:56+05:30"
     },
     {
       "id": "df6996a93c38f8a7",
@@ -297,19 +557,6 @@
       "effective_date": "2026-12-29T09:16:32+05:30"
     },
     {
-      "id": "d0727a95682167dc",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "In 2026, India’s space economy fell out of step with the space programme",
-      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece",
-      "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development. However, at least four signs have emerged this year that eve...",
-      "published_at": "2026-12-29T08:44:49+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T08:44:49+05:30"
-    },
-    {
       "id": "05d44e36cedf4a0b",
       "source_id": "northeast_now",
       "source_name": "Northeast Now",
@@ -323,19 +570,6 @@
       "effective_date": "2026-12-29T08:41:22+05:30"
     },
     {
-      "id": "f8e4b64d7ad4f80a",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "CPI(M) accuses Centre, State of holding back funds for Madurai Corporation",
-      "url": "https://www.thehindu.com/news/cities/Madurai/cpim-accuses-centre-state-of-holding-back-funds-for-madurai-corporation/article71866126.ece",
-      "summary": "The Corporation’s annual revenue was around ₹946 crore against an expenditure of nearly ₹1,020 crore",
-      "published_at": "2026-12-29T08:24:26+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T08:24:26+05:30"
-    },
-    {
       "id": "b638b17116ee0714",
       "source_id": "northeast_now",
       "source_name": "Northeast Now",
@@ -347,32 +581,6 @@
       "published_at": "2026-12-29T08:02:13+05:30",
       "first_seen_at": "2026-12-29T10:23:48+05:30",
       "effective_date": "2026-12-29T08:02:13+05:30"
-    },
-    {
-      "id": "75282b774c99451c",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Year of layoffs, stagnant pay for Keralam’s salaried class",
-      "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
-      "summary": "Retaining job was the biggest challenge in the IT sector; 2027 is unlikely to be any different, say techies",
-      "published_at": "2026-12-29T07:46:24+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T07:46:24+05:30"
-    },
-    {
-      "id": "d705afe220cd5e38",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Sheikh Hasina cleared Indian immigration on her own passport",
-      "url": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece",
-      "summary": "Senior official says she was allowed to clear Indian immigration at Petrapole as Indian authorities did not get any written notice of Dhaka’s decisions to revoke her diplomatic...",
-      "published_at": "2026-12-29T07:34:52+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T07:34:52+05:30"
     },
     {
       "id": "4bb85be1248e0d1d",
@@ -401,17 +609,30 @@
       "effective_date": "2026-12-29T07:15:41+05:30"
     },
     {
-      "id": "d108354c44e28db3",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Horoscope today, December 29, 2026: Check your astrological predictions here",
-      "url": "https://nenow.in/top-news/horoscope-today-december-29-2026-check-your-astrological-predictions-here.html",
-      "summary": "Horoscope Today | December 29, 2026: If you are interested in astrology, let us take you through what your day could look like. Here is the horoscope for December 29, 2026. Read...",
-      "published_at": "2026-12-29T06:30:00+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T06:30:00+05:30"
+      "id": "ab4ab9ee3dfa5c2a",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "published_at": "2026-12-29T07:11:10+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T07:11:10+05:30"
+    },
+    {
+      "id": "66f1e6ed1c0e69cb",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+      "published_at": "2026-12-29T06:31:47+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T06:31:47+05:30"
     },
     {
       "id": "b457d2c703813fca",
@@ -451,19 +672,6 @@
       "published_at": "2026-12-29T05:32:30+05:30",
       "first_seen_at": "2026-12-29T06:24:52+05:30",
       "effective_date": "2026-12-29T05:32:30+05:30"
-    },
-    {
-      "id": "b3422c12b349a4c1",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
-      "summary": "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals",
-      "published_at": "2026-12-29T04:47:11+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T04:47:11+05:30"
     },
     {
       "id": "c84dc9ff228bfa2e",
@@ -544,6 +752,19 @@
       "effective_date": "2026-12-29T01:38:37+05:30"
     },
     {
+      "id": "616a74ed2cd47abb",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "published_at": "2026-12-29T01:33:17+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T01:33:17+05:30"
+    },
+    {
       "id": "c4336a17e2d391ec",
       "source_id": "phys_org_physics",
       "source_name": "Phys.org Physics",
@@ -609,6 +830,19 @@
       "effective_date": "2026-12-29T00:36:37+05:30"
     },
     {
+      "id": "fbc1d73c892e9be5",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "published_at": "2026-12-29T00:30:14+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-29T00:30:14+05:30"
+    },
+    {
       "id": "0ad6fd6c56a2e95c",
       "source_id": "the_hindu_education",
       "source_name": "The Hindu Education",
@@ -620,19 +854,6 @@
       "published_at": "2026-12-29T00:27:45+05:30",
       "first_seen_at": "2026-12-29T06:24:52+05:30",
       "effective_date": "2026-12-29T00:27:45+05:30"
-    },
-    {
-      "id": "e696039d5273de26",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Manipur: Kuki-Zo Council urges EC to defer polls until peace returns, seeks President’s Rule",
-      "url": "https://nenow.in/north-east-news/manipur/manipur-kuki-zo-council-urges-ec-to-defer-polls-until-peace-returns-seeks-presidents-rule.html",
-      "summary": "Guwahati: The Kuki-Zo Council (KZC) has urged the Election Commission of India (ECI) to defer the forthcoming Manipur Assembly elections until peace and normalcy are restored, a...",
-      "published_at": "2026-12-28T23:32:00+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T23:32:00+05:30"
     },
     {
       "id": "a77d8780572d52ff",
@@ -661,19 +882,6 @@
       "effective_date": "2026-12-28T23:10:29+05:30"
     },
     {
-      "id": "d4882ed79d386a43",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Assam CM pays tribute to Nagen Saikia, assures steps to preserve his literary legacy",
-      "url": "https://nenow.in/north-east-news/assam/assam-cm-pays-tribute-to-nagen-saikia-assures-steps-to-preserve-his-literary-legacy.html",
-      "summary": "Dibrugarh: Assam Chief Minister Himanta Biswa Sarma on Sunday visited the residence of eminent litterateur, Sahitya Akademi Fellow and academician Nagen Saikia at Jeevan Phukan...",
-      "published_at": "2026-12-28T23:05:57+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T23:05:57+05:30"
-    },
-    {
       "id": "0050db43e9f25c40",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -700,19 +908,6 @@
       "effective_date": "2026-12-28T22:54:50+05:30"
     },
     {
-      "id": "23c9eb23da1ad24b",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Manipur CM launches portal for small businesses, releases Rs 1.15 crore in aid",
-      "url": "https://nenow.in/north-east-news/manipur/manipur-cm-launches-portal-for-small-businesses-releases-rs-1-15-crore-in-aid.html",
-      "summary": "Imphal: Manipur Chief Minister Yumnam Khemchand Singh on Monday launched the MSME One Portal and distributed incentives amounting to around Rs 1.15 crore to Micro, Small and Med...",
-      "published_at": "2026-12-28T22:51:00+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T22:51:00+05:30"
-    },
-    {
       "id": "1415d055d7f251ab",
       "source_id": "the_hindu_business",
       "source_name": "The Hindu Business",
@@ -737,32 +932,6 @@
       "published_at": "2026-12-28T22:34:29+05:30",
       "first_seen_at": "2026-12-29T00:01:22+05:30",
       "effective_date": "2026-12-28T22:34:29+05:30"
-    },
-    {
-      "id": "6ea86d2fa1541a12",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Assam: Construction on suspected railway land along NH-38 raises concerns in Digboi",
-      "url": "https://nenow.in/north-east-news/assam/assam-construction-on-suspected-railway-land-along-nh-38-raises-concerns-in-digboi.html",
-      "summary": "Digboi: A new building allegedly coming up on railway land along the NH-38 corridor in Assam’s Digboi has raised questions about the Northeast Frontier Railway’s (NFR) efforts t...",
-      "published_at": "2026-12-28T22:30:00+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T22:30:00+05:30"
-    },
-    {
-      "id": "c0bb6e99e62353f7",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Arunachal: ABKU accuses Siang police of assaulting Tapang Jerang, seeks FIR against personnel",
-      "url": "https://nenow.in/north-east-news/arunachal-pradesh/arunachal-abku-accuses-siang-police-of-assaulting-tapang-jerang-seeks-fir-against-personnel.html",
-      "summary": "Guwahati: The Adi Bane Kebang United (ABKU) has accused Siang district police of assaulting Tapang Jerang, a resident of Riga village in Arunachal Pradesh’s Siang district, duri...",
-      "published_at": "2026-12-28T22:10:00+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T22:10:00+05:30"
     },
     {
       "id": "6db01cf6033ee3b6",
@@ -856,19 +1025,6 @@
       "effective_date": "2026-12-28T21:11:22+05:30"
     },
     {
-      "id": "4bbb5d425dbfa899",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Final Demand tears up the script in Savills Chase",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=RSS&at_campaign=rss",
-      "summary": "Final Demand tears up the script on day three of the Leopardstown Christmas Festival to claim the Savills Chase.",
-      "published_at": "2026-12-28T21:07:18+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T21:07:18+05:30"
-    },
-    {
       "id": "90c926a4a9531cb6",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -880,19 +1036,6 @@
       "published_at": "2026-12-28T21:01:23+05:30",
       "first_seen_at": "2026-12-29T00:01:22+05:30",
       "effective_date": "2026-12-28T21:01:23+05:30"
-    },
-    {
-      "id": "f08c982bd5cbc7e6",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Hibs hit with double stand closure over pyro displays",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-      "published_at": "2026-12-28T21:00:19+05:30",
-      "first_seen_at": "2026-12-29T00:01:22+05:30",
-      "effective_date": "2026-12-28T21:00:19+05:30"
     },
     {
       "id": "e3ccbc710db6dc26",
@@ -1246,19 +1389,6 @@
       "effective_date": "2026-12-28T16:43:35+05:30"
     },
     {
-      "id": "3c3dabf089c5f1ce",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Rupee slumps 50 paise to close at 93.51 against U.S. dollar",
-      "url": "https://www.thehindu.com/business/markets/rupee-slumps-50-paise-to-close-at-9351-against-us-dollar/article71864810.ece",
-      "summary": "According to forex traders, broad U.S. dollar strength — with the U.S. Dollar Index (DXY) holding firm around 106.24-106.36 — alongside elevated U.S. Treasury yields and thin ye...",
-      "published_at": "2026-12-28T16:35:54+05:30",
-      "first_seen_at": "2026-12-28T18:08:05+05:30",
-      "effective_date": "2026-12-28T16:35:54+05:30"
-    },
-    {
       "id": "ff0ec58983cc9716",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -1311,19 +1441,6 @@
       "effective_date": "2026-12-28T15:10:53+05:30"
     },
     {
-      "id": "b1625f873f5c7243",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-      "published_at": "2026-12-28T15:05:35+05:30",
-      "first_seen_at": "2026-12-28T18:08:05+05:30",
-      "effective_date": "2026-12-28T15:05:35+05:30"
-    },
-    {
       "id": "01d9d32fa5891025",
       "source_id": "bbc_business",
       "source_name": "BBC Business",
@@ -1374,19 +1491,6 @@
       "published_at": "2026-12-28T14:08:00+05:30",
       "first_seen_at": "2026-12-28T15:16:14+05:30",
       "effective_date": "2026-12-28T14:08:00+05:30"
-    },
-    {
-      "id": "4c61a0674f89cf69",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "published_at": "2026-12-28T13:59:23+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-28T13:59:23+05:30"
     },
     {
       "id": "ba0cdc47565e0c00",
@@ -1493,32 +1597,6 @@
       "effective_date": "2026-12-28T12:30:12+05:30"
     },
     {
-      "id": "e3e7ca77698cb636",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
-      "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
-      "summary": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation",
-      "published_at": "2026-12-28T11:45:23+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-28T11:45:23+05:30"
-    },
-    {
-      "id": "461c6913eb2fa889",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Car sale: Why must seller be at the buyer’s mercy?",
-      "url": "https://www.thehindu.com/business/car-sale-why-must-seller-be-at-the-buyers-mercy/article71861322.ece",
-      "summary": "Why should seller’s release from liability depend on an act that the buyer is required to perform but that the seller cannot enforce? I have repeatedly called for a solution to...",
-      "published_at": "2026-12-28T11:42:21+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-28T11:42:21+05:30"
-    },
-    {
       "id": "f9b362a2a3741a9e",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -1556,58 +1634,6 @@
       "published_at": "2026-12-28T10:22:10+05:30",
       "first_seen_at": "2026-12-28T12:22:14+05:30",
       "effective_date": "2026-12-28T10:22:10+05:30"
-    },
-    {
-      "id": "5ef029980474a387",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "Bullocks, golden grains & fading traditions: Assam’s vanishing ‘Morona Mora’",
-      "url": "https://assamtribune.com/assam/bullocks-golden-grains-fading-traditions-assams-vanishing-morona-mora-1624427",
-      "summary": "Before threshing begins, the courtyard is thoroughly swept, cleaned and plastered with a mixture of cow dung and mud.",
-      "published_at": "2026-12-28T10:09:53+05:30",
-      "first_seen_at": "2026-12-28T12:22:14+05:30",
-      "effective_date": "2026-12-28T10:09:53+05:30"
-    },
-    {
-      "id": "fb92fd04617b0960",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "Meghalaya mine blast: CM Sangma orders probe, SIT constituted",
-      "url": "https://assamtribune.com/north-east/meghalaya-mine-blast-cm-sangma-orders-probe-sit-constituted-1624426",
-      "summary": "On Saturday, 37 members of the NDRF’s 1st Battalion descended up to 125 feet into the illegal coal mine with specialised equipment and technical personnel.",
-      "published_at": "2026-12-28T09:54:14+05:30",
-      "first_seen_at": "2026-12-28T12:22:14+05:30",
-      "effective_date": "2026-12-28T09:54:14+05:30"
-    },
-    {
-      "id": "1b8ae60175df5525",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "CAG flags inaction against officials over financial irregularities in Assam",
-      "url": "https://assamtribune.com/assam/cag-flags-inaction-against-officials-over-financial-irregularities-in-assam-1624425",
-      "summary": "The CAG noted that heads of 52 State departments had failed to respond to audit inspection reports, despite repeated observations highlighting financial irregularities and other...",
-      "published_at": "2026-12-28T09:41:01+05:30",
-      "first_seen_at": "2026-12-28T12:22:14+05:30",
-      "effective_date": "2026-12-28T09:41:01+05:30"
-    },
-    {
-      "id": "f5df53057f3725d3",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "published_at": "2026-12-28T09:07:58+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-28T09:07:58+05:30"
     },
     {
       "id": "9a904bc77d5870e8",
@@ -1649,19 +1675,6 @@
       "effective_date": "2026-12-28T06:43:42+05:30"
     },
     {
-      "id": "fb31eb2a75bc6d08",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "published_at": "2026-12-28T04:35:52+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-28T04:35:52+05:30"
-    },
-    {
       "id": "39404fdeb46fadc3",
       "source_id": "bbc_world",
       "source_name": "BBC World",
@@ -1699,6 +1712,19 @@
       "published_at": "2026-12-28T03:34:40+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-28T03:34:40+05:30"
+    },
+    {
+      "id": "1dd44aa53b3b2c96",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Disasi header earns Palace deserved draw against Arsenal",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+      "published_at": "2026-12-28T03:02:28+05:30",
+      "first_seen_at": "2026-12-29T12:29:17+05:30",
+      "effective_date": "2026-12-28T03:02:28+05:30"
     },
     {
       "id": "4828d3556f43b7bf",
@@ -1829,19 +1855,6 @@
       "published_at": "2026-12-27T19:04:38+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-27T19:04:38+05:30"
-    },
-    {
-      "id": "7f89596a8f228eec",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "published_at": "2026-12-27T17:31:12+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T17:31:12+05:30"
     },
     {
       "id": "ddb82e774475ca82",
@@ -2507,19 +2520,6 @@
       "effective_date": "2026-12-24T20:30:00+05:30"
     },
     {
-      "id": "45fe6a97e87bedca",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "published_at": "2026-12-24T20:23:43+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-24T20:23:43+05:30"
-    },
-    {
       "id": "49069ab97ccb8d5d",
       "source_id": "bbc_business",
       "source_name": "BBC Business",
@@ -2596,19 +2596,6 @@
       "published_at": "2026-12-24T15:30:00+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-24T15:30:00+05:30"
-    },
-    {
-      "id": "4b5effaf291222a9",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "Beavers return to valley after 500-year absence",
-      "url": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
-      "published_at": "2026-12-24T11:47:34+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-24T11:47:34+05:30"
     },
     {
       "id": "2fd6d5198158c8c0",
