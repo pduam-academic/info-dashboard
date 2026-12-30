@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:58:16+05:30",
+  "updated_at": "2026-12-30T09:11:22+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -36,6 +36,370 @@
   ],
   "count": 227,
   "items": [
+    {
+      "id": "4146a5c440e8dd41",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Will the amended anti-doping law change India’s fight against doping? | Explained",
+      "url": "https://www.thehindu.com/news/national/will-the-amended-anti-doping-law-change-indias-fight-against-doping-explained/article71871202.ece",
+      "summary": "The legislation marks a shift in India’s anti-doping strategy, which has so far relied primarily on sporting sanctions against athletes found guilty of doping violations",
+      "published_at": "2026-12-30T09:00:48+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T09:00:48+05:30"
+    },
+    {
+      "id": "5e91cee236397103",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "published_at": "2026-12-30T08:54:29+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:54:29+05:30"
+    },
+    {
+      "id": "b7896720be2e6dfb",
+      "source_id": "bbc_business",
+      "source_name": "BBC Business",
+      "badge": "BBC Biz",
+      "category": "finance",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "published_at": "2026-12-30T08:54:29+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:54:29+05:30"
+    },
+    {
+      "id": "dd0946f7c33b8d52",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "Rare violet coral fungus recorded for first time in Northeast in Karbi Anglong",
+      "url": "https://assamtribune.com/assam/rare-violet-coral-fungus-recorded-for-first-time-in-northeast-in-karbi-anglong-1624463",
+      "summary": "A biodiversity survey in the Kaziranga-Karbi Anglong landscape has documented the vulnerable fungus, highlighting the conservation value of bamboo-dominated forests.",
+      "published_at": "2026-12-30T08:49:56+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:49:56+05:30"
+    },
+    {
+      "id": "919a470b14c2d836",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "MHA steps up anti-narcotics drive in NE, Assam records 945 arrests in 2026",
+      "url": "https://assamtribune.com/mha-steps-up-anti-narcotics-drive-in-ne-assam-records-945-arrests-in-2026",
+      "summary": "With 547 narcotics cases and 945 arrests in Assam, the Centre intensified its campaign against drug networks while pursuing regional security and development goals.",
+      "published_at": "2026-12-30T08:41:03+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:41:03+05:30"
+    },
+    {
+      "id": "cf5040cf1d960b42",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "Assam plans district-wise night centres, 50 labour chowks for unorganised workers",
+      "url": "https://assamtribune.com/assam/assam-plans-district-wise-night-centres-50-labour-chowks-for-unorganised-workers-1624461",
+      "summary": "The proposed facilities will offer daily wage earners safe accommodation, affordable meals and designated spaces to seek employment without exploitation.",
+      "published_at": "2026-12-30T08:26:09+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:26:09+05:30"
+    },
+    {
+      "id": "f6b80aa565c66b07",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "A flash of violet in Assam’s forests: Rare vulnerable fungus recorded in Northeast for the first time",
+      "url": "https://nenow.in/north-east-news/assam/a-flash-of-violet-in-assams-forests-rare-vulnerable-fungus-recorded-in-northeast-for-the-first-time.html",
+      "summary": "Guwahati: A flash of violet on a forest floor in Assam’s Karbi Anglong has brought an unusual discovery to the attention of researchers – a rare, coral-like fungus recorded for...",
+      "published_at": "2026-12-30T08:26:03+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:26:03+05:30"
+    },
+    {
+      "id": "3a268812c4bf5323",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Priest shot outside Goa rehab centre, out of danger",
+      "url": "https://www.thehindu.com/news/national/karnataka/priest-shot-outside-goa-rehab-centre-out-of-danger/article71871162.ece",
+      "summary": "",
+      "published_at": "2026-12-30T08:20:22+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:20:22+05:30"
+    },
+    {
+      "id": "07e225cebd56cc88",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Bird flu confirmed in Kozhikode; officials begin containment steps",
+      "url": "https://www.thehindu.com/news/national/kerala/bird-flu-keralam-kozhikode-containment-steps-on-december-30-2026/article71871170.ece",
+      "summary": "The officials said that the containment steps were in line with the national action plan of the Union government",
+      "published_at": "2026-12-30T08:15:02+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:15:02+05:30"
+    },
+    {
+      "id": "12606eb474148941",
+      "source_id": "assam_tribune",
+      "source_name": "The Assam Tribune",
+      "badge": "AT",
+      "category": "assam_ne",
+      "title": "Audit slams PWD over Rs 2.14-Cr waste in abandoned training institute project",
+      "url": "https://assamtribune.com/guwahati/audit-slams-pwd-over-rs-214-cr-waste-in-abandoned-training-institute-project-1624460",
+      "summary": "Lack of feasibility assessment, missing forest clearance and procedural violations led to the abandonment of a government training institute project in Guwahati.",
+      "published_at": "2026-12-30T08:12:55+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:12:55+05:30"
+    },
+    {
+      "id": "48e59dbad85febde",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Technology helps detect possible ‘Jerdon’s Courser’ call after nearly two decades",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece",
+      "summary": "The critically endangered bird endemic to the scrub forest of the Eastern Ghats in A.P, more particularly to Lankamalleswara wildlife sanctuary in Kadapa district; though photog...",
+      "published_at": "2026-12-30T08:02:02+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T08:02:02+05:30"
+    },
+    {
+      "id": "d009dfd09469afa0",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "published_at": "2026-12-30T07:58:36+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:58:36+05:30"
+    },
+    {
+      "id": "6991b8ad67024380",
+      "source_id": "bbc_science",
+      "source_name": "BBC Science",
+      "badge": "BBC Sci",
+      "category": "science",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "published_at": "2026-12-30T07:58:36+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:58:36+05:30"
+    },
+    {
+      "id": "b36d41792c5552df",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Manipur: UNC seeks probe, Assam Rifles withdrawal after seven killed in Kamjong ambush",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-unc-seeks-probe-assam-rifles-withdrawal-after-seven-killed-in-kamjong-ambush.html",
+      "summary": "Imphal: The United Naga Council (UNC), the apex Naga organisation in Manipur, on December 29, called for a high-level inquiry and changes in the deployment of security forces fo...",
+      "published_at": "2026-12-30T07:53:53+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:53:53+05:30"
+    },
+    {
+      "id": "62b7ba56398e8423",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "published_at": "2026-12-30T07:37:07+05:30",
+      "first_seen_at": "2026-12-30T00:03:23+05:30",
+      "effective_date": "2026-12-30T07:37:07+05:30"
+    },
+    {
+      "id": "ac7d10cc5ec48f68",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Why has urban India declared a war on illegal hoardings? | Explained",
+      "url": "https://www.thehindu.com/news/national/why-has-urban-india-declared-a-war-on-illegal-hoardings-explained/article71869355.ece",
+      "summary": "With an increasing number of accidents caused by illegal hoardings, urban India is trying newer methods to tackle the issue",
+      "published_at": "2026-12-30T07:28:01+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:28:01+05:30"
+    },
+    {
+      "id": "3c5e60259999bc97",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "J&K High Court quashes Pulwama youth detention under PSA as CM Omar Abdullah’s lawyer sons plea ‘violation of liberty’",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-high-court-quashes-pulwama-youth-detention-under-psa-as-cm-omar-abdullahs-lawyer-sons-plea-violation-of-liberty/article71869676.ece",
+      "summary": "The Court, while quashing the preventive detention under the PSA, directed the release of the accused, Showkat Ahmad Dar, a resident of Pulwama’s Murran",
+      "published_at": "2026-12-30T07:19:33+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:19:33+05:30"
+    },
+    {
+      "id": "9eae543bd5eda020",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Draft framework sets blending targets on alternative fuels for international flights",
+      "url": "https://www.thehindu.com/news/national/draft-framework-sets-blending-targets-on-alternative-fuels-for-international-flights/article71868738.ece",
+      "summary": "The draft requires suppliers to blend only domestically manufactured sustainable aviation fuel with conventional aviation turbine fuel for international flights; the UN’s Carbon...",
+      "published_at": "2026-12-30T07:16:04+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:16:04+05:30"
+    },
+    {
+      "id": "f2358ac760df555d",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Manipur: NHRC seeks report from state government over Kamjong ambush",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-nhrc-seeks-report-from-state-government-over-kamjong-ambush.html",
+      "summary": "Imphal: The National Human Rights Commission (NHRC) has taken suo motu cognizance of the December 28 militant attack in Manipur’s Kamjong district, in which seven members of the...",
+      "published_at": "2026-12-30T07:13:21+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:13:21+05:30"
+    },
+    {
+      "id": "8103c2865456130b",
+      "source_id": "bbc_business",
+      "source_name": "BBC Business",
+      "badge": "BBC Biz",
+      "category": "finance",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "published_at": "2026-12-30T07:10:10+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:10:10+05:30"
+    },
+    {
+      "id": "c25bc37a46fc98f6",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "published_at": "2026-12-30T07:03:11+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T07:03:11+05:30"
+    },
+    {
+      "id": "f3b77f22a54e99f1",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "A year of protests and online mobilisation that pushed Delhi Police to rethink policing",
+      "url": "https://www.thehindu.com/news/cities/Delhi/a-year-of-protests-and-online-mobilisation-that-pushed-delhi-police-to-rethink-policing/article71869963.ece",
+      "summary": "After the July protests exposed gaps in its social media response, the force stepped up digital surveillance, evidence gathering and online outreach, and is now planning a major...",
+      "published_at": "2026-12-30T06:53:26+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T06:53:26+05:30"
+    },
+    {
+      "id": "80828e06c3872705",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "U.P. chief electoral officer refutes allegations about Bihar voters enrolling in Kushinagar",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-chief-electoral-officer-refutes-allegations-about-bihar-voters-enrolling-in-kushinagar/article71871117.ece",
+      "summary": "The CEO also clarified about a circulating video clip of a phone call between Rabri Devi, a former booth level officer (BLO) for the Tamkuhiraj Assembly constituency in Kushinag...",
+      "published_at": "2026-12-30T06:52:19+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T06:52:19+05:30"
+    },
+    {
+      "id": "bf32e71450035f1a",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "published_at": "2026-12-30T06:51:28+05:30",
+      "first_seen_at": "2026-12-30T02:58:20+05:30",
+      "effective_date": "2026-12-30T06:51:28+05:30"
+    },
+    {
+      "id": "51705b37182182c3",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Assembly elections in 2026 witnessed some real action",
+      "url": "https://www.thehindu.com/news/national/assembly-elections-in-2026-witnessed-some-real-action/article71866681.ece",
+      "summary": "The 2026 Assembly elections showcased a tough fight between political alliances and the culmination of anti-incumbency",
+      "published_at": "2026-12-30T06:47:30+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T06:47:30+05:30"
+    },
+    {
+      "id": "27d73f496f1dfeea",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "published_at": "2026-12-30T06:33:49+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T06:33:49+05:30"
+    },
+    {
+      "id": "92152c455cfd8c59",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Horoscope today, December 30, 2026: Check your astrological predictions here",
+      "url": "https://nenow.in/top-news/horoscope-today-december-30-2026-check-your-astrological-predictions-here.html",
+      "summary": "Horoscope Today | December 30, 2026: If you are interested in astrology, let us take you through what your day could look like. Here is the horoscope for December 30, 2026. Read...",
+      "published_at": "2026-12-30T06:30:00+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T06:30:00+05:30"
+    },
+    {
+      "id": "5a3549a62245207e",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "published_at": "2026-12-30T06:17:02+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T06:17:02+05:30"
+    },
     {
       "id": "b380900bb407a38d",
       "source_id": "techcrunch_ai",
@@ -76,32 +440,6 @@
       "effective_date": "2026-12-30T05:24:57+05:30"
     },
     {
-      "id": "9ed92177d292b214",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "published_at": "2026-12-30T05:16:29+05:30",
-      "first_seen_at": "2026-12-30T05:58:16+05:30",
-      "effective_date": "2026-12-30T05:16:29+05:30"
-    },
-    {
-      "id": "e821959a37c05945",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "published_at": "2026-12-30T05:16:29+05:30",
-      "first_seen_at": "2026-12-30T05:58:16+05:30",
-      "effective_date": "2026-12-30T05:16:29+05:30"
-    },
-    {
       "id": "84cffecf753cb237",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -113,6 +451,19 @@
       "published_at": "2026-12-30T05:15:50+05:30",
       "first_seen_at": "2026-12-30T05:58:16+05:30",
       "effective_date": "2026-12-30T05:15:50+05:30"
+    },
+    {
+      "id": "1052650311ada3eb",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+      "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+      "summary": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6%...",
+      "published_at": "2026-12-30T05:00:03+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-30T05:00:03+05:30"
     },
     {
       "id": "079926b86ceb45c6",
@@ -349,58 +700,6 @@
       "effective_date": "2026-12-30T02:34:58+05:30"
     },
     {
-      "id": "6332a6ee10f74495",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Bhopal Metro pillars being demolished, rebuilt over alignment error; Congress slams Govt",
-      "url": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
-      "summary": "The pillars, found to be two to three inches off the designated alignment, were being demolished and rebuilt behind barricades erected around the construction sites, a metro off...",
-      "published_at": "2026-12-30T02:18:57+05:30",
-      "first_seen_at": "2026-12-30T02:58:20+05:30",
-      "effective_date": "2026-12-30T02:18:57+05:30"
-    },
-    {
-      "id": "3c158fc6bc144d99",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "CBI files chargesheets against 23 accused in Gain Bitcoin cases involving over 1.59 lakh Bitcoins",
-      "url": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece",
-      "summary": "The agency has found that investors had paid about 1,59,660 Bitcoins into the wallets examined, while only about 36,334 Bitcoins were mined",
-      "published_at": "2026-12-30T02:14:50+05:30",
-      "first_seen_at": "2026-12-30T02:58:20+05:30",
-      "effective_date": "2026-12-30T02:14:50+05:30"
-    },
-    {
-      "id": "91b0b51556a0f925",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Former Kolkata Mayor and Bengal Minister Firhad Hakim appears before CBI",
-      "url": "https://www.thehindu.com/news/national/west-bengal/former-kolkata-mayor-and-bengal-minister-firhad-hakim-appears-before-cbi/article71869097.ece",
-      "summary": "He was summoned in relation to the municipal corporation recruitment scam",
-      "published_at": "2026-12-30T02:11:15+05:30",
-      "first_seen_at": "2026-12-30T02:58:20+05:30",
-      "effective_date": "2026-12-30T02:11:15+05:30"
-    },
-    {
-      "id": "bf32e71450035f1a",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "published_at": "2026-12-30T02:10:58+05:30",
-      "first_seen_at": "2026-12-30T02:58:20+05:30",
-      "effective_date": "2026-12-30T02:10:58+05:30"
-    },
-    {
       "id": "98dcaddc28d7b295",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -412,19 +711,6 @@
       "published_at": "2026-12-30T01:45:00+05:30",
       "first_seen_at": "2026-12-30T02:58:20+05:30",
       "effective_date": "2026-12-30T01:45:00+05:30"
-    },
-    {
-      "id": "f1db4d52731708e7",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "India remains committed to Kim Davy's extradition: MEA",
-      "url": "https://www.thehindu.com/news/national/india-remains-committed-to-kim-davys-extradition-mea/article71870246.ece",
-      "summary": "Neils Holck, alias Kim Davy, is facing the case for his role in the 1995 Purulia arms drop incident",
-      "published_at": "2026-12-30T01:43:06+05:30",
-      "first_seen_at": "2026-12-30T05:58:16+05:30",
-      "effective_date": "2026-12-30T01:43:06+05:30"
     },
     {
       "id": "1c8c42671b318798",
@@ -440,71 +726,6 @@
       "effective_date": "2026-12-30T01:30:14+05:30"
     },
     {
-      "id": "2e27ba5371813f32",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "INLD alleges irregularities in paddy procurement in Haryana, seeks probe",
-      "url": "https://www.thehindu.com/news/national/haryana/inld-alleges-irregularities-in-paddy-procurement-in-haryana-seeks-probe/article71870260.ece",
-      "summary": "",
-      "published_at": "2026-12-30T01:10:21+05:30",
-      "first_seen_at": "2026-12-30T05:58:16+05:30",
-      "effective_date": "2026-12-30T01:10:21+05:30"
-    },
-    {
-      "id": "275f99b2c9c6888a",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Grand Duke and Duchess of Luxembourg to make maiden state visit to India from Jan 6-11",
-      "url": "https://www.thehindu.com/news/national/grand-duke-and-duchess-of-luxembourg-to-make-maiden-state-visit-to-india-from-january-6-11/article71870176.ece",
-      "summary": "They will be accompanied by a high-level ministerial and a business delegation comprising top industry leaders from Luxembourg",
-      "published_at": "2026-12-30T01:03:49+05:30",
-      "first_seen_at": "2026-12-30T05:58:16+05:30",
-      "effective_date": "2026-12-30T01:03:49+05:30"
-    },
-    {
-      "id": "94624857408ab337",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Karnataka: No end to crushers’ strike; construction and civil works affected",
-      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-no-end-to-crushers-strike-construction-and-civil-works-affected/article71869039.ece",
-      "summary": "The strike has already affected civil works and private construction projects across the State. Many roadworks have slowed down in Bengaluru and several construction projects ha...",
-      "published_at": "2026-12-30T00:59:28+05:30",
-      "first_seen_at": "2026-12-30T02:58:20+05:30",
-      "effective_date": "2026-12-30T00:59:28+05:30"
-    },
-    {
-      "id": "be7c35748f70ef0b",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "LDF alleges disruption in Kochi Corporation’s bulk waste collection",
-      "url": "https://www.thehindu.com/news/national/kerala/ldf-alleges-disruption-in-kochi-corporations-bulk-waste-collection/article71868728.ece",
-      "summary": "Opposition alleges that commercial establishments are being forced to make alternative arrangements for waste disposal; says the disruption is denying the Corporation revenue fr...",
-      "published_at": "2026-12-30T00:57:04+05:30",
-      "first_seen_at": "2026-12-30T02:58:20+05:30",
-      "effective_date": "2026-12-30T00:57:04+05:30"
-    },
-    {
-      "id": "c60164f6b4edd7f3",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Kerala High Court concludes 90-year-old woman’s legal battle to reclaim encroached land in Kannur",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-concludes-90-year-old-womans-legal-battle-to-reclaim-encroached-land-in-kannur/article71869506.ece",
-      "summary": "",
-      "published_at": "2026-12-30T00:50:32+05:30",
-      "first_seen_at": "2026-12-30T02:58:20+05:30",
-      "effective_date": "2026-12-30T00:50:32+05:30"
-    },
-    {
       "id": "0355b962fe8ed400",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -516,19 +737,6 @@
       "published_at": "2026-12-30T00:43:29+05:30",
       "first_seen_at": "2026-12-30T02:58:20+05:30",
       "effective_date": "2026-12-30T00:43:29+05:30"
-    },
-    {
-      "id": "edc3f34fee86f828",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Work on bitumen road atop Alleri hillock commences in Vellore",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/work-on-bitumen-road-atop-alleri-hillock-commences-in-vellore/article71869040.ece",
-      "summary": "It will link Varadalampattu and Nelli Marakollai villages",
-      "published_at": "2026-12-30T00:25:31+05:30",
-      "first_seen_at": "2026-12-30T02:58:20+05:30",
-      "effective_date": "2026-12-30T00:25:31+05:30"
     },
     {
       "id": "54cca3e0f54c0d00",
@@ -568,19 +776,6 @@
       "published_at": "2026-12-29T23:36:25+05:30",
       "first_seen_at": "2026-12-30T00:03:23+05:30",
       "effective_date": "2026-12-29T23:36:25+05:30"
-    },
-    {
-      "id": "62b7ba56398e8423",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "published_at": "2026-12-29T23:24:00+05:30",
-      "first_seen_at": "2026-12-30T00:03:23+05:30",
-      "effective_date": "2026-12-29T23:24:00+05:30"
     },
     {
       "id": "87856a1188cf8f60",
@@ -804,6 +999,19 @@
       "effective_date": "2026-12-29T21:01:31+05:30"
     },
     {
+      "id": "5d395b8d4be84087",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Fewer flights, costlier tickets: India’s aviation duopoly tightens as airlines battle rising costs",
+      "url": "https://www.thehindu.com/business/Industry/fewer-flights-costlier-tickets-indias-aviation-duopoly-tightens-as-airlines-battle-rising-costs/article71869308.ece",
+      "summary": "The air travel component of the Consumer Price Index (CPI) recorded double-digit annual increases from March, rising to 22.9% in July and 29.9% in September. It peaked at 43.2%...",
+      "published_at": "2026-12-29T20:27:59+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-29T20:27:59+05:30"
+    },
+    {
       "id": "274f7a8638577f62",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -934,17 +1142,43 @@
       "effective_date": "2026-12-29T19:11:35+05:30"
     },
     {
-      "id": "f28574d06ceb519c",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "JNPA Recruitment 2026 : Apply for HR Executive & other posts",
-      "url": "https://nenow.in/top-news/jnpa-recruitment-2026-apply-for-hr-executive-other-posts.html",
-      "summary": "Applications are invited for recruitment of various administrative positions or jobs in JNPA in 2026. Jawaharlal Nehru Port Authority (JNPA) is inviting applications from eligib...",
-      "published_at": "2026-12-29T18:50:54+05:30",
-      "first_seen_at": "2026-12-29T21:07:39+05:30",
-      "effective_date": "2026-12-29T18:50:54+05:30"
+      "id": "3fc44412c0a19d45",
+      "source_id": "the_hindu_education",
+      "source_name": "The Hindu Education",
+      "badge": "Hindu Edu",
+      "category": "education",
+      "title": "Quantum is coming: are campuses ready to teach it?",
+      "url": "https://www.thehindu.com/education/quantum-is-coming-are-our-campuses-ready-to-receive-it/article71868201.ece",
+      "summary": "Quantum technology has left the physics lab and is marching into industry. India’s universities must now prepare students for the future jobs and grow and nurture more start-ups...",
+      "published_at": "2026-12-29T19:01:14+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-29T19:01:14+05:30"
+    },
+    {
+      "id": "78088c3843d65fda",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Rethinking the MBA: the growing case for specialised wealth management education",
+      "url": "https://www.thehindu.com/education/rethinking-the-mba-the-growing-case-for-specialised-wealth-management-education/article71868884.ece",
+      "summary": "Millions of Indians are now investing. However, MBA has barely begun to teach the people who should advise them.",
+      "published_at": "2026-12-29T18:54:21+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-29T18:54:21+05:30"
+    },
+    {
+      "id": "4f64587f12b769ea",
+      "source_id": "the_hindu_education",
+      "source_name": "The Hindu Education",
+      "badge": "Hindu Edu",
+      "category": "education",
+      "title": "Rethinking the MBA: the growing case for specialised wealth management education",
+      "url": "https://www.thehindu.com/education/rethinking-the-mba-the-growing-case-for-specialised-wealth-management-education/article71868884.ece",
+      "summary": "Millions of Indians are now investing. However, MBA has barely begun to teach the people who should advise them.",
+      "published_at": "2026-12-29T18:54:21+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-29T18:54:21+05:30"
     },
     {
       "id": "9c77e35ec6bbf8cd",
@@ -986,19 +1220,6 @@
       "effective_date": "2026-12-29T18:30:00+05:30"
     },
     {
-      "id": "f8cdcf10ed556d41",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Manipur: Dy CM Nemcha Kipgen urges end to violence after killing of seven Naga men in Kamjong",
-      "url": "https://nenow.in/north-east-news/manipur/manipur-dy-cm-nemcha-kipgen-urges-end-to-violence-after-killing-of-seven-naga-men-in-kamjong.html",
-      "summary": "Imphal: Manipur Deputy Chief Minister Nemcha Kipgen has condemned the killing of seven Naga men in Kamjong district and urged community leaders and state authorities to break th...",
-      "published_at": "2026-12-29T18:11:28+05:30",
-      "first_seen_at": "2026-12-29T21:07:39+05:30",
-      "effective_date": "2026-12-29T18:11:28+05:30"
-    },
-    {
       "id": "8722979045bae3e4",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -1023,19 +1244,6 @@
       "published_at": "2026-12-29T17:40:04+05:30",
       "first_seen_at": "2026-12-29T18:08:09+05:30",
       "effective_date": "2026-12-29T17:40:04+05:30"
-    },
-    {
-      "id": "ee7e5dbf9bf81d5d",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Assam Career 2026 : Apply for 140 posts in NEEPCO",
-      "url": "https://nenow.in/top-news/assam-career-2026-apply-for-140-posts-in-neepco.html",
-      "summary": "Applications are invited for recruitment of 140 vacant positions in NEEPCO Assam in 2026. North Eastern Electric Power Corporation Limited (NEEPCO) is inviting applications from...",
-      "published_at": "2026-12-29T17:36:25+05:30",
-      "first_seen_at": "2026-12-29T18:08:09+05:30",
-      "effective_date": "2026-12-29T17:36:25+05:30"
     },
     {
       "id": "bcf91800b927964b",
@@ -1075,19 +1283,6 @@
       "published_at": "2026-12-29T17:02:15+05:30",
       "first_seen_at": "2026-12-29T15:10:57+05:30",
       "effective_date": "2026-12-29T17:02:15+05:30"
-    },
-    {
-      "id": "31eda0c9b85c2b2a",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "‘Do not commit injustice against indigenous families’: Akhil Gogoi appeals to Assam CM for flood compensation",
-      "url": "https://nenow.in/north-east-news/assam/do-not-commit-injustice-against-indigenous-families-akhil-gogoi-appeals-to-assam-cm-for-flood-compensation.html",
-      "summary": "Guwahati: Raijor Dal president and Sivasagar MLA Akhil Gogoi has made a fresh appeal to Assam Chief Minister Himanta Biswa Sarma to provide rehabilitation compensation to 74,978...",
-      "published_at": "2026-12-29T16:59:42+05:30",
-      "first_seen_at": "2026-12-29T18:08:09+05:30",
-      "effective_date": "2026-12-29T16:59:42+05:30"
     },
     {
       "id": "e202787e75c91fe5",
@@ -1155,6 +1350,19 @@
       "effective_date": "2026-12-29T16:41:29+05:30"
     },
     {
+      "id": "523ceb978f258199",
+      "source_id": "the_hindu_education",
+      "source_name": "The Hindu Education",
+      "badge": "Hindu Edu",
+      "category": "education",
+      "title": "How minds learn: bridging neuroscience and classrooms",
+      "url": "https://www.thehindu.com/education/how-minds-learn-bridging-neuroscience-and-classrooms/article71821911.ece",
+      "summary": "",
+      "published_at": "2026-12-29T16:26:13+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-29T16:26:13+05:30"
+    },
+    {
       "id": "19aafdddda3cd780",
       "source_id": "the_hindu_business",
       "source_name": "The Hindu Business",
@@ -1218,6 +1426,19 @@
       "published_at": "2026-12-29T15:06:24+05:30",
       "first_seen_at": "2026-12-29T15:10:57+05:30",
       "effective_date": "2026-12-29T15:06:24+05:30"
+    },
+    {
+      "id": "0ad6fd6c56a2e95c",
+      "source_id": "the_hindu_education",
+      "source_name": "The Hindu Education",
+      "badge": "Hindu Edu",
+      "category": "education",
+      "title": "In a Himachal village, Prashant Bhushan’s school trains activists, while a neighbour dispels fear of Math",
+      "url": "https://www.thehindu.com/education/in-a-himachal-village-prashant-bhushans-school-trains-activists-another-targets-fear-of-math/article71865313.ece",
+      "summary": "In this quaint village, two institutions — Sambhaavnaa and Aavishkaar — are challenging a system built on rote learning and passivity, training the next generation of activists...",
+      "published_at": "2026-12-29T14:56:42+05:30",
+      "first_seen_at": "2026-12-29T06:24:52+05:30",
+      "effective_date": "2026-12-29T14:56:42+05:30"
     },
     {
       "id": "55f668f5512271a3",
@@ -1324,19 +1545,6 @@
       "effective_date": "2026-12-29T10:47:51+05:30"
     },
     {
-      "id": "40b1e56412bb3b47",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Rupee falls 5 paise to 93.63 against U.S. dollar in early trade",
-      "url": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-9363-against-us-dollar-in-early-trade/article71867511.ece",
-      "summary": "A weak opening at the domestic equity markets put further pressure on the local unit, forex traders said",
-      "published_at": "2026-12-29T10:46:49+05:30",
-      "first_seen_at": "2026-12-29T12:29:17+05:30",
-      "effective_date": "2026-12-29T10:46:49+05:30"
-    },
-    {
       "id": "ce55d62b6071c697",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -1350,30 +1558,17 @@
       "effective_date": "2026-12-29T09:50:50+05:30"
     },
     {
-      "id": "951ddcecad04ca2f",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
-      "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
-      "summary": "The office of the Charity Commissioner, Maharashtra (CCM), will be \"constrained\" to take legal action as permissible under the law if there is no resolution",
-      "published_at": "2026-12-29T09:45:55+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:45:55+05:30"
-    },
-    {
-      "id": "dc72d8d06253849b",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "Health and education as job creators",
-      "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
-      "summary": "The two sectors work on both the supply and the demand sides of the labour market; while the supply-side effects of creating a steady pool of healthy and educated/skilled worker...",
-      "published_at": "2026-12-29T09:36:46+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:36:46+05:30"
+      "id": "7eb80d17d624157b",
+      "source_id": "the_hindu_science",
+      "source_name": "The Hindu Science",
+      "badge": "Hindu Sci",
+      "category": "science",
+      "title": "From Africa to Arunachal, local guardians rewrite rules for research",
+      "url": "https://www.thehindu.com/sci-tech/science/science-and-the-oversight-of-indigenous-intellectual-rights/article71867263.ece",
+      "summary": "While the most recent controversy comes out of Africa, India is no stranger to violating tribal people’s knowledge",
+      "published_at": "2026-12-29T09:37:27+05:30",
+      "first_seen_at": "2026-12-30T09:11:22+05:30",
+      "effective_date": "2026-12-29T09:37:27+05:30"
     },
     {
       "id": "f7f127a8cc104f4c",
@@ -1387,19 +1582,6 @@
       "published_at": "2026-12-29T09:36:21+05:30",
       "first_seen_at": "2026-12-29T10:23:48+05:30",
       "effective_date": "2026-12-29T09:36:21+05:30"
-    },
-    {
-      "id": "fbe0906402268fe4",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "Beyond tea garden wages, Dirai women explore livelihood through mushroom cultivation",
-      "url": "https://assamtribune.com/assam/beyond-tea-garden-wages-dirai-women-explore-livelihood-through-mushroom-cultivation-1624442",
-      "summary": "With technical training and institutional support, women from four tea estates are gaining skills in mushroom production, packaging and marketing.",
-      "published_at": "2026-12-29T09:19:10+05:30",
-      "first_seen_at": "2026-12-29T10:23:48+05:30",
-      "effective_date": "2026-12-29T09:19:10+05:30"
     },
     {
       "id": "4df37752933e730c",
@@ -1530,32 +1712,6 @@
       "published_at": "2026-12-29T00:40:01+05:30",
       "first_seen_at": "2026-12-29T02:58:05+05:30",
       "effective_date": "2026-12-29T00:40:01+05:30"
-    },
-    {
-      "id": "fbc1d73c892e9be5",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-      "published_at": "2026-12-29T00:30:14+05:30",
-      "first_seen_at": "2026-12-29T12:29:17+05:30",
-      "effective_date": "2026-12-29T00:30:14+05:30"
-    },
-    {
-      "id": "0ad6fd6c56a2e95c",
-      "source_id": "the_hindu_education",
-      "source_name": "The Hindu Education",
-      "badge": "Hindu Edu",
-      "category": "education",
-      "title": "In a Himachal village, Prashant Bhushan’s school trains activists, while a neighbour dispels fear of Math",
-      "url": "https://www.thehindu.com/education/in-a-himachal-village-prashant-bhushans-school-trains-activists-another-targets-fear-of-math/article71865313.ece",
-      "summary": "In this quaint village, two institutions — Sambhaavnaa and Aavishkaar — are challenging a system built on rote learning and passivity, training the next generation of activists...",
-      "published_at": "2026-12-29T00:27:45+05:30",
-      "first_seen_at": "2026-12-29T06:24:52+05:30",
-      "effective_date": "2026-12-29T00:27:45+05:30"
     },
     {
       "id": "2824351b8750568d",
@@ -1766,19 +1922,6 @@
       "effective_date": "2026-12-28T17:30:00+05:30"
     },
     {
-      "id": "cef1c19c69c6c5ad",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "Gaurav Gogoi accuses BJP of ‘topic theft’ over tribal issues in Parliament",
-      "url": "https://assamtribune.com/national/gaurav-gogoi-accuses-bjp-of-topic-theft-over-tribal-issues-in-parliament-1624440",
-      "summary": "The member of parliament claims Rahul Gandhi's adjournment motion and his Rule 193 notice were overlooked in favour of a BJP MP's ‘Viksit Bharat’ proposal.",
-      "published_at": "2026-12-28T17:18:56+05:30",
-      "first_seen_at": "2026-12-28T18:08:05+05:30",
-      "effective_date": "2026-12-28T17:18:56+05:30"
-    },
-    {
       "id": "b872308ad6336e4d",
       "source_id": "phys_org_physics",
       "source_name": "Phys.org Physics",
@@ -1803,32 +1946,6 @@
       "published_at": "2026-12-28T16:56:53+05:30",
       "first_seen_at": "2026-12-28T18:08:05+05:30",
       "effective_date": "2026-12-28T16:56:53+05:30"
-    },
-    {
-      "id": "ff0ec58983cc9716",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "2026 Rewind: Assam’s troubled coexistence with wild elephants",
-      "url": "https://assamtribune.com/assam/2026-rewind-assams-troubled-coexistence-with-wild-elephants-1624439",
-      "summary": "In many Assam villages, dusk brings no rest, only worry. Families count who is home and listen to the dark. One rustle in the paddy could put a harvest or a life at risk.",
-      "published_at": "2026-12-28T16:19:12+05:30",
-      "first_seen_at": "2026-12-28T18:08:05+05:30",
-      "effective_date": "2026-12-28T16:19:12+05:30"
-    },
-    {
-      "id": "fd3b964cf9964824",
-      "source_id": "assam_tribune",
-      "source_name": "The Assam Tribune",
-      "badge": "AT",
-      "category": "assam_ne",
-      "title": "How Mindset Coaching Helps Executives Break Burnout Cycles",
-      "url": "https://assamtribune.com/article/how-mindset-coaching-helps-executives-break-burnout-cycles-1624438",
-      "summary": "In the pursuit of professional mastery, most ambitious professionals follow a predictable formula: refine skills, adopt better productivity systems, and put in longer hours. In...",
-      "published_at": "2026-12-28T15:42:52+05:30",
-      "first_seen_at": "2026-12-28T18:08:05+05:30",
-      "effective_date": "2026-12-28T15:42:52+05:30"
     },
     {
       "id": "01d9d32fa5891025",
@@ -1948,19 +2065,6 @@
       "effective_date": "2026-12-28T06:43:42+05:30"
     },
     {
-      "id": "39404fdeb46fadc3",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "published_at": "2026-12-28T04:07:54+05:30",
-      "first_seen_at": "2026-12-27T20:49:36+05:30",
-      "effective_date": "2026-12-28T04:07:54+05:30"
-    },
-    {
       "id": "a69b6ff0a7cc9504",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -2065,19 +2169,6 @@
       "effective_date": "2026-12-27T21:39:39+05:30"
     },
     {
-      "id": "42aeff6644d2f160",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "published_at": "2026-12-27T19:04:38+05:30",
-      "first_seen_at": "2026-12-27T20:40:28+05:30",
-      "effective_date": "2026-12-27T19:04:38+05:30"
-    },
-    {
       "id": "10d0cbd71f84a981",
       "source_id": "bbc_science",
       "source_name": "BBC Science",
@@ -2089,19 +2180,6 @@
       "published_at": "2026-12-27T19:04:38+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-27T19:04:38+05:30"
-    },
-    {
-      "id": "651ca87ca1718498",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "published_at": "2026-12-27T14:03:11+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-27T14:03:11+05:30"
     },
     {
       "id": "5c000b5a327f8629",
@@ -2403,45 +2481,6 @@
       "effective_date": "2026-12-26T13:18:49+05:30"
     },
     {
-      "id": "47af26f546cb8d9f",
-      "source_id": "the_hindu_education",
-      "source_name": "The Hindu Education",
-      "badge": "Hindu Edu",
-      "category": "education",
-      "title": "Has CAT normalisation made IIM admissions a test-slot lottery? Time for revamp",
-      "url": "https://www.thehindu.com/education/has-cat-normalisation-made-iim-admissions-a-test-slot-lottery-time-for-revamp/article71798986.ece",
-      "summary": "The IIMs do not publish the slot-wise statistics (means, standard deviations, top-0.1% averages) used in the formula, any technical report, or an independent audit. Without thes...",
-      "published_at": "2026-12-26T13:16:52+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-26T13:16:52+05:30"
-    },
-    {
-      "id": "3c21d5b8d0550674",
-      "source_id": "the_hindu_education",
-      "source_name": "The Hindu Education",
-      "badge": "Hindu Edu",
-      "category": "education",
-      "title": "Four things that will make the proposed university townships successful",
-      "url": "https://www.thehindu.com/education/four-things-that-will-make-the-proposed-university-townships-successful/article71813356.ece",
-      "summary": "Five university townships would be developed adjacent to India’s industrial corridors, according to the Union Budget 2026–27. However, design decisions being taken at this very...",
-      "published_at": "2026-12-26T13:15:48+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-26T13:15:48+05:30"
-    },
-    {
-      "id": "9652edd967ea5bbd",
-      "source_id": "the_hindu_education",
-      "source_name": "The Hindu Education",
-      "badge": "Hindu Edu",
-      "category": "education",
-      "title": "How CAT normalisation may affect men and women candidates differently",
-      "url": "https://www.thehindu.com/education/how-cat-normalisation-may-affect-men-and-women-candidates-differently/article71813761.ece",
-      "summary": "Concerns over the unusual gender distribution across CAT 2026 slots and examination centres were raised by students. Several candidates reported observing a predominantly male c...",
-      "published_at": "2026-12-26T13:15:28+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-26T13:15:28+05:30"
-    },
-    {
       "id": "f64c514247738b54",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -2702,19 +2741,6 @@
       "effective_date": "2026-12-24T19:55:11+05:30"
     },
     {
-      "id": "fc29b18d874885d1",
-      "source_id": "bbc_business",
-      "source_name": "BBC Business",
-      "badge": "BBC Biz",
-      "category": "finance",
-      "title": "Giant airship company goes into administration",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "published_at": "2026-12-24T19:04:28+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-24T19:04:28+05:30"
-    },
-    {
       "id": "a5d6e6e45fe30442",
       "source_id": "mit_tech_ai",
       "source_name": "MIT Tech Review AI",
@@ -2869,32 +2895,6 @@
       "published_at": "2026-12-23T20:43:08+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-23T20:43:08+05:30"
-    },
-    {
-      "id": "5a875bffaf647e3d",
-      "source_id": "the_hindu_science",
-      "source_name": "The Hindu Science",
-      "badge": "Hindu Sci",
-      "category": "science",
-      "title": "ZSI scientists discover new species of Indo-Burmese pangolin",
-      "url": "https://www.thehindu.com/sci-tech/science/zsi-scientists-discover-new-species-of-indo-burmese-pangolin/article69085347.ece",
-      "summary": "The study was based on genetic analyses of specimens that confirmed that the Indo-Burmese pangolin diverged from the Chinese pangolin around 3.4 million years ago",
-      "published_at": "2026-12-23T17:13:52+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-23T17:13:52+05:30"
-    },
-    {
-      "id": "9f6803fe1e3075b3",
-      "source_id": "bbc_business",
-      "source_name": "BBC Business",
-      "badge": "BBC Biz",
-      "category": "finance",
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-      "published_at": "2026-12-22T20:32:11+05:30",
-      "first_seen_at": "2026-12-27T18:56:34+05:30",
-      "effective_date": "2026-12-22T20:32:11+05:30"
     },
     {
       "id": "8c4ac4f86dae6537",
