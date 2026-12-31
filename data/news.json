@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:00:29+05:30",
+  "updated_at": "2027-01-01T02:56:39+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -37,6 +37,344 @@
   "count": 228,
   "items": [
     {
+      "id": "5df18cd0e29b1f86",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "published_at": "2027-01-01T02:39:02+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T02:39:02+05:30"
+    },
+    {
+      "id": "4ce3eed0ecd9bbcc",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Jockey Billy Loughnane caps off a remarkable 2026 with a stunning five-timer at Lingfield, extending his tally to 312 winners for the calendar year.",
+      "published_at": "2027-01-01T02:32:04+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T02:32:04+05:30"
+    },
+    {
+      "id": "02c8eaa374d8313d",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+      "published_at": "2027-01-01T02:09:11+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T02:09:11+05:30"
+    },
+    {
+      "id": "035dca72e4de2c77",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "New Year celebrations LIVE: India rings in 2027",
+      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "published_at": "2027-01-01T02:05:16+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T02:05:16+05:30"
+    },
+    {
+      "id": "5425e3ded1969f6e",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's K...",
+      "published_at": "2027-01-01T01:45:31+05:30",
+      "first_seen_at": "2026-12-31T21:07:10+05:30",
+      "effective_date": "2027-01-01T01:45:31+05:30"
+    },
+    {
+      "id": "0344439107a9958f",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+      "published_at": "2027-01-01T01:33:49+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T01:33:49+05:30"
+    },
+    {
+      "id": "054dda46f6251d19",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Black football pioneer Stacey dies aged 82",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+      "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+      "published_at": "2027-01-01T01:18:17+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T01:18:17+05:30"
+    },
+    {
+      "id": "abcc18b7d70bceda",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+      "summary": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters...",
+      "published_at": "2027-01-01T01:13:44+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T01:13:44+05:30"
+    },
+    {
+      "id": "821a34036581605e",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt",
+      "url": "https://www.thehindu.com/news/national/odisha/women-from-families-where-child-marriage-is-detected-wont-be-considered-for-subhadra-scheme-odisha-govt/article71877365.ece",
+      "summary": "Women and Child Development department Secretary Mrinalini Darswal stressed the need to adopt a zero-tolerance approach towards child marriage",
+      "published_at": "2027-01-01T01:11:11+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T01:11:11+05:30"
+    },
+    {
+      "id": "c81afcfb5a71242c",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+      "url": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
+      "summary": "The former Indian Revenue Service officer held the post of Secretary General from November 2021",
+      "published_at": "2027-01-01T01:03:34+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T01:03:34+05:30"
+    },
+    {
+      "id": "5893d02c65fee647",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba",
+      "url": "https://www.thehindu.com/news/national/himachal-pradesh/snowfall-forces-closure-of-240-roads-in-himachal-no-trace-of-missing-labourers-in-chamba/article71877759.ece",
+      "summary": "With five labourers from Jammu and Kashmir feared buried in snow after an avalanche struck the forest at Khajua panchayat in Chamba district, efforts are underway to trace them",
+      "published_at": "2027-01-01T00:58:33+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:58:33+05:30"
+    },
+    {
+      "id": "3436db81e713d466",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "badge": "TC AI",
+      "category": "ai",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "published_at": "2027-01-01T00:57:58+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:57:58+05:30"
+    },
+    {
+      "id": "ddaa34e033fd0274",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Chennai rings in 2027 with celebrations; elaborate police security in place",
+      "url": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
+      "summary": "",
+      "published_at": "2027-01-01T00:57:34+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:57:34+05:30"
+    },
+    {
+      "id": "f3c37802d1c647b3",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Eastern Railway gets seven new EMU trains in 2027",
+      "url": "https://www.thehindu.com/news/national/west-bengal/eastern-railway-gets-seven-new-emu-trains-in-2027/article71877481.ece",
+      "summary": "Howrah and Sealdah divisions to get more local trains, while several express services move to new departure times",
+      "published_at": "2027-01-01T00:52:23+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:52:23+05:30"
+    },
+    {
+      "id": "e41344c0d143ea10",
+      "source_id": "bbc_science",
+      "source_name": "BBC Science",
+      "badge": "BBC Sci",
+      "category": "science",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+      "published_at": "2027-01-01T00:41:20+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:41:20+05:30"
+    },
+    {
+      "id": "4232dbdbb698dd16",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "The men's footballers who could be on the move in January",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "published_at": "2027-01-01T00:37:30+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:37:30+05:30"
+    },
+    {
+      "id": "44bf54a3a3da6a43",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Carnival spirit grips Kochi as city welcomes 2027",
+      "url": "https://www.thehindu.com/children/carnival-spirit-grips-kochi-as-city-welcomes-2027/article71876642.ece",
+      "summary": "Pappanji burnt at two venues in Fort Kochi to ease congestion during the Cochin Carnival; Kochi Corporation organises decentralised carnival events across the city; 2,300 police...",
+      "published_at": "2027-01-01T00:30:35+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:30:35+05:30"
+    },
+    {
+      "id": "398bcf4fa204e994",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Over 2,500 police deployed for new year celebrations in Vellore, nearby districts",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/over-2500-police-deployed-for-new-year-celebrations-in-vellore-nearby-districts/article71876553.ece",
+      "summary": "",
+      "published_at": "2027-01-01T00:30:20+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:30:20+05:30"
+    },
+    {
+      "id": "df2590406b0e78e0",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "published_at": "2027-01-01T00:29:27+05:30",
+      "first_seen_at": "2026-12-31T09:09:06+05:30",
+      "effective_date": "2027-01-01T00:29:27+05:30"
+    },
+    {
+      "id": "b69fd9f8b91ac30b",
+      "source_id": "bbc_science",
+      "source_name": "BBC Science",
+      "badge": "BBC Sci",
+      "category": "science",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "published_at": "2027-01-01T00:29:27+05:30",
+      "first_seen_at": "2026-12-31T09:09:06+05:30",
+      "effective_date": "2027-01-01T00:29:27+05:30"
+    },
+    {
+      "id": "97da9e0fe6b8904a",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Sub-Inspector suspended in Tirupattur on bribery charges",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/sub-inspector-suspended-in-tirupattur-on-bribery-charges/article71876556.ece",
+      "summary": "",
+      "published_at": "2027-01-01T00:27:11+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:27:11+05:30"
+    },
+    {
+      "id": "c40b9171edf061c6",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Beyond pubs and parties, Bengalureans welcome 2027 with camping, poetry and house parties",
+      "url": "https://www.thehindu.com/news/cities/bangalore/beyond-pubs-and-parties-bengalureans-welcome-2027-with-camping-poetry-and-house-parties/article71877775.ece",
+      "summary": "Several locations beyond traditional hotspots witnessed decent footfall; Bengaluru City Police personnel deployed at traditional party hubs since afternoon",
+      "published_at": "2027-01-01T00:14:30+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:14:30+05:30"
+    },
+    {
+      "id": "3cbf49c649ab92c2",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Hyderabad rings in 2027 with parties at every turn",
+      "url": "https://www.thehindu.com/news/national/telangana/hyderabad-rings-in-2027-with-parties-at-every-turn/article71877728.ece",
+      "summary": "Social media invitations, private gigs and community celebrations add to the festive buzz, while Necklace Road, ITC Kohenur and other popular stretches drew large crowds",
+      "published_at": "2027-01-01T00:10:37+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:10:37+05:30"
+    },
+    {
+      "id": "798a7ab23898e605",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "JNTUA V-C conferred with National Technological University Promotion Award",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/jntua-v-c-conferred-with-national-technological-university-promotion-award/article71876436.ece",
+      "summary": "The recognition acknowledges H. Sudarsana Rao’s valuable contributions, visionary academic leadership and dedicated efforts towards promoting green initiatives, environmental pr...",
+      "published_at": "2027-01-01T00:05:31+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:05:31+05:30"
+    },
+    {
+      "id": "ff3381b2f641d918",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Inquiry ordered into ‘sexual abuse’ of inmates at Observation Home in Vijayawada",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-shrc-serves-notices-on-police-over-child-rights-violations-at-observation-home/article71876381.ece",
+      "summary": "SHRC serves notice on police authorities after its Chairperson Justice M. Satyanarayana Murthy, during an inspection on December 22, found other irregularities at the facility m...",
+      "published_at": "2027-01-01T00:03:47+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:03:47+05:30"
+    },
+    {
+      "id": "5ff3fadc9f70a2e8",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "SVIMS to expand surgical, ICU and OP wings in 2027",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/svims-to-expand-surgical-icu-and-op-wings-in-2027/article71877042.ece",
+      "summary": "",
+      "published_at": "2027-01-01T00:00:11+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2027-01-01T00:00:11+05:30"
+    },
+    {
       "id": "50aef7465eebb9c1",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
@@ -50,6 +388,32 @@
       "effective_date": "2027-01-01T00:00:00+05:30"
     },
     {
+      "id": "e1b3ca625eb6cfe9",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Leopard cub rescued from stray dog attack in Sri Sathya Sai district",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/leopard-cub-rescued-from-stray-dog-attack-in-sri-sathya-sai-district/article71876720.ece",
+      "summary": "Forest department says veterinary examination confirmed that the cub was healthy and stable; deploy beat officer and an assistant in the surroundings of the farmland anticipatin...",
+      "published_at": "2026-12-31T23:58:16+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2026-12-31T23:58:16+05:30"
+    },
+    {
+      "id": "1d201c4e11d2f416",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-files-complaint-against-dalit-activist-for-blasphemous-comments-on-lord-venkateswara/article71877182.ece",
+      "summary": "",
+      "published_at": "2026-12-31T23:56:53+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2026-12-31T23:56:53+05:30"
+    },
+    {
       "id": "f6715963d0967734",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
@@ -61,71 +425,6 @@
       "published_at": "2026-12-31T23:53:12+05:30",
       "first_seen_at": "2027-01-01T00:00:29+05:30",
       "effective_date": "2026-12-31T23:53:12+05:30"
-    },
-    {
-      "id": "7ecb62ad2b1b5987",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Nellore Collector prefers books over bouquets for New Year",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-collector-prefers-books-over-bouquets-for-new-year/article71876885.ece",
-      "summary": "",
-      "published_at": "2026-12-31T23:50:29+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T23:50:29+05:30"
-    },
-    {
-      "id": "1d186baa2f4aab9d",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Crime in Kadapa district drops 19.08% in 2026",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/crime-in-kadapa-district-drops-1908-in-2026/article71876819.ece",
-      "summary": "",
-      "published_at": "2026-12-31T23:48:39+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T23:48:39+05:30"
-    },
-    {
-      "id": "53f2ebed91e4c9e2",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "New Year celebrations LIVE: World rings in 2027",
-      "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-      "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-      "published_at": "2026-12-31T23:48:06+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T23:48:06+05:30"
-    },
-    {
-      "id": "8b2d8da11305b4ff",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
-      "summary": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters...",
-      "published_at": "2026-12-31T23:37:18+05:30",
-      "first_seen_at": "2026-12-31T21:07:10+05:30",
-      "effective_date": "2026-12-31T23:37:18+05:30"
-    },
-    {
-      "id": "4cc1e7845767e281",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "32 NH projects delayed in Tamil Nadu due to various reasons: Gadkari",
-      "url": "https://www.thehindu.com/news/cities/chennai/32-nh-projects-delayed-in-tamil-nadu-due-to-various-reasons-gadkari/article71877654.ece",
-      "summary": "Th Union Minister says pending land acquisition, utility shifting, and forest and other clearances from the State government as reasons for the delays",
-      "published_at": "2026-12-31T23:26:22+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T23:26:22+05:30"
     },
     {
       "id": "6773b4052acbbfe8",
@@ -154,19 +453,6 @@
       "effective_date": "2026-12-31T23:23:40+05:30"
     },
     {
-      "id": "e9f196053c7c3535",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
-      "summary": "School Education Minister Dipak Barman had said that primary teachers recruited through the prescribed selection process were capable of teaching all subjects and there was no n...",
-      "published_at": "2026-12-31T23:10:19+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T23:10:19+05:30"
-    },
-    {
       "id": "7bd9e2f35a8b5bd8",
       "source_id": "the_hindu_education",
       "source_name": "The Hindu Education",
@@ -178,19 +464,6 @@
       "published_at": "2026-12-31T23:10:19+05:30",
       "first_seen_at": "2027-01-01T00:00:29+05:30",
       "effective_date": "2026-12-31T23:10:19+05:30"
-    },
-    {
-      "id": "f9951683a62d681b",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Swapan Dasgupta defends Lagnajita Chakraborty, says BJP does not believe in banning artists",
-      "url": "https://www.thehindu.com/news/national/west-bengal/swapan-dasgupta-defends-lagnajita-chakraborty-says-bjp-does-not-believe-in-banning-artists/article71877387.ece",
-      "summary": "Controversy erupts over Lagnajita Chakraborty’s cut-short concert with Bishnupur MP Saumitra Khan blaming the singer for the incident",
-      "published_at": "2026-12-31T23:07:11+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T23:07:11+05:30"
     },
     {
       "id": "785dcbd843cbf8f4",
@@ -206,19 +479,6 @@
       "effective_date": "2026-12-31T23:04:42+05:30"
     },
     {
-      "id": "c76c2484fae65c61",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
-      "summary": "25 people reported missing in Gund Gul Sheikh village in Bandipora, which has been cut off for a week; 76 families shifted to safer location; local people accuse administration...",
-      "published_at": "2026-12-31T23:03:22+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T23:03:22+05:30"
-    },
-    {
       "id": "44fd76217dec695b",
       "source_id": "the_hindu_business",
       "source_name": "The Hindu Business",
@@ -232,30 +492,17 @@
       "effective_date": "2026-12-31T22:53:33+05:30"
     },
     {
-      "id": "c434b4afe2132fca",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Refusing to marry isn’t rape if promise wasn’t dishonest: Chhattisgarh HC",
-      "url": "https://www.thehindu.com/news/national/chhattisgarh/refusing-to-marry-isnt-rape-if-promise-wasnt-dishonest-chhattisgarh-hc/article71877099.ece",
-      "summary": "The court further said that the prosecution was required to establish that the appellant had no intention to marry her when the alleged promise was made",
-      "published_at": "2026-12-31T22:49:56+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:49:56+05:30"
-    },
-    {
-      "id": "0c7c70a70dc66851",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today",
-      "url": "https://www.thehindu.com/news/national/karnataka/namooralle-dudiyona-ba-campaign-to-retain-farm-labour-in-villages-starting-today/article71873211.ece",
-      "summary": "The State government hopes to enable zilla panchayats to do so by creating 175 days of employment opportunities in drought-affected taluks",
-      "published_at": "2026-12-31T22:49:23+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:49:23+05:30"
+      "id": "3704e7927c34b18a",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "published_at": "2026-12-31T22:39:13+05:30",
+      "first_seen_at": "2027-01-01T02:56:39+05:30",
+      "effective_date": "2026-12-31T22:39:13+05:30"
     },
     {
       "id": "f606dd05df7bb604",
@@ -271,32 +518,6 @@
       "effective_date": "2026-12-31T22:39:07+05:30"
     },
     {
-      "id": "e97d8f19f56e8439",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Upper Caste groups hold protest in Lucknow against UGC equity rules",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/upper-caste-groups-hold-protest-in-lucknow-against-ugc-equity-rules/article71876829.ece",
-      "summary": "They clashed with police at the 1090 crossing, broke through barricades and attempted to march toward the Chief Minister’s residence",
-      "published_at": "2026-12-31T22:37:24+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:37:24+05:30"
-    },
-    {
-      "id": "58ce9183c07741bd",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Three more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13",
-      "url": "https://www.thehindu.com/news/national/three-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13/article71877233.ece",
-      "summary": "Five people, including one person from Assam, have been arrested in connection with the December 24 explosion",
-      "published_at": "2026-12-31T22:35:42+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:35:42+05:30"
-    },
-    {
       "id": "1a0dd5808345e9ac",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -310,58 +531,6 @@
       "effective_date": "2026-12-31T22:31:59+05:30"
     },
     {
-      "id": "c88fbb45b5beb395",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "‘MARS gang’ responsible for Chhattisgarh Assembly vandalism: Bhupesh Baghel",
-      "url": "https://www.thehindu.com/news/national/chhattisgarh/mars-gang-responsible-for-chhattisgarh-assembly-vandalism-bhupesh-baghel/article71877530.ece",
-      "summary": "The senior Congress leader has accused four senior bureaucrats — two IAS and two IPS each — of being responsible for the security breach at the State Assembly earlier this month",
-      "published_at": "2026-12-31T22:26:29+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:26:29+05:30"
-    },
-    {
-      "id": "f8d138bad342cc54",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "TVK flag colours on government hospital toilet block repainted at Tirukkoyilur after controversy",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-flag-colours-on-public-toilet-block-repainted-at-tirukkoyilur-govt-hospital-after-controversy/article71875408.ece",
-      "summary": "The block was later repainted in blue and white. Kallakurichi Collector J.E. Padmaja said an enquiry has been ordered.",
-      "published_at": "2026-12-31T22:23:46+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:23:46+05:30"
-    },
-    {
-      "id": "722309cca004eb9d",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
-      "url": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
-      "summary": "The three associations that have been on a strike for two weeks now announced that they will continue the strike till their demands are met.",
-      "published_at": "2026-12-31T22:22:17+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:22:17+05:30"
-    },
-    {
-      "id": "d1fa456aab0716b6",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "National security, development complementary pillars of nation-building, says Rajnath Singh",
-      "url": "https://www.thehindu.com/news/national/national-security-development-complementary-pillars-of-nation-building-says-rajnath-singh/article71877080.ece",
-      "summary": "Defence Minister highlights Ministry of Defence’s role in employment generation and poverty reduction",
-      "published_at": "2026-12-31T22:22:07+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:22:07+05:30"
-    },
-    {
       "id": "2ee8d796df79bb79",
       "source_id": "northeast_now",
       "source_name": "Northeast Now",
@@ -373,19 +542,6 @@
       "published_at": "2026-12-31T22:20:04+05:30",
       "first_seen_at": "2027-01-01T00:00:29+05:30",
       "effective_date": "2026-12-31T22:20:04+05:30"
-    },
-    {
-      "id": "d9ab9dda673b6d68",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "2026, a year of supersized Hyderabad and super-bureaucrats",
-      "url": "https://www.thehindu.com/news/cities/Hyderabad/year-ender-2026-a-year-of-supersized-hyderabad-and-super-bureaucrats/article71875466.ece",
-      "summary": "The city lost its democratic voice in the process of spatial rezoning. It was also the year when civic enforcement appeared to become more vigorous with newly-created specialise...",
-      "published_at": "2026-12-31T22:14:43+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T22:14:43+05:30"
     },
     {
       "id": "744a316b5db64bda",
@@ -492,19 +648,6 @@
       "effective_date": "2026-12-31T20:46:36+05:30"
     },
     {
-      "id": "5425e3ded1969f6e",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "published_at": "2026-12-31T20:25:56+05:30",
-      "first_seen_at": "2026-12-31T21:07:10+05:30",
-      "effective_date": "2026-12-31T20:25:56+05:30"
-    },
-    {
       "id": "6f2d27043ed0b0d6",
       "source_id": "the_hindu_business",
       "source_name": "The Hindu Business",
@@ -529,32 +672,6 @@
       "published_at": "2026-12-31T20:18:45+05:30",
       "first_seen_at": "2026-12-31T21:07:10+05:30",
       "effective_date": "2026-12-31T20:18:45+05:30"
-    },
-    {
-      "id": "df2590406b0e78e0",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-      "published_at": "2026-12-31T20:18:18+05:30",
-      "first_seen_at": "2026-12-31T09:09:06+05:30",
-      "effective_date": "2026-12-31T20:18:18+05:30"
-    },
-    {
-      "id": "b69fd9f8b91ac30b",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-      "published_at": "2026-12-31T20:18:18+05:30",
-      "first_seen_at": "2026-12-31T09:09:06+05:30",
-      "effective_date": "2026-12-31T20:18:18+05:30"
     },
     {
       "id": "fea5cdd22beb5409",
@@ -633,19 +750,6 @@
       "published_at": "2026-12-31T19:30:40+05:30",
       "first_seen_at": "2026-12-31T21:07:10+05:30",
       "effective_date": "2026-12-31T19:30:40+05:30"
-    },
-    {
-      "id": "b00e82884daa19b7",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Farke signs new Leeds deal until 2029",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
-      "published_at": "2026-12-31T19:29:50+05:30",
-      "first_seen_at": "2026-12-31T21:07:10+05:30",
-      "effective_date": "2026-12-31T19:29:50+05:30"
     },
     {
       "id": "98796375b91a308f",
@@ -1194,19 +1298,6 @@
       "effective_date": "2026-12-31T14:24:16+05:30"
     },
     {
-      "id": "f6434824ec09a00c",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "published_at": "2026-12-31T14:05:33+05:30",
-      "first_seen_at": "2026-12-31T15:10:59+05:30",
-      "effective_date": "2026-12-31T14:05:33+05:30"
-    },
-    {
       "id": "75ce888ba6706cdc",
       "source_id": "assam_tribune",
       "source_name": "The Assam Tribune",
@@ -1231,32 +1322,6 @@
       "published_at": "2026-12-31T13:41:04+05:30",
       "first_seen_at": "2026-12-31T15:10:59+05:30",
       "effective_date": "2026-12-31T13:41:04+05:30"
-    },
-    {
-      "id": "a269736e5c6e945e",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-      "published_at": "2026-12-31T13:35:56+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T13:35:56+05:30"
-    },
-    {
-      "id": "ee60c0b5b84c1b5f",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
-      "published_at": "2026-12-31T13:26:20+05:30",
-      "first_seen_at": "2026-12-31T15:10:59+05:30",
-      "effective_date": "2026-12-31T13:26:20+05:30"
     },
     {
       "id": "7649b788581c89ff",
@@ -1519,19 +1584,6 @@
       "effective_date": "2026-12-31T06:46:09+05:30"
     },
     {
-      "id": "e22467c20bbbb81b",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-      "published_at": "2026-12-31T06:28:09+05:30",
-      "first_seen_at": "2026-12-31T18:06:11+05:30",
-      "effective_date": "2026-12-31T06:28:09+05:30"
-    },
-    {
       "id": "78019cb0f849320e",
       "source_id": "bbc_science",
       "source_name": "BBC Science",
@@ -1569,19 +1621,6 @@
       "published_at": "2026-12-31T05:37:05+05:30",
       "first_seen_at": "2026-12-31T09:09:06+05:30",
       "effective_date": "2026-12-31T05:37:05+05:30"
-    },
-    {
-      "id": "10bb7fd11e84fad8",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
-      "published_at": "2026-12-31T05:26:42+05:30",
-      "first_seen_at": "2027-01-01T00:00:29+05:30",
-      "effective_date": "2026-12-31T05:26:42+05:30"
     },
     {
       "id": "b284f5a3c132c683",
@@ -1907,19 +1946,6 @@
       "published_at": "2026-12-30T15:49:59+05:30",
       "first_seen_at": "2026-12-30T18:02:30+05:30",
       "effective_date": "2026-12-30T15:49:59+05:30"
-    },
-    {
-      "id": "01cc8d76913a0e95",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-      "published_at": "2026-12-30T13:55:19+05:30",
-      "first_seen_at": "2026-12-30T15:09:03+05:30",
-      "effective_date": "2026-12-30T13:55:19+05:30"
     },
     {
       "id": "7bbccdc568176e95",
@@ -2468,19 +2494,6 @@
       "effective_date": "2026-12-28T20:26:56+05:30"
     },
     {
-      "id": "55aefe7b94b151ac",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-      "published_at": "2026-12-28T19:46:14+05:30",
-      "first_seen_at": "2026-12-28T21:06:43+05:30",
-      "effective_date": "2026-12-28T19:46:14+05:30"
-    },
-    {
       "id": "315979460dac1503",
       "source_id": "the_hindu_science",
       "source_name": "The Hindu Science",
@@ -2843,19 +2856,6 @@
       "published_at": "2026-12-24T21:50:06+05:30",
       "first_seen_at": "2026-12-28T08:26:19+05:30",
       "effective_date": "2026-12-24T21:50:06+05:30"
-    },
-    {
-      "id": "fcd62d5ca1cd0c07",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "badge": "TC AI",
-      "category": "ai",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "published_at": "2026-12-24T21:31:28+05:30",
-      "first_seen_at": "2026-12-28T08:26:19+05:30",
-      "effective_date": "2026-12-24T21:31:28+05:30"
     },
     {
       "id": "24c1b094199dd863",
