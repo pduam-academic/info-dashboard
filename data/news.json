@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:57:20+05:30",
+  "updated_at": "2027-01-02T09:03:16+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -36,6 +36,97 @@
   ],
   "count": 228,
   "items": [
+    {
+      "id": "e5e5930fe4852f2d",
+      "source_id": "bbc_science",
+      "source_name": "BBC Science",
+      "badge": "BBC Sci",
+      "category": "science",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "published_at": "2027-01-02T08:58:08+05:30",
+      "first_seen_at": "2027-01-02T02:54:43+05:30",
+      "effective_date": "2027-01-02T08:58:08+05:30"
+    },
+    {
+      "id": "2ccef6c9aa3f669c",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Avalanche warning: Kargil, Drass residents in vulnerable areas advised to shift to safer areas",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-warning-kargil-drass-residents-in-vulnerable-areas-advised-to-shift-to-safer-areas/article71882558.ece",
+      "summary": "Residents have been advised to temporarily move to the homes of their relatives in safer areas or utilise designated shelter facilities established by the district administration",
+      "published_at": "2027-01-02T08:52:18+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-02T08:52:18+05:30"
+    },
+    {
+      "id": "a5108f91c89c1ea8",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Manipur: MMTU urges government to recommend ST status for Meitei community",
+      "url": "https://nenow.in/north-east-news/manipur/manipur-mmtu-urges-government-to-recommend-st-status-for-meitei-community.html",
+      "summary": "Imphal: The Meetei (Meitei) Tribe Union (MMTU) has called on the Manipur government to submit the necessary recommendations to the Union Ministry of Tribal Affairs, asserting th...",
+      "published_at": "2027-01-02T08:51:11+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-02T08:51:11+05:30"
+    },
+    {
+      "id": "6f0490a9b243069a",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "NIA arrests key accused in Manipur ethnic violence from Odisha",
+      "url": "https://nenow.in/north-east-news/manipur/nia-arrests-key-accused-in-manipur-ethnic-violence-from-odisha.html",
+      "summary": "Guwahati: The National Investigation Agency (NIA) on Friday arrested a key accused allegedly linked to the ethnic violence in Manipur from Nalco Nagar in Odisha’s Angul district...",
+      "published_at": "2027-01-02T08:06:55+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-02T08:06:55+05:30"
+    },
+    {
+      "id": "f71f154dc662f72f",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Assam: Tinsukia Police tackle insurgency threats, narcotics networks and rising cybercrime in 2026",
+      "url": "https://nenow.in/north-east-news/assam/assam-tinsukia-police-tackle-insurgency-threats-narcotics-networks-and-rising-cybercrime-in-2026.html",
+      "summary": "Doomdooma: From addressing insurgency-related threats and disrupting drug trafficking networks to tackling cyber-enabled financial crimes, theft and public disorder, 2026 presen...",
+      "published_at": "2027-01-02T07:29:09+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-02T07:29:09+05:30"
+    },
+    {
+      "id": "ef43dff0953fd3bd",
+      "source_id": "bbc_science",
+      "source_name": "BBC Science",
+      "badge": "BBC Sci",
+      "category": "science",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "published_at": "2027-01-02T06:47:07+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-02T06:47:07+05:30"
+    },
+    {
+      "id": "9fe23a57a6393c15",
+      "source_id": "northeast_now",
+      "source_name": "Northeast Now",
+      "badge": "NENow",
+      "category": "assam_ne",
+      "title": "Horoscope today, January 2, 2027: Check your astrological predictions here",
+      "url": "https://nenow.in/top-news/horoscope-today-january-2-2027-check-your-astrological-predictions-here.html",
+      "summary": "Horoscope Today | January 2, 2027: If you are interested in astrology, let us take you through what your day could look like. Here is the horoscope for January 2, 2027. Read wha...",
+      "published_at": "2027-01-02T06:31:00+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-02T06:31:00+05:30"
+    },
     {
       "id": "5426a050975fc993",
       "source_id": "bbc_sport",
@@ -178,6 +269,19 @@
       "published_at": "2027-01-02T03:50:53+05:30",
       "first_seen_at": "2027-01-02T05:57:20+05:30",
       "effective_date": "2027-01-02T03:50:53+05:30"
+    },
+    {
+      "id": "b68f864fc2f913e5",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
+      "summary": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
+      "published_at": "2027-01-02T03:37:16+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-02T03:37:16+05:30"
     },
     {
       "id": "e9479cab78e14af0",
@@ -375,19 +479,6 @@
       "effective_date": "2027-01-02T01:22:32+05:30"
     },
     {
-      "id": "e5e5930fe4852f2d",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "Storm Eric brings snow and ice for parts of the UK",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-      "published_at": "2027-01-02T01:01:21+05:30",
-      "first_seen_at": "2027-01-02T02:54:43+05:30",
-      "effective_date": "2027-01-02T01:01:21+05:30"
-    },
-    {
       "id": "88a7f0ad8ad9de95",
       "source_id": "the_hindu_national",
       "source_name": "The Hindu",
@@ -412,6 +503,19 @@
       "published_at": "2027-01-02T00:55:35+05:30",
       "first_seen_at": "2027-01-02T02:54:43+05:30",
       "effective_date": "2027-01-02T00:55:35+05:30"
+    },
+    {
+      "id": "b06e183db8d6f57a",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
+      "summary": "The new rates, which take immediate effect, cover taxis operating across Bengaluru, including areas within 40 km of the Greater Bengaluru Authority (GBA) limits, and introduce r...",
+      "published_at": "2027-01-02T00:54:51+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-02T00:54:51+05:30"
     },
     {
       "id": "407a33c8dc3cf49e",
@@ -464,45 +568,6 @@
       "published_at": "2027-01-02T00:52:55+05:30",
       "first_seen_at": "2027-01-02T02:54:43+05:30",
       "effective_date": "2027-01-02T00:52:55+05:30"
-    },
-    {
-      "id": "3d7445f852a32caf",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Dog bite cases surge in Tamil Nadu; Salem district tops the list",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/dog-bite-cases-surge-in-tamil-nadu-salem-district-tops-the-list/article71877016.ece",
-      "summary": "The number of deaths from rabies, however, fell from 34 last year to 29 this year",
-      "published_at": "2027-01-02T00:49:53+05:30",
-      "first_seen_at": "2027-01-02T02:54:43+05:30",
-      "effective_date": "2027-01-02T00:49:53+05:30"
-    },
-    {
-      "id": "c05d3d07ea0ea4af",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Opportunities to buy electricity at lower prices lost, says KSEB",
-      "url": "https://www.thehindu.com/news/national/kerala/opportunities-to-buy-electricity-at-lower-prices-lost-says-kseb/article71881248.ece",
-      "summary": "Board seeks permission for purchasing electricity at ₹13.50 per unit, says delays and non-approvals on the part of KSERC prevented it from securing deals at lower prices",
-      "published_at": "2027-01-02T00:48:15+05:30",
-      "first_seen_at": "2027-01-02T02:54:43+05:30",
-      "effective_date": "2027-01-02T00:48:15+05:30"
-    },
-    {
-      "id": "d70bbd6c55d32ffb",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-sees-marginal-dip-in-pe-vc-investment-deals-but-emerging-ventures-attract-funding/article71881094.ece",
-      "summary": "",
-      "published_at": "2027-01-02T00:48:00+05:30",
-      "first_seen_at": "2027-01-02T02:54:43+05:30",
-      "effective_date": "2027-01-02T00:48:00+05:30"
     },
     {
       "id": "c84942980ebeb800",
@@ -687,6 +752,19 @@
       "effective_date": "2027-01-01T22:15:40+05:30"
     },
     {
+      "id": "4b1e03aac7766b21",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+      "url": "https://www.thehindu.com/business/Industry/pawan-hans-plans-fixed-wing-foray-next-fiscal-eyes-2500-crore-turnover-in-five-years/article71876787.ece",
+      "summary": "The Pawan Hans Board gives in-principle approval for the proposed aircraft venture; Prime Minister Narendra Modi has a vision for a ‘Made in India’ passenger aircraft, but globa...",
+      "published_at": "2027-01-01T21:53:38+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-01T21:53:38+05:30"
+    },
+    {
       "id": "6c3bfe10f0cf7718",
       "source_id": "northeast_now",
       "source_name": "Northeast Now",
@@ -869,32 +947,6 @@
       "effective_date": "2027-01-01T19:22:06+05:30"
     },
     {
-      "id": "0d1d1400b5bf8824",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Happy New Year 2027 : Bollywood celebs wishes fans and shares glimpses of their celebrations",
-      "url": "https://nenow.in/top-news/happy-new-year-2027-bollywood-celebs-wishes-fans-and-shares-glimpses-of-their-celebrations.html",
-      "summary": "Bollywood ushered 2027 in style by wishing fans and throwing grand parties for their colleagues from the industry. Varun Dhawan and his wife Natasha Dalal threw a New Year’s din...",
-      "published_at": "2027-01-01T19:17:43+05:30",
-      "first_seen_at": "2027-01-01T21:08:12+05:30",
-      "effective_date": "2027-01-01T19:17:43+05:30"
-    },
-    {
-      "id": "b6e97eb99ce07aaf",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Romantic Affairs (2026): Beyond romance, a story of love, care and human relationships",
-      "url": "https://nenow.in/top-news/romantic-affairs-2026-beyond-romance-a-story-of-love-care-and-human-relationships.html",
-      "summary": "Written by: Sumon Goswami Monjul Baruah is among the notable contemporary filmmakers in Assamese cinema. His films often draw from literary works and explore socially relevant t...",
-      "published_at": "2027-01-01T18:47:06+05:30",
-      "first_seen_at": "2027-01-01T21:08:12+05:30",
-      "effective_date": "2027-01-01T18:47:06+05:30"
-    },
-    {
       "id": "a575b088715df29d",
       "source_id": "the_hindu_education",
       "source_name": "The Hindu Education",
@@ -908,6 +960,19 @@
       "effective_date": "2027-01-01T18:45:10+05:30"
     },
     {
+      "id": "3494efa88e45b639",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "Swedish firms bullish on India; CBAM seen as long-term competitive advantage",
+      "url": "https://www.thehindu.com/business/swedish-firms-bullish-on-india-cbam-seen-as-long-term-competitive-advantage/article71876406.ece",
+      "summary": "Bilateral trade between the two countries have increased from $2.86 billon in 2016 to $7 billion by 2024-25",
+      "published_at": "2027-01-01T18:39:34+05:30",
+      "first_seen_at": "2027-01-02T09:03:16+05:30",
+      "effective_date": "2027-01-01T18:39:34+05:30"
+    },
+    {
       "id": "b02e3e20739168a9",
       "source_id": "the_verge_ai",
       "source_name": "The Verge AI",
@@ -919,32 +984,6 @@
       "published_at": "2027-01-01T18:30:00+05:30",
       "first_seen_at": "2027-01-01T21:08:12+05:30",
       "effective_date": "2027-01-01T18:30:00+05:30"
-    },
-    {
-      "id": "ad12a56c47b62c51",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Assam Career 2027 : ASBB Internship [32 vacancies]",
-      "url": "https://nenow.in/top-news/assam-career-2027-asbb-internship-32-vacancies.html",
-      "summary": "Applications are invited for recruitment of 32 vacant internship positions or career in ASBB Assam in 2027. Assam State Biodiversity Board (ASBB) is inviting applications from e...",
-      "published_at": "2027-01-01T18:28:35+05:30",
-      "first_seen_at": "2027-01-01T21:08:12+05:30",
-      "effective_date": "2027-01-01T18:28:35+05:30"
-    },
-    {
-      "id": "db1038a207f3db98",
-      "source_id": "northeast_now",
-      "source_name": "Northeast Now",
-      "badge": "NENow",
-      "category": "assam_ne",
-      "title": "Manipur: KYKL militant arrested, arms cache seized and five acres of poppy cultivation destroyed",
-      "url": "https://nenow.in/north-east-news/manipur/manipur-kykl-militant-arrested-arms-cache-seized-and-five-acres-of-poppy-cultivation-destroyed.html",
-      "summary": "Imphal: Security forces arrested an active militant, seized a cache of weapons and explosives, and destroyed around five acres of illegal poppy cultivation in separate operation...",
-      "published_at": "2027-01-01T18:11:20+05:30",
-      "first_seen_at": "2027-01-01T21:08:12+05:30",
-      "effective_date": "2027-01-01T18:11:20+05:30"
     },
     {
       "id": "dea9b43aad925eb0",
@@ -1402,19 +1441,6 @@
       "effective_date": "2027-01-01T13:08:37+05:30"
     },
     {
-      "id": "8b7e01d1c6263915",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
-      "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
-      "summary": "A key highlight is the revamped customer liability framework under the Responsible Business Conduct Third Amendment Directions, 2026",
-      "published_at": "2027-01-01T13:03:47+05:30",
-      "first_seen_at": "2027-01-01T09:13:20+05:30",
-      "effective_date": "2027-01-01T13:03:47+05:30"
-    },
-    {
       "id": "4505bc1e26db9b85",
       "source_id": "bbc_science",
       "source_name": "BBC Science",
@@ -1439,19 +1465,6 @@
       "published_at": "2027-01-01T12:09:03+05:30",
       "first_seen_at": "2027-01-01T12:19:05+05:30",
       "effective_date": "2027-01-01T12:09:03+05:30"
-    },
-    {
-      "id": "259a635779ad2505",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "UPI transactions hit record high of ₹32.4 lakh crore in December",
-      "url": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
-      "summary": "The average daily transaction count stood at 834 million, while the average daily transaction value was ₹1,04,433 crore during the last month of 2026",
-      "published_at": "2027-01-01T11:56:11+05:30",
-      "first_seen_at": "2027-01-01T12:19:05+05:30",
-      "effective_date": "2027-01-01T11:56:11+05:30"
     },
     {
       "id": "66fe1a8a84f19159",
@@ -1907,19 +1920,6 @@
       "published_at": "2026-12-31T07:22:39+05:30",
       "first_seen_at": "2026-12-31T15:10:59+05:30",
       "effective_date": "2026-12-31T07:22:39+05:30"
-    },
-    {
-      "id": "78019cb0f849320e",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-      "published_at": "2026-12-31T05:40:50+05:30",
-      "first_seen_at": "2026-12-31T05:58:05+05:30",
-      "effective_date": "2026-12-31T05:40:50+05:30"
     },
     {
       "id": "8bf95bfc04fa4f66",
