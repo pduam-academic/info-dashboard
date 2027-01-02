@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:54:43+05:30",
+  "updated_at": "2027-01-02T05:57:20+05:30",
   "categories": [
     {
       "id": "assam_ne",
@@ -36,6 +36,214 @@
   ],
   "count": 228,
   "items": [
+    {
+      "id": "5426a050975fc993",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Littler to face Humphries in huge semi-final clash",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "published_at": "2027-01-02T05:33:42+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T05:33:42+05:30"
+    },
+    {
+      "id": "6ed96a04ff31a394",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "published_at": "2027-01-02T05:21:39+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T05:21:39+05:30"
+    },
+    {
+      "id": "03d5ffc14422646e",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "published_at": "2027-01-02T05:12:46+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T05:12:46+05:30"
+    },
+    {
+      "id": "1137a890c4e88df4",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "published_at": "2027-01-02T04:47:56+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T04:47:56+05:30"
+    },
+    {
+      "id": "656aed5b0b1a2260",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Knight shines as Gloucester beat Bristol in snow",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+      "published_at": "2027-01-02T04:36:34+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T04:36:34+05:30"
+    },
+    {
+      "id": "bff11dd1dba07e65",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "My family received death threats - Calvert-Lewin",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "published_at": "2027-01-02T04:30:55+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T04:30:55+05:30"
+    },
+    {
+      "id": "71fdd28e75c91fd1",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Everton have been in more difficult positions before - Moyes",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the...",
+      "published_at": "2027-01-02T04:25:23+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T04:25:23+05:30"
+    },
+    {
+      "id": "0843097b90ed2848",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+      "published_at": "2027-01-02T04:16:49+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T04:16:49+05:30"
+    },
+    {
+      "id": "0fcbc5f878931c50",
+      "source_id": "bbc_sport",
+      "source_name": "BBC Sport",
+      "badge": "BBC Sport",
+      "category": "sports",
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+      "published_at": "2027-01-02T04:09:12+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T04:09:12+05:30"
+    },
+    {
+      "id": "002b3627477b2c73",
+      "source_id": "bbc_science",
+      "source_name": "BBC Science",
+      "badge": "BBC Sci",
+      "category": "science",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "published_at": "2027-01-02T03:53:24+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T03:53:24+05:30"
+    },
+    {
+      "id": "827f847a04f8ede9",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "published_at": "2027-01-02T03:50:53+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T03:50:53+05:30"
+    },
+    {
+      "id": "e9479cab78e14af0",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Karnataka gets new Chief Justice",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+      "published_at": "2027-01-02T03:32:19+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T03:32:19+05:30"
+    },
+    {
+      "id": "376f6a7b677dbc97",
+      "source_id": "bbc_world",
+      "source_name": "BBC World",
+      "badge": "BBC",
+      "category": "world",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "published_at": "2027-01-02T03:18:47+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T03:18:47+05:30"
+    },
+    {
+      "id": "900a1c3183fc1e0f",
+      "source_id": "bbc_science",
+      "source_name": "BBC Science",
+      "badge": "BBC Sci",
+      "category": "science",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "published_at": "2027-01-02T03:18:47+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T03:18:47+05:30"
+    },
+    {
+      "id": "e2a38649ef0873e2",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+      "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
+      "published_at": "2027-01-02T02:52:17+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T02:52:17+05:30"
+    },
+    {
+      "id": "5a23b01225ed3219",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu",
+      "badge": "Hindu",
+      "category": "national",
+      "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+      "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
+      "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
+      "published_at": "2027-01-02T02:51:52+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-02T02:51:52+05:30"
+    },
     {
       "id": "d79fa76c7569d71a",
       "source_id": "the_hindu_national",
@@ -74,19 +282,6 @@
       "published_at": "2027-01-02T02:27:05+05:30",
       "first_seen_at": "2027-01-02T02:54:43+05:30",
       "effective_date": "2027-01-02T02:27:05+05:30"
-    },
-    {
-      "id": "cbdffc87f973fee5",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "published_at": "2027-01-02T02:22:08+05:30",
-      "first_seen_at": "2027-01-02T02:54:43+05:30",
-      "effective_date": "2027-01-02T02:22:08+05:30"
     },
     {
       "id": "216f21c974407aa5",
@@ -152,19 +347,6 @@
       "published_at": "2027-01-02T01:45:34+05:30",
       "first_seen_at": "2027-01-02T02:54:43+05:30",
       "effective_date": "2027-01-02T01:45:34+05:30"
-    },
-    {
-      "id": "83894dfb06dc74b1",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "published_at": "2027-01-02T01:39:27+05:30",
-      "first_seen_at": "2027-01-01T23:54:25+05:30",
-      "effective_date": "2027-01-02T01:39:27+05:30"
     },
     {
       "id": "8867f8d5da972219",
@@ -336,19 +518,6 @@
       "effective_date": "2027-01-02T00:48:00+05:30"
     },
     {
-      "id": "e9516af094f6b02d",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "22 streets in Perambur, Vyasarpadi to get a ₹42-cr. makeover in six months",
-      "url": "https://www.thehindu.com/news/cities/chennai/22-streets-in-tamil-nadu-cm-joseph-vijays-perambur-constituency-to-get-42-crore-makeover-with-new-footpaths-parking-zones/article71878017.ece",
-      "summary": "Proposal includes better pedestrian facilities, last-mile connectivity to public transport, improved street lighting, landscaping, tactile paving; North Avenue Road will become...",
-      "published_at": "2027-01-02T00:46:37+05:30",
-      "first_seen_at": "2027-01-02T02:54:43+05:30",
-      "effective_date": "2027-01-02T00:46:37+05:30"
-    },
-    {
       "id": "bd65b33f8291d7bb",
       "source_id": "bbc_sport",
       "source_name": "BBC Sport",
@@ -360,32 +529,6 @@
       "published_at": "2027-01-02T00:38:26+05:30",
       "first_seen_at": "2027-01-01T23:54:25+05:30",
       "effective_date": "2027-01-02T00:38:26+05:30"
-    },
-    {
-      "id": "9e93a8995cf747b4",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Civic body clears over 10 tonnes of waste in CBD after New Year celebrations",
-      "url": "https://www.thehindu.com/news/national/karnataka/civic-body-clears-over-10-tonnes-of-waste-in-cbd-after-new-year-celebrations/article71880502.ece",
-      "summary": "A special cleanliness drive was undertaken between 2.30 a.m. and 7 a.m. on Friday across major roads, including Church Street, Brigade Road, M.G. Road and Residency Road",
-      "published_at": "2027-01-02T00:37:51+05:30",
-      "first_seen_at": "2027-01-02T02:54:43+05:30",
-      "effective_date": "2027-01-02T00:37:51+05:30"
-    },
-    {
-      "id": "cb8bc2c5c133f595",
-      "source_id": "the_hindu_national",
-      "source_name": "The Hindu",
-      "badge": "Hindu",
-      "category": "national",
-      "title": "Bengaluru’s Koramangala records unprecedented 3.5 lakh footfall on New Year’s Eve",
-      "url": "https://www.thehindu.com/news/cities/bangalore/bengalurus-koramangala-records-unprecedented-35-lakh-footfall-on-new-years-eve/article71881340.ece",
-      "summary": "The 4th B Cross Road and connecting roads in Koramangala, which are home to over 25 pubs, began witnessing large crowds as early as 7 p.m., while the police had anticipated the...",
-      "published_at": "2027-01-02T00:35:18+05:30",
-      "first_seen_at": "2027-01-02T02:54:43+05:30",
-      "effective_date": "2027-01-02T00:35:18+05:30"
     },
     {
       "id": "e27acfd98114285a",
@@ -542,45 +685,6 @@
       "published_at": "2027-01-01T22:15:40+05:30",
       "first_seen_at": "2027-01-01T23:54:25+05:30",
       "effective_date": "2027-01-01T22:15:40+05:30"
-    },
-    {
-      "id": "c7ac0d957e64737f",
-      "source_id": "bbc_world",
-      "source_name": "BBC World",
-      "badge": "BBC",
-      "category": "world",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-      "published_at": "2027-01-01T22:07:30+05:30",
-      "first_seen_at": "2027-01-01T23:54:25+05:30",
-      "effective_date": "2027-01-01T22:07:30+05:30"
-    },
-    {
-      "id": "bc163183f781596c",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-      "published_at": "2027-01-01T22:07:30+05:30",
-      "first_seen_at": "2027-01-01T23:54:25+05:30",
-      "effective_date": "2027-01-01T22:07:30+05:30"
-    },
-    {
-      "id": "25ad39676b0e6701",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-      "published_at": "2027-01-01T21:42:40+05:30",
-      "first_seen_at": "2027-01-01T23:54:25+05:30",
-      "effective_date": "2027-01-01T21:42:40+05:30"
     },
     {
       "id": "6c3bfe10f0cf7718",
@@ -830,19 +934,6 @@
       "effective_date": "2027-01-01T18:28:35+05:30"
     },
     {
-      "id": "ba9add531818d67f",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "We discussed following legends - Maresca on Moyes chat",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do bet...",
-      "published_at": "2027-01-01T18:20:54+05:30",
-      "first_seen_at": "2027-01-01T21:08:12+05:30",
-      "effective_date": "2027-01-01T18:20:54+05:30"
-    },
-    {
       "id": "db1038a207f3db98",
       "source_id": "northeast_now",
       "source_name": "Northeast Now",
@@ -945,6 +1036,19 @@
       "published_at": "2027-01-01T17:05:13+05:30",
       "first_seen_at": "2027-01-01T18:05:19+05:30",
       "effective_date": "2027-01-01T17:05:13+05:30"
+    },
+    {
+      "id": "b99f72a8b5dba9e1",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu Business",
+      "badge": "Hindu Biz",
+      "category": "finance",
+      "title": "AI advances spur faster shift to quantum-safe encryption; India to drop P-256 from Jan 1",
+      "url": "https://www.thehindu.com/business/Industry/ai-advances-spur-faster-shift-to-quantum-safe-encryption-india-to-drop-p-256-from-jan-1/article71876401.ece",
+      "summary": "Three types need immediate action; India’s December 8 order bars P-256 keys in new digital signature certificates",
+      "published_at": "2027-01-01T16:38:05+05:30",
+      "first_seen_at": "2027-01-02T05:57:20+05:30",
+      "effective_date": "2027-01-01T16:38:05+05:30"
     },
     {
       "id": "cdcd2c0d6242908c",
@@ -1114,19 +1218,6 @@
       "published_at": "2027-01-01T15:11:17+05:30",
       "first_seen_at": "2027-01-01T18:05:19+05:30",
       "effective_date": "2027-01-01T15:11:17+05:30"
-    },
-    {
-      "id": "a607368f18eafb19",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ten-time NBA All-Star Anthony Davis moves to the Golden State Warriors from the Washington Wizards as part of a trade that includes four-time NBA champion Draymond Green.",
-      "published_at": "2027-01-01T15:02:49+05:30",
-      "first_seen_at": "2027-01-01T15:10:01+05:30",
-      "effective_date": "2027-01-01T15:02:49+05:30"
     },
     {
       "id": "3c3948875f608a75",
@@ -1363,19 +1454,6 @@
       "effective_date": "2027-01-01T11:56:11+05:30"
     },
     {
-      "id": "8bc5726e5c8a29ab",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu Business",
-      "badge": "Hindu Biz",
-      "category": "finance",
-      "title": "CGDs to pay ₹750 penalty for every domestic piped gas connection short of stipulated target",
-      "url": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece",
-      "summary": "India had about 1.8 crore D-PNG connection households until October 31, 2026",
-      "published_at": "2027-01-01T11:45:15+05:30",
-      "first_seen_at": "2027-01-01T12:19:05+05:30",
-      "effective_date": "2027-01-01T11:45:15+05:30"
-    },
-    {
       "id": "66fe1a8a84f19159",
       "source_id": "the_hindu_science",
       "source_name": "The Hindu Science",
@@ -1478,19 +1556,6 @@
       "published_at": "2027-01-01T00:41:20+05:30",
       "first_seen_at": "2027-01-01T02:56:39+05:30",
       "effective_date": "2027-01-01T00:41:20+05:30"
-    },
-    {
-      "id": "4232dbdbb698dd16",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "The men's footballers who could be on the move in January",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-      "published_at": "2027-01-01T00:37:30+05:30",
-      "first_seen_at": "2027-01-01T02:56:39+05:30",
-      "effective_date": "2027-01-01T00:37:30+05:30"
     },
     {
       "id": "50aef7465eebb9c1",
@@ -1868,71 +1933,6 @@
       "published_at": "2026-12-31T05:37:05+05:30",
       "first_seen_at": "2026-12-31T09:09:06+05:30",
       "effective_date": "2026-12-31T05:37:05+05:30"
-    },
-    {
-      "id": "d3fa31e5ff79373f",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to c...",
-      "published_at": "2026-12-31T05:29:26+05:30",
-      "first_seen_at": "2027-01-01T21:08:12+05:30",
-      "effective_date": "2026-12-31T05:29:26+05:30"
-    },
-    {
-      "id": "00013e60c2b92f7f",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "Man Utd starting to play like a Pochettino team - Hart",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win...",
-      "published_at": "2026-12-31T05:26:18+05:30",
-      "first_seen_at": "2027-01-01T21:08:12+05:30",
-      "effective_date": "2026-12-31T05:26:18+05:30"
-    },
-    {
-      "id": "aaf9e51e81583083",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "How Arsenal keep finding different ways to win",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Co...",
-      "published_at": "2026-12-31T05:25:58+05:30",
-      "first_seen_at": "2027-01-01T23:54:25+05:30",
-      "effective_date": "2026-12-31T05:25:58+05:30"
-    },
-    {
-      "id": "9ee08285647a842c",
-      "source_id": "bbc_sport",
-      "source_name": "BBC Sport",
-      "badge": "BBC Sport",
-      "category": "sports",
-      "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
-      "published_at": "2026-12-31T04:38:07+05:30",
-      "first_seen_at": "2027-01-01T23:54:25+05:30",
-      "effective_date": "2026-12-31T04:38:07+05:30"
-    },
-    {
-      "id": "b284f5a3c132c683",
-      "source_id": "bbc_science",
-      "source_name": "BBC Science",
-      "badge": "BBC Sci",
-      "category": "science",
-      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
-      "published_at": "2026-12-31T03:01:57+05:30",
-      "first_seen_at": "2026-12-31T05:58:05+05:30",
-      "effective_date": "2026-12-31T03:01:57+05:30"
     },
     {
       "id": "dc785756e6ea1af9",
